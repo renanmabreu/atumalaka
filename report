@@ -1,6 +1,5 @@
-"C:\Users\RENABREU\Desktop\Projetos\Implementation Bot\.venv\Scripts\python.exe" "C:\Users\RENABREU\Desktop\Projetos\Implementation Bot\verificar.py" 
 
-VERIFICADOR DO CICLO DE PN - 2026-11-29 13:39
+VERIFICADOR DO CICLO DE PN - 2026-11-29 15:47
 
 [OK]    Python 3.13.5 (C:\Users\RENABREU\Desktop\Projetos\Implementation Bot\.venv\Scripts\python.exe)
 [OK]    13 arquivos certos
@@ -21,248 +20,518 @@ VERIFICADOR DO CICLO DE PN - 2026-11-29 13:39
         DIAG |   H311702-599-CFG1.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311702-599-CFG1.CATProduct
         DIAG |   NAS1723-6-3N-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1723-6-3N-CFG1.CATPart
         DIAG |   H311815-1-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311815-1-CFG1.CATPart
-        DIAG |   197-90191-401.CATProduct | C:\Users\RENABREU\SmarTeam\Work\197-90191-401.CATProduct
-        DIAG |   H311052-141.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311052-141.CATProduct
-        DIAG |   H311606-551.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311606-551.CATProduct
-        DIAG |   MS20426AD3-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS20426AD3-4.CATPart
-        DIAG |   MS21059L3.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21059L3.CATPart
-        DIAG |   H311606-51.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311606-51.CATPart
-        DIAG |   H311603-501.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311603-501.CATProduct
-        DIAG |   H311603-47.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-47.CATPart
-        DIAG |   MS20426A3-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS20426A3-3.CATPart
-        DIAG |   H311152-525.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311152-525.CATProduct
-        DIAG |   H311919-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311919-3.CATPart
-        DIAG |   H311823-29.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311823-29.CATPart
-        DIAG |   H311818-49-CFG.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311818-49-CFG.CATPart
-        DIAG |   H311814-31.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311814-31.CATPart
-        DIAG |   H311814-27.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311814-27.CATPart
-        DIAG |   H311813-35.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311813-35.CATPart
-        DIAG |   H311813-31.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311813-31.CATPart
-        DIAG |   H311451-96.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311451-96.CATPart
-        DIAG |   H311145-67.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311145-67.CATPart
-        DIAG |   CDIN09-3-250.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN09-3-250.CATPart
-        DIAG |   CDIN07-3-07.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-3-07.CATPart
-        DIAG |   NAS8303-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8303-4.CATPart
-        DIAG |   H311014-159.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311014-159.CATProduct
-        DIAG |   H315115-527.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H315115-527.CATProduct
-        DIAG |   H315725-515.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H315725-515.CATProduct
-        DIAG |   M83723-72A1415N-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\M83723-72A1415N-CFG1.CATPart
-        DIAG |   M83723-72A2443N-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\M83723-72A2443N-CFG1.CATPart
-        DIAG |   805-004-01ZNU15-220SA.CATPart | C:\Users\RENABREU\SmarTeam\Work\805-004-01ZNU15-220SA.CATPart
-        DIAG |   620MS064ZNU13.CATPart | C:\Users\RENABREU\SmarTeam\Work\620MS064ZNU13.CATPart
-        DIAG |   521206-1.CATPart | C:\Users\RENABREU\SmarTeam\Work\521206-1.CATPart
-        DIAG |   2-480435-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\2-480435-3.CATPart
-        DIAG |   62187-2.CATPart | C:\Users\RENABREU\SmarTeam\Work\62187-2.CATPart
-        DIAG |   805-003-01ZNU15-220SA.CATPart | C:\Users\RENABREU\SmarTeam\Work\805-003-01ZNU15-220SA.CATPart
-        DIAG |   809A060-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\809A060-4.CATPart
-        DIAG |   M83723-72A1006N-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\M83723-72A1006N-CFG1.CATPart
-        DIAG |   SJS112120.CATPart | C:\Users\RENABREU\SmarTeam\Work\SJS112120.CATPart
-        DIAG |   SJS860100.CATPart | C:\Users\RENABREU\SmarTeam\Work\SJS860100.CATPart
-        DIAG |   MS21266-1N-CFG194.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21266-1N-CFG194.CATPart
-        DIAG |   MS21266-1N-CFG195.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21266-1N-CFG195.CATPart
-        DIAG |   MFTH-2-01.CATPart | C:\Users\RENABREU\SmarTeam\Work\MFTH-2-01.CATPart
-        DIAG |   NAS620-4L.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS620-4L.CATPart
-        DIAG |   NAS602-5P.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS602-5P.CATPart
-        DIAG |   NAS600-5P.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS600-5P.CATPart
-        DIAG |   NAS514P832-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS514P832-3.CATPart
-        DIAG |   NAS1149FN832P.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1149FN832P.CATPart
-        DIAG |   MS3367-4-0-CFG25.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS3367-4-0-CFG25.CATPart
-        DIAG |   MS3367-4-0-CFG19.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS3367-4-0-CFG19.CATPart
-        DIAG |   MS3367-4-0-CFG16.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS3367-4-0-CFG16.CATPart
-        DIAG |   MS3367-4-0-CFG15.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS3367-4-0-CFG15.CATPart
-        DIAG |   MS3367-4-0-CFG13.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS3367-4-0-CFG13.CATPart
-        DIAG |   MS3367-4-0.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS3367-4-0.CATPart
-        DIAG |   MS21042-04.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21042-04.CATPart
-        DIAG |   H311804-73.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311804-73.CATPart
-        DIAG |   H311701-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311701-4.CATPart
-        DIAG |   CDEL5012-1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDEL5012-1.CATPart
-        DIAG |   CDEL5002-5.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDEL5002-5.CATPart
-        DIAG |   CDEL5002-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDEL5002-3.CATPart
-        DIAG |   CDEL1029-1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDEL1029-1.CATPart
-        DIAG |   B811726-25.CATPart | C:\Users\RENABREU\SmarTeam\Work\B811726-25.CATPart
-        DIAG |   B811726-23.CATPart | C:\Users\RENABREU\SmarTeam\Work\B811726-23.CATPart
-        DIAG |   ABMM-D.CATPart | C:\Users\RENABREU\SmarTeam\Work\ABMM-D.CATPart
-        DIAG |   CDPL136-P57103.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-P57103.CATPart
-        DIAG |   CDPL136-1J57002.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-1J57002.CATPart
-        DIAG |   CDPL136-J54482.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-J54482.CATPart
-        DIAG |   CDPL136-P54482.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-P54482.CATPart
-        DIAG |   CDPL136-P54481.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-P54481.CATPart
-        DIAG |   CDPL136-J54481.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-J54481.CATPart
-        DIAG |   CDPL136-J54480.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-J54480.CATPart
-        DIAG |   CDPL136-P54480.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-P54480.CATPart
-        DIAG |   CDPL136-1J57000.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-1J57000.CATPart
-        DIAG |   CDPL136-1J57001.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDPL136-1J57001.CATPart
-        DIAG |   H315725-515-WB.CATPart | C:\Users\RENABREU\SmarTeam\Work\H315725-515-WB.CATPart
-        DIAG |   H312469-535.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312469-535.CATProduct
-        DIAG |   MS16562-234.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS16562-234.CATPart
-        DIAG |   H312469-33.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-33.CATPart
-        DIAG |   H311810-19.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311810-19.CATPart
-        DIAG |   H311603-77.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-77.CATPart
-        DIAG |   H312469-523.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312469-523.CATProduct
-        DIAG |   H312469-507-RFD2.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-507-RFD2.CATPart
-        DIAG |   H312469-507-RFD.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-507-RFD.CATPart
-        DIAG |   H312469-23.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-23.CATPart
-        DIAG |   CDSP5312-3-100-CFG0.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5312-3-100-CFG0.CATPart
-        DIAG |   A-A-59826.CATPart | C:\Users\RENABREU\SmarTeam\Work\A-A-59826.CATPart
-        DIAG |   H312469-515.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312469-515.CATProduct
-        DIAG |   NAS620-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS620-6.CATPart
-        DIAG |   NAS1802-06-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1802-06-6.CATPart
-        DIAG |   H312469-517.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312469-517.CATProduct
-        DIAG |   H312469-17.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-17.CATPart
-        DIAG |   MS21075L06.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21075L06.CATPart
-        DIAG |   CCR264CS-3-03.CATPart | C:\Users\RENABREU\SmarTeam\Work\CCR264CS-3-03.CATPart
-        DIAG |   H312469-15.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-15.CATPart
-        DIAG |   H312469-509.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312469-509.CATProduct
-        DIAG |   MS21047L06.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21047L06.CATPart
-        DIAG |   H312469-9.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-9.CATPart
-        DIAG |   H312469-503.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312469-503.CATProduct
-        DIAG |   H312469-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312469-3.CATPart
-        DIAG |   H311821-27.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311821-27.CATPart
-        DIAG |   H311821-25.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311821-25.CATPart
-        DIAG |   H311814-25.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311814-25.CATPart
-        DIAG |   H311814-21-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311814-21-CFG1.CATPart
-        DIAG |   H311812-79-CFG2.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311812-79-CFG2.CATPart
-        DIAG |   H311812-79-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311812-79-CFG1.CATPart
-        DIAG |   H311812-49.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311812-49.CATPart
-        DIAG |   H311809-53-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311809-53-CFG1.CATPart
-        DIAG |   H311609-51.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311609-51.CATPart
-        DIAG |   H311609-47.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311609-47.CATPart
-        DIAG |   H311609-45.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311609-45.CATPart
-        DIAG |   H311609-41.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311609-41.CATPart
-        DIAG |   H311609-35.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311609-35.CATPart
-        DIAG |   H311604-531.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311604-531.CATProduct
-        DIAG |   H311604-31.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311604-31.CATPart
-        DIAG |   MS20426A3-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS20426A3-4.CATPart
-        DIAG |   MS21047-08.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21047-08.CATPart
-        DIAG |   H311604-5.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311604-5.CATPart
-        DIAG |   H311603-85.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-85.CATPart
-        DIAG |   H311602-75.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311602-75.CATPart
-        DIAG |   H311503-521.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311503-521.CATProduct
-        DIAG |   H311609-33.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311609-33.CATPart
-        DIAG |   H311501-585.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311501-585.CATProduct
-        DIAG |   H311601-87.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311601-87.CATPart
-        DIAG |   MS21047-L4.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21047-L4.CATPart
-        DIAG |   H311402-502.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311402-502.CATProduct
-        DIAG |   NASM21042-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\NASM21042-3.CATPart
-        DIAG |   NAS1801-3-12.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1801-3-12.CATPart
-        DIAG |   H311402-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311402-4.CATPart
-        DIAG |   H311402-501.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311402-501.CATProduct
-        DIAG |   H311402-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311402-3.CATPart
-        DIAG |   H311401-59.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-59.CATPart
-        DIAG |   H311401-563.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-563.CATPart
-        DIAG |   H311401-55.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-55.CATPart
-        DIAG |   H311401-545.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-545.CATPart
-        DIAG |   H311401-540.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311401-540.CATProduct
-        DIAG |   NAS77A4-015.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS77A4-015.CATPart
-        DIAG |   H311401-40.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-40.CATPart
-        DIAG |   H311401-539.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311401-539.CATProduct
-        DIAG |   H311401-39.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-39.CATPart
-        DIAG |   H311401-529.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311401-529.CATProduct
-        DIAG |   MS20426AD3-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS20426AD3-3.CATPart
-        DIAG |   NASM21075L3.CATPart | C:\Users\RENABREU\SmarTeam\Work\NASM21075L3.CATPart
-        DIAG |   H311401-69.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-69.CATPart
-        DIAG |   H311401-521.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311401-521.CATProduct
-        DIAG |   H311401-53.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-53.CATPart
-        DIAG |   H311326-517.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311326-517.CATProduct
-        DIAG |   CDIN23-08S.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN23-08S.CATPart
-        DIAG |   H311326-17.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311326-17.CATPart
-        DIAG |   H311326-515.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311326-515.CATProduct
-        DIAG |   H311326-15.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311326-15.CATPart
-        DIAG |   H311204-507.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311204-507.CATProduct
-        DIAG |   H311603-83-CFG2.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-83-CFG2.CATPart
-        DIAG |   H311603-83-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-83-CFG1.CATPart
-        DIAG |   H311204-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311204-7.CATPart
-        DIAG |   CDIN07-3-20.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-3-20.CATPart
-        DIAG |   CDIN07-3-11B.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-3-11B.CATPart
-        DIAG |   H311140-583.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311140-583.CATProduct
-        DIAG |   H311823-25.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311823-25.CATPart
-        DIAG |   H311812-89.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311812-89.CATPart
-        DIAG |   H311803-75.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311803-75.CATPart
-        DIAG |   H311707-539.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311707-539.CATProduct
-        DIAG |   NAS620C3.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS620C3.CATPart
-        DIAG |   MS16535-89.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS16535-89.CATPart
-        DIAG |   H311721-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311721-3.CATPart
-        DIAG |   H311603-19.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-19.CATPart
-        DIAG |   H311140-653.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311140-653.CATProduct
-        DIAG |   H311608-21.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311608-21.CATPart
-        DIAG |   H311608-19.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311608-19.CATPart
-        DIAG |   H311603-81.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311603-81.CATPart
-        DIAG |   H311502-597.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311502-597.CATProduct
-        DIAG |   H311502-97.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311502-97.CATPart
-        DIAG |   H311502-509.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311502-509.CATProduct
-        DIAG |   H311502-9.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311502-9.CATPart
-        DIAG |   H311501-509.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311501-509.CATProduct
-        DIAG |   NAS8303-10.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8303-10.CATPart
-        DIAG |   MS16562-216.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS16562-216.CATPart
-        DIAG |   H311601-9.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311601-9.CATPart
-        DIAG |   H311501-507.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311501-507.CATProduct
-        DIAG |   H311601-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311601-7.CATPart
-        DIAG |   H311440-557.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311440-557.CATProduct
-        DIAG |   H311606-99.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311606-99.CATPart
-        DIAG |   H311440-657.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311440-657.CATProduct
-        DIAG |   H311440-57.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311440-57.CATPart
-        DIAG |   H310616-29.CATPart | C:\Users\RENABREU\SmarTeam\Work\H310616-29.CATPart
-        DIAG |   CDSP5907-3-1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5907-3-1.CATPart
-        DIAG |   CDSP5904-3-400.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5904-3-400.CATPart
-        DIAG |   CDIN11-3-1000.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN11-3-1000.CATPart
-        DIAG |   CDIN07-3-10B.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-3-10B.CATPart
-        DIAG |   CDIN07-08-10B.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-08-10B.CATPart
-        DIAG |   H311340-549.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311340-549.CATProduct
-        DIAG |   H311340-49.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311340-49.CATPart
-        DIAG |   CDSP5907-08-1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5907-08-1.CATPart
-        DIAG |   CDIN07-08-07.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-08-07.CATPart
-        DIAG |   H311325-61.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311325-61.CATPart
-        DIAG |   H311230-539.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311230-539.CATProduct
-        DIAG |   H311230-39.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311230-39.CATPart
-        DIAG |   NAS8303-5.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8303-5.CATPart
-        DIAG |   MS24693-S270.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS24693-S270.CATPart
-        DIAG |   H311027-581.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311027-581.CATProduct
-        DIAG |   H311819-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311819-7.CATPart
-        DIAG |   H311809-49.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311809-49.CATPart
-        DIAG |   H311710-519.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311710-519.CATProduct
-        DIAG |   H312468-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312468-7.CATPart
-        DIAG |   H312467-507.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H312467-507.CATProduct
-        DIAG |   H312467-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\H312467-7.CATPart
-        DIAG |   6035L-06BR250.CATPart | C:\Users\RENABREU\SmarTeam\Work\6035L-06BR250.CATPart
-        DIAG |   H311710-519-RFM.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311710-519-RFM.CATPart
-        DIAG |   CR3522-4-08.CATPart | C:\Users\RENABREU\SmarTeam\Work\CR3522-4-08.CATPart
-        DIAG |   H311329-23.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311329-23.CATPart
-        DIAG |   H311325-33.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311325-33.CATPart
-        DIAG |   H311223-507.CATProduct | C:\Users\RENABREU\SmarTeam\Work\H311223-507.CATProduct
-        DIAG |   H311801-23.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311801-23.CATPart
-        DIAG |   H311223-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311223-7.CATPart
-        DIAG |   CDIN07-08-06.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDIN07-08-06.CATPart
-        DIAG |   CDSP5307-100-025-002-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5307-100-025-002-CFG1.CATPart
-        DIAG |   NAS8303-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8303-6.CATPart
-        DIAG |   NAS8302-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8302-6.CATPart
-        DIAG |   NAS8302-3.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8302-3.CATPart
-        DIAG |   NAS514P832-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS514P832-6.CATPart
-        DIAG |   NAS514P832-5.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS514P832-5.CATPart
-        DIAG |   NAS514P832-3P.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS514P832-3P.CATPart
-        DIAG |   NAS1802-3-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1802-3-6.CATPart
-        DIAG |   NAS1802-08-5.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1802-08-5.CATPart
-        DIAG |   NAS1149F0332P.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1149F0332P.CATPart
-        DIAG |   NAS1149DN832K.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1149DN832K.CATPart
-        DIAG |   MS24693-S269.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS24693-S269.CATPart
-        DIAG |   MS16624-1025.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS16624-1025.CATPart
-        DIAG |   CDSP6804-3-CFG3.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP6804-3-CFG3.CATPart
-        DIAG |   CDSP5825-3-6.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5825-3-6.CATPart
-        DIAG |   CDSP5317F-25-50-1065-CFG2.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5317F-25-50-1065-CFG2.CATPart
-        DIAG |   CDSP5317F-25-50-1065-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5317F-25-50-1065-CFG1.CATPart
-        DIAG |   CDSP5317F-25-50-0300-CFG1.CATPart | C:\Users\RENABREU\SmarTeam\Work\CDSP5317F-25-50-0300-CFG1.CATPart
-        DIAG |   H311401-82.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-82.CATPart
-        DIAG |   H311401-81.CATPart | C:\Users\RENABREU\SmarTeam\Work\H311401-81.CATPart
-        DIAG |   NAS8303-7.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS8303-7.CATPart
-        DIAG |   NAS6604-40.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS6604-40.CATPart
-        DIAG |   NAS6604-25.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS6604-25.CATPart
-        DIAG |   NAS1802-3-8.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1802-3-8.CATPart
-        DIAG |   NAS1802-3-26.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1802-3-26.CATPart
-        DIAG |   NAS1149D0432K.CATPart | C:\Users\RENABREU\SmarTeam\Work\NAS1149D0432K.CATPart
-        DIAG |   MS24694-S74.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS24694-S74.CATPart
-        DIAG |   MS21043-4.CATPart | C:\Users\RENABREU\SmarTeam\Work\MS21043-4.CATPart
+        DIAG |   ... e mais 239 (lista cortada)
         DIAG | Nomes de automacao encontrados (266): CATIA.3DEXPOperation, CATIA.3DEXPOperation_ENOVIAV5, CATIA.Analysis, CATIA.Application, CATIA.Application.1, CATIA.Catalog, CATIA.Cgr, CATIA.Drawing, CATIA.Licensing, CATIA.Material, CATIA.Model, CATIA.Part, CATIA.Process, CATIA.Product, CATIA.Script, CATIA.Settings, CATIA.Shape, CATIA.System, GamesConfigServer.SmartPower, GamesConfigServer.SmartPower.1, outlspam.SmartScreenFactoryOutlook, qedit.SmartRenderEngine, qedit.SmartRenderEngine.1, SmApplic.SmConfig, SmApplic.SmEngine, SmApplic.SmFreeThreadedEngine, SmApplic.SmSession, SmApplic.SmStrings, SmartAboutDialog.SmarteamAbout, SmartBom2.SmBomPackage, SmartBom2.SmBomPackage.1, SmartBom2.SmEffectivity, SmartBom2.SmEffectivity.1, SmartBom2.SmParentLink, SmartBom2.SmParentLink.1, SmartBom2.SmPartLink, SmartBom2.SmPartLink.1, SmartBomConsolidation.SmBomConsolidationWizard, SmartBomGuiServices.SmBomGuiServices, SmartBomIxf.SmartBomIxfHelper, SmartBomIxf.SmartBomIxfHelper.1, SmartBomServices.SmBomServices, SmartBriefcase.SmBriefcase, SmartClientContextService.SmClientContextService, SmartClientServices.SmClientServices, SmartClientServices.SmClientServices.1, SmartConstants.SmConstants, SmartCustomFilter.SmRawFilterService, SmarTeam.Application, SmarTeam.SmApplication, SmarTeam.Solutions.Infrastructure.SmControlTable, SmarTeam.Solutions.Infrastructure.SmSettingFunctions, SmarTeam.Solutions.Infrastructure.SmTranslator, SmarTeam.Solutions.PLMDB.Application, SmarTeam.Solutions.PLMDB.GUI.Windows.ECADImportUI, SmarTeam.Solutions.PLMDB.GUI.Windows.ImportFromExcelUI, SmarTeam.Solutions.PLMDB.GUI.Windows.QuickCreateUI, SmarTeam.Solutions.PLMDB.GUI.Windows.QuickSearchUI, SmarTeam.Solutions.PLMDB.GUI.Windows.ReplaceTemporaryItemUI, SmarTeam.Solutions.PLMDB.GUI.Windows.SearchAndLinkUI, SmarTeam.Solutions.PLMDB.GUI.Windows.UploadDocumentsUI, SmarTeam.Solutions.PLMDB.WebApplication, SmarTeam.Std.Applications.Bom.Copy.CopyTool, Smarteam.Std.Applications.Bom.Editor.BomEditorGuestControl, Smarteam.Std.Applications.Bom.Editor.EditorApplication, SmarTeam.Std.Applications.WorkFlowTemplate.WorkFlowTemplate, SmarTeam.Std.Bom.Editor.Integration.ButtonMetaInfo, SmarTeam.Std.Client.VaultProcessor.Service.VaultProcessorService, SmarTeam.Std.Client.VaultProcessor.VaultProcessor, SmarTeam.Std.CustomAPI.UserDirectoryHash, SmarTeam.Std.DesignCopy.Plugin, SmarTeam.Std.DesignCopy.SmDesignCopy, SmarTeam.Std.ErrorHandling.UI.MessagesGUIHandler, Smarteam.Std.FilterEditor.FilterEditorHelper, SmarTeam.Std.Foundation.Data.Queries.QueriesManager, SmarTeam.Std.Foundation.ForeignObjects.ForeignObjectsService, SmarTeam.Std.Foundation.Logger.Context, SmarTeam.Std.Foundation.Logger.LoggerEx, SmarTeam.Std.Foundation.Queries.SmQueriesGroupManager, SmarTeam.Std.Foundation.SmPartBehavior.SmDocumentBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmInstanceLinkBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmPartBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmPartHierarchicalLinkBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmSpecificationLinkBehavior, SmarTeam.Std.Foundation.SmWorkFlowBehavior.SmAttachmentFolderToObjectLinkBehavior, SmarTeam.Std.Foundation.SmWorkFlowBehavior.SmProcessToAttachmentFolderLinkBehavior, SmarTeam.Std.FullTextSearch.Service.Client.FullTextSearchClient, SmarTeam.Std.Help.Help, SmarTeam.Std.Imaging.Thumbnails.ShellThumbnailExtractor, SmarTeam.Std.Imaging.Thumbnails.Thumbnail.ShellThumbnailExtractor, SmarTeam.Std.Integration.BulkLoader.BulkLoadDocument, SmarTeam.Std.Integration.BulkLoader.SmBulkLoader, Smarteam.Std.MenuConvertor.IxfMenuConvertor, SmarTeam.Std.MRU.SmMRUManager, SmarTeam.Std.Nls.TranslationUtils, SmarTeam.Std.Nls.Translator, SmarTeam.Std.Nls.TranslatorUpdate, SmarTeam.Std.PerformLCOperations.PerformLCOperations, SmarTeam.Std.Print.Preview.SmPrintPreview, SmarTeam.Std.Print.Preview.SmProfileCardDraw, SmarTeam.Std.RepliWeb.RepliWeb64, SmarTeam.Std.ReportConnector.OleDbProvider.OleDbComAdapter, SmarTeam.Std.Reports.GUI.Windows.DrawingListUI, SmarTeam.Std.Reports.GUI.Windows.ECRInformationUI, SmarTeam.Std.Reports.GUI.Windows.ItemByStateReportUI, SmarTeam.Std.Reports.GUI.Windows.ItemHistoryUI, SmarTeam.Std.Reports.GUI.Windows.ItemRelatedInformationUI, SmarTeam.Std.Reports.GUI.Windows.MultiLevelBOMReportUI, SmarTeam.Std.Reports.GUI.Windows.PartListUI, SmarTeam.Std.Reports.GUI.Windows.RelatedECRsInBOMUI, SmarTeam.Std.Reports.GUI.Windows.StandardItemsInBOMReportUI, SmarTeam.Std.Reports.GUI.Windows.TopItemsReportUI, SmarTeam.Std.SendMail.SendMailOutlook, SmarTeam.Std.SessionManagement.Authentication.Modules.AuthenticationHelper, SmarTeam.Std.SessionManagement.Service.Client.RuntimeHelper, Smarteam.std.SMO.Wrapper.Implementation.SMODatabase, Smarteam.std.SMO.Wrapper.Implementation.SMOFileGroups, Smarteam.std.SMO.Wrapper.Implementation.SMOLocalMSDEServers, Smarteam.std.SMO.Wrapper.Implementation.SMOLogin, Smarteam.std.SMO.Wrapper.Implementation.SMOLogins, Smarteam.std.SMO.Wrapper.Implementation.SMOSchema, Smarteam.std.SMO.Wrapper.Implementation.SMOSQLServer, Smarteam.std.SMO.Wrapper.Implementation.SMOUser, SmarTeam.Std.SystemConfiguration.Service.Client.ConfigurationHelper, SmarTeam.Std.SystemConfiguration.Service.Client.KeysCollection, SmarTeam.Std.ThumbnailGenerator.ThumbnailGenerator_X64, SmarTeam.Std.Vault.Client.Configuration.VaultClientConfigurationHelper, SmarTeam.Std.Vault.Client.VaultClient, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CloseSessionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CommitTransactionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CopyFileFromVaultToVaultDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.DeleteFileDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.FileExistsDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileAttributesDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileListDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFilePermissionsDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.KeepAliveDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.MoveFileFromVaultToVaultDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.OpenSessionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.PutFileDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.RollbackTransactionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.SetFileAttributesDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.SetFilePermissionsDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileAttributes, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileItem, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileItemCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileMaskDefinitionsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileResultsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Filter, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FilterPatternsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.LocalFileInfo, SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationDefinitionsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationError, SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationResultsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.RemoteFileInfo, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CloseSessionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CommitTransactionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CopyFileFromVaultToVaultResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.DeleteFileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.FileExistsResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileAttributesResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileListResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFilePermissionsResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.KeepAliveResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.MoveFileFromVaultToVaultResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.OpenSessionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.PutFileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.RollbackTransactionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.SetFileAttributesResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.SetFilePermissionsResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.TransactionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerInfo, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerOperationDefinitions, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServersOperationDefinitionsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerTicketsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServicesConfiguration, SmarTeam.Std.Vault.Common.Formatters.OperationDefinitionsFormatter, SmarTeam.Std.Vault.Common.Formatters.OperationResultsFormatter, SmarTeam.Std.Vault.Data.DataModelListHelper, SmarTeam.Std.Vault.Tickets.TicketBuilder, SmarTeam.Std.Web.Viewers.Markup.Definitions.COMDummy, SmarTeam.Std.Web.Viewers.Markup.Helpers.MarkupServerHelpers, SmarTeam.Std.Web.Viewers.Markup.Helpers.PortalIdRetriever, SmarTeam.Std.Windows.Forms.SplashScreen.SplashMovie, SmarTeam.Std.Windows.Forms.SplashScreen.SplashScreen, SmarTeam.Std.WrapperX64.RepliWebClass, SmarTeam.Std.X64.RepliWeb, Smarteam.Std.xCAD.RepCalcProxy.RepCalcProxy, SmarTeam.Std._3dxmlConverter.Convert3dxml, SmarTeamInternal.SmLifeCycleEvaluateReport, SmarTeamInternal.SmUserAccountManagement, SmarteamWebHooks.WSC, SmarteamWebHooks.WSC.1.00, SmartFavorites.SmFavoriteObject, SmartFlow.SmFlowRepresentation, SmartFlow.SmFlowStore, SmartFTSClient.SmFullTextSearch, SmartFTSClientUI.SmFullTextSearchUI, SmartGraph.SmBfsGraphIterator, SmartGraph.SmBfsGraphIterator.1, SmartGraph.SmDfsGraphIterator, SmartGraph.SmDfsGraphIterator.1, SmartGraph.SmGraph, SmartGraph.SmGraph.1, SmartGraph.SmGraphConnectorType, SmartGraph.SmGraphConnectorType.1, SmartGraph.SmGraphConnectorTypes, SmartGraph.SmGraphConnectorTypes.1, SmartGuiServices.SmApplicationData, SmartGuiServices.SmApplicationData.1, SmartGuiServices.SmGuiServices, SmartGuiServices.SmGuiServices.1, SmartGuiServices.SmHostEvent, SmartGuiServices.SmHostEvent.1, SmartGuiServices.SmScreenParameters, SmartGuiServices.SmScreenParameters.1, SmartIEViewer.SmIEViewer, SmartIEViewer.TeDrawingsEvents, SmartInet.HttpConnection, SmartInet.HttpConnection.1, SmartInet.HttpUtils, SmartInet.HttpUtils.1, SmartInternalOperationDependencies.SmOperationDependenciesStore, SmartIXF1.SmIxfExternalSchemaReader, SmartIXF1.SmIxfExternalSchemaReader.1.0, SmartIXF1.SmIxfExternalSchemaWriter, SmartIXF1.SmIxfExternalSchemaWriter.1.0, SmartIXF1.SmIxfReader, SmartIXF1.SmIxfReader.1.0, SmartIXF1.SmIxfStdHelper, SmartIXF1.SmIxfStdHelper.1.0, SmartIXF1.SmIxfWriter, SmartIXF1.SmIxfWriter.1.0, SmartMassLifeCycleOperation.SmLifeCycleManager, SmartMenu.SmMenu, SmartMenu.SmMenuDbStorage, SmartMessages.SmMessageStore, SmartProgress.SmProgressAccess, SmartQueryHelper.SmSavedQueriesHelper, SmartQueryHelper.SqlParserHelper, SmartQueryHelper.SqlWhereParserHelper, SmartQuickReport.GenerateRpt, SmartQuickReport.PrinterControl, SmartRecordList.ColumnsChangeEvent, SmartRecordList.ColumnsChangeEvent.1, SmartRecordList.MutableColumns, SmartRecordList.MutableColumns.1, SmartRecordList.MutableRecordList, SmartRecordList.MutableRecordList.1, SmartRecordList.PropertyChangeEvent, SmartRecordList.PropertyChangeEvent.1, SmartRecordList.RecordChangeEvent, SmartRecordList.RecordChangeEvent.1, SmartRecordList.RecordListChangeEvent, SmartRecordList.RecordListChangeEvent.1, SmartRecordList.RecordListUtils, SmartRecordList.RecordListUtils.1, SmartRecordList.RecordsFactory, SmartRecordList.RecordsFactory.1, SmartScripts.SmVBScriptEngine, SmartServerHookStd.SmDispatch, SmartVaults.SmVaults, SmartXml.SmXmlService
-        DIAG | SmarTeam: GetActiveObject(SmApplic.SmApplication) falhou: (-2147221005, 'Invalid class string', None, None)
-        DIAG | SmarTeam: Dispatch(SmApplic.SmApplication) falhou: (-2147221005, 'Invalid class string', None, None)
         DIAG | SmarTeam: GetActiveObject(SmarTeam.Application) OK
+        DIAG | SmarTeam: membros de Application (SmarTeam.Application) (16): AuthorizeAccess(Password) [metodo], Engine [propriedade], GetFlowStoreService(Session) [metodo], GetGUIService(Session) [metodo], GetIntegrationGUITools(Session) [metodo], GetIntegrationTools(Session) [metodo], GetInterfaceService(Session) [metodo], GetMessagesService(Session) [metodo], InitializeSmarTeamSession(BasicSession) [metodo], InitializeSmarTeamSessionExt(BasicSession) [metodo], NewRecord [metodo], NewRecordList [metodo], Quit [metodo], Show [metodo], Visible [propriedade], WindowHandle [propriedade]
         DIAG | SmarTeam: Engine OK
-        DIAG | SmarTeam: conectado via SmarTeam.Application, mas falhou ao ler Engine/Sessions: 'function' object has no attribute 'Count'
+        DIAG | SmarTeam: membros de Engine (28): AuthorizeAccess(Password) [metodo], Config [propriedade], ConfigurationName [propriedade], Constants [propriedade], CreateObject(ProgID, Location) [metodo], CreateSession(ApplicationName, ConfigurationName) [metodo], Databases(Index) [propriedade], DatabasesCount [propriedade], DemoMode [propriedade], FindDatabase(DatabaseAlias, DataBasePassword) [metodo], FindDatabaseByDatabaseIdentifier(DatabaseIdentifier) [metodo], FindDatabaseByReplicaIdentifier(Identifier) [metodo], FindSession(SessionName) [metodo], FindSessionByDatabaseAlias(DatabaseAlias) [metodo], GetDatabaseAlliasesList [metodo], GetInitFlags [metodo], GlobalData [propriedade], Init(ConfigurationName) [metodo], LoadLibrary(LibraryName) [metodo], ProductName [propriedade], ReloadDatabasesList [metodo], SaveDatabasesList(DefaultDatabaseAlias, DefaultDatabasePassword, PasswordIsEncoded) [metodo], ServerMode [propriedade], Sessions(Index) [propriedade], SessionsCount [propriedade], SetInitFlags(Flags) [metodo], Terminate [metodo], UseMultiLanguage [propriedade]
+        DIAG | SmarTeam: sessao: Sessions(0) OK
+        DIAG | SmarTeam: membros de Session (35): _Obsolete1 [propriedade], ApplicationName [propriedade], CheckDatabaseDesignation [propriedade], Close [metodo], Config [propriedade], ConfigurationName [propriedade], Constants [propriedade], Database [propriedade], DatabaseConnection [propriedade], DefaultLanguage [propriedade], DefaultLanguageID [propriedade], Engine [propriedade], GetService(ProgID) [metodo], GlobalData [propriedade], Init(SmEngine, ApplicationName, ConfigurationName) [metodo], IsServiceEnabled(ProgID, Reason) [metodo], LastOperationResults [propriedade], MetaInfo [propriedade], MultiLanguageInfo [propriedade], NewSmStrings [metodo], NewVariantList [metodo], ObjectStore [propriedade], OpenDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo], OpenForeignDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo], OpenWizardDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo], Services [propriedade], SessionName [propriedade], SmSecurity [propriedade], UseMultiLanguage [propriedade], UserLoggedOn [propriedade], UserLogin(UserName, Password) [metodo], UserLoginSecure(UserName, Password, PasswordIsEncrypted) [metodo], UserLogoff [metodo], UserMetaInfo [propriedade], USID [propriedade]
+[OK]    CRF SJ_CRProcess-028424_CRF.xlsb:
+        cabecalho na linha 8 do Excel
+          pn_afetado   coluna D = [AFFECTED P/N]
+          rev_afetada  coluna E = [P/N REVISION AFFECTED]
+          pn_novo      coluna F = [NEW P/N OR REVISION]
+          rev_nova     coluna G = [P/N NEW REVISION]
+          descricao    coluna Q = [PN DESCRIPTION]
+        Tabela Design Impact: 495 linha(s) com PN
+          linha 9: 197-75333-401 (NC) -> 197-75333-403 (NC) | reidentificacao 197-75333-401 -> 197-75333-403 | SIDEWALL BASIC-KIT, RH
+          linha 10: H245212-501 (NC) -> H245212-511 (NC) | reidentificacao H245212-501 -> H245212-511 | SPLINE, SIDEWALL ASSY
+          linha 11: - (-) -> H245212-511-CFG1 (NC) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | SPLINE, SIDEWALL ASSY
+          linha 12: H245212-501-CFG1 (NC) -> H245212-511-CFG2 (NC) | reidentificacao H245212-501-CFG1 -> H245212-511-CFG2 | SPLINE, SIDEWALL ASSY
+          linha 13: H245212-501-CFG2 (NC) -> H245212-511-CFG3 (NC) | reidentificacao H245212-501-CFG2 -> H245212-511-CFG3 | SPLINE, SIDEWALL ASSY
+          linha 14: H245212-501-CFG4 (NC) -> H245212-511-CFG4 (NC) | reidentificacao H245212-501-CFG4 -> H245212-511-CFG4 | SPLINE, SIDEWALL ASSY
+          linha 15: H245212-501-CFG5 (NC) -> H245212-511-CFG5 (NC) | reidentificacao H245212-501-CFG5 -> H245212-511-CFG5 | SPLINE, SIDEWALL ASSY
+          linha 16: H245212-501-CFG10 (NC) -> H245212-511-CFG10 (NC) | reidentificacao H245212-501-CFG10 -> H245212-511-CFG10 | SPLINE, SIDEWALL ASSY
+          linha 17: H245212-1-RFD (NC) -> H245212-11 (NC) | reidentificacao H245212-1-RFD -> H245212-11 | SPLINE, SIDEWALL
+          linha 18: H245212-1 (NC) -> H245212-11-CFG1 (NC) | reidentificacao H245212-1 -> H245212-11-CFG1 | SPLINE, SIDEWALL
+          linha 19: - (-) -> H245212-11-CFG3 (NC) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | SPLINE, SIDEWALL
+          linha 20: - (-) -> H245212-11-CFG4 (NC) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | SPLINE, SIDEWALL
+          linha 21: - (-) -> H245212-11-CFG5 (NC) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | SPLINE, SIDEWALL
+          linha 22: - (-) -> H245212-11-CFG10 (NC) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | SPLINE, SIDEWALL
+          linha 23: 197-76962-401 (NC) -> 197-76962-403 (NC) | reidentificacao 197-76962-401 -> 197-76962-403 | SIDEWALL ASSY
+          linha 24: 197-81110-411 (NC) -> 197-81110-413 (NC) | reidentificacao 197-81110-411 -> 197-81110-413 | SIDEWALL ASSY
+          linha 25: 197-81112-411 (NC) -> 197-81112-413 (NC) | reidentificacao 197-81112-411 -> 197-81112-413 | SIDEWALL ASSY
+          linha 26: 197-75321-411 (NC) -> 197-75321-413 (NC) | reidentificacao 197-75321-411 -> 197-75321-413 | SIDEWALL ASSY
+          linha 27: 197-75327-413 (NC) -> 197-75327-415 (NC) | reidentificacao 197-75327-413 -> 197-75327-415 | SIDEWALL ASSY
+          linha 28: 197-76963-401 (NC) -> 197-76963-403 (NC) | reidentificacao 197-76963-401 -> 197-76963-403 | SIDEWALL BASIC - KIT, LH
+          linha 29: 197-81111-413 (NC) -> 197-81111-415 (NC) | reidentificacao 197-81111-413 -> 197-81111-415 | SIDEWALL BASIC KIT - LH, AFT
+          linha 30: 197-75322-411 (NC) -> 197-75322-413 (NC) | reidentificacao 197-75322-411 -> 197-75322-413 | SIDEWALL BASIC KIT - RH, FWD
+          linha 31: 197-82802-413 (NC) -> 197-82802-415 (NC) | reidentificacao 197-82802-413 -> 197-82802-415 | SIDEWALL BASIC KIT - RH, AFT
+          linha 32: 197-75326-407 (NC) -> 197-75326-409 (NC) | reidentificacao 197-75326-407 -> 197-75326-409 | SIDEWALL BASIC KIT - LH, FWD
+          linha 33: 197-75324-413 (NC) -> 197-75324-415 (NC) | reidentificacao 197-75324-413 -> 197-75324-415 | SIDEWALL ASSY
+          linha 34: 197-75338-419 (NC) -> 197-75338-423 (NC) | reidentificacao 197-75338-419 -> 197-75338-423 | SIDEWALL DIVIDER LH, CTL I, KIT INSTL
+          linha 35: 197-75303-419 (NC) -> 197-75303-423 (NC) | reidentificacao 197-75303-419 -> 197-75303-423 | SIDEWALL BASIC - KIT, LH
+          linha 36: 197-75329-407 (NC) -> 197-75329-409 (NC) | reidentificacao 197-75329-407 -> 197-75329-409 | SIDEWALL W4 KIT, LH
+          linha 37: 197-86058-403 (NC) -> 197-86058-405 (NC) | reidentificacao 197-86058-403 -> 197-86058-405 | SIDEWALL W4 KIT, RH
+          linha 38: 197-86173-401 (NC) -> 197-86173-403 (NC) | reidentificacao 197-86173-401 -> 197-86173-403 | SIDEWALL KIT AFT, 4LH, 4LSTC-34
+          linha 39: 197-86544-401 (NC) -> 197-86544-405 (NC) | reidentificacao 197-86544-401 -> 197-86544-405 | SIDEWALL 3RD LAV KIT, RHS AFT
+          linha 40: 197-76801-869 (NC) -> 197-76801-871 (NC) | reidentificacao 197-76801-869 -> 197-76801-871 | OHBIN, FWD STD INSTL LH
+          linha 41: H311701-573 (NC) -> H311703-509 (NC) | reidentificacao H311701-573 -> H311703-509 | SPLINE ASSY
+          linha 42: H311701-573-CFG1 (NC) -> H311703-509-CFG1 (NC) | reidentificacao H311701-573-CFG1 -> H311703-509-CFG1 | SPLINE ASSY
+          linha 43: H311701-573-CFG2 (NC) -> H311703-509-CFG2 (NC) | reidentificacao H311701-573-CFG2 -> H311703-509-CFG2 | SPLINE ASSY
+          linha 44: H311801-59 (NC) -> H311801-69 (NC) | reidentificacao H311801-59 -> H311801-69 | SPLINE
+          linha 45: H311801-59-CFG1 (NC) -> H311801-69-CFG1 (NC) | reidentificacao H311801-59-CFG1 -> H311801-69-CFG1 | SPLINE
+          linha 46: H311801-59-CFG2 (NC) -> H311801-69-CFG2 (NC) | reidentificacao H311801-59-CFG2 -> H311801-69-CFG2 | SPLINE
+          linha 47: 197-83497-869 (NC) -> 197-83497-871 (NC) | reidentificacao 197-83497-869 -> 197-83497-871 | OHB - STD, AFT LH INST
+          linha 48: 197-76802-869 (NC) -> 197-76802-871 (NC) | reidentificacao 197-76802-869 -> 197-76802-871 | OHBIN INSTALLATION, FWD STD RH
+          linha 49: 197-83498-869 (NC) -> 197-83498-871 (NC) | reidentificacao 197-83498-869 -> 197-83498-871 | OHB - STD, AFT RH INST
+          linha 50: 197-76818-873 (NC) -> 197-76818-875 (NC) | reidentificacao 197-76818-873 -> 197-76818-875 | OVERHEAD OWE BINS, LH, COLLECTOR
+          linha 51: 197-76819-873 (NC) -> 197-76819-875 (NC) | reidentificacao 197-76819-873 -> 197-76819-875 | OVERHEAD OWE BINS, RH, COLLECTOR
+          linha 52: 197-83866-845 (NC) -> 197-83866-847 (NC) | reidentificacao 197-83866-845 -> 197-83866-847 | OHBIN INSTALLATION, RH, G220
+          linha 53: H311707-537 (NC) -> H311705-583 (NC) | reidentificacao H311707-537 -> H311705-583 | SPLINE ASSY, ENDCAP, AFT LH
+          linha 54: H311707-537-CFG1 (NC) -> H311705-583-CFG1 (NC) | reidentificacao H311707-537-CFG1 -> H311705-583-CFG1 | SPLINE ASSY, ENDCAP, AFT LH
+          linha 55: H311823-23 (NC) -> H311804-85 (NC) | reidentificacao H311823-23 -> H311804-85 | SPLINE, ENDCAP, AFT LH
+          linha 56: H311823-23-CFG1 (NC) -> H311804-85-CFG1 (NC) | reidentificacao H311823-23-CFG1 -> H311804-85-CFG1 | SPLINE, ENDCAP, AFT LH
+          linha 57: 197-83826-835 (NC) -> 197-83826-837 (NC) | reidentificacao 197-83826-835 -> 197-83826-837 | OHBIN INSTALLATION, LH, W2
+          linha 58: H311702-599 (NC) -> H311703-567 (NC) | reidentificacao H311702-599 -> H311703-567 | BLADE SEAL SPLINE ASSY, ENDCAP, FWD
+          linha 59: H311702-599-CFG1 (NC) -> H311703-567-CFG1 (NC) | reidentificacao H311702-599-CFG1 -> H311703-567-CFG1 | BLADE SEAL SPLINE ASSY, ENDCAP, FWD
+          linha 60: H311815-1 (NC) -> H311815-67 (NC) | reidentificacao H311815-1 -> H311815-67 | BLADE SEAL SPLINE, ENDCAP, FWD
+          linha 61: H311815-1-CFG1 (NC) -> H311815-67-CFG1 (NC) | reidentificacao H311815-1-CFG1 -> H311815-67-CFG1 | BLADE SEAL SPLINE, ENDCAP, FWD
+          linha 62: 197-83862-869 (NC) -> 197-83862-871 (NC) | reidentificacao 197-83862-869 -> 197-83862-871 | OHBIN INSTALLATION, RH, W4
+          linha 63: H311703-501 (NC) -> H311703-575 (NC) | reidentificacao H311703-501 -> H311703-575 | SPLINE ASSY
+          linha 64: H311703-501-CFG1 (NC) -> H311703-575-CFG1 (NC) | reidentificacao H311703-501-CFG1 -> H311703-575-CFG1 | SPLINE ASSY
+          linha 65: H311815-23 (NC) -> H311815-71 (NC) | reidentificacao H311815-23 -> H311815-71 | SPLINE
+          linha 66: H311815-23-CFG1 (NC) -> H311815-71-CFG1 (NC) | reidentificacao H311815-23-CFG1 -> H311815-71-CFG1 | SPLINE
+          linha 67: 197-83861-867 (NC) -> 197-83861-869 (NC) | reidentificacao 197-83861-867 -> 197-83861-869 | OHBIN INSTALLATION, LH, W4
+          linha 68: 197-83863-831 (NC) -> 197-83863-837 (NC) | reidentificacao 197-83863-831 -> 197-83863-837 | OHB - STD INSTL, POS 2 LH
+          linha 69: 197-83864-829 (NC) -> 197-83864-835 (NC) | reidentificacao 197-83864-829 -> 197-83864-835 | OHB - STD INSTL, POS 3 LH
+          linha 70: 197-83865-829 (NC) -> 197-83865-835 (NC) | reidentificacao 197-83865-829 -> 197-83865-835 | OHB - STD INSTL, POS 4 LH
+          linha 71: 197-75250-835 (C) -> REVISION (D) | revisao de 197-75250-835 | OHBIN INSTALLATION, LH, W4
+          linha 72: 197-86241-803 (C) -> REVISION (D) | revisao de 197-86241-803 | OHBIN, STD INSTL RH
+          linha 73: 197-83877-823 (NC) -> REVISION (A) | revisao de 197-83877-823 | OHBIN, FWD, INSTL RH
+          linha 74: 197-75253-835 (NC) -> REVISION (A) | revisao de 197-75253-835 | OVHD OPTIONAL DIVIDER,LH,FWD, COLLECTOR
+          linha 75: 197-83878-821 (C) -> REVISION (D) | revisao de 197-83878-821 | OHBIN, CONICAL INSTL RH
+          linha 76: 197-75256-827 (NC) -> REVISION (A) | revisao de 197-75256-827 | OHBIN STD INSTL, POS 4
+          linha 77: 197-75270-827 (NC) -> REVISION (A) | revisao de 197-75270-827 | OHBIN STD INSTL, POS 3
+          linha 78: 197-75271-823 (C) -> REVISION (D) | revisao de 197-75271-823 | OHBIN STD INSTL, POS 2
+          linha 79: 197-90212-801 (NC) -> 197-90212-803 (NC) | reidentificacao 197-90212-801 -> 197-90212-803 | OHBIN INSTALLATION, RH, G220
+          linha 80: 197-90209-801 (NC) -> 197-90209-803 (NC) | reidentificacao 197-90209-801 -> 197-90209-803 | OHBIN INSTALLATION, RH, W4
+          linha 81: 197-83870-829 (NC) -> 197-83870-831 (NC) | reidentificacao 197-83870-829 -> 197-83870-831 | OHBIN INSTALLATION, LH, W2
+          linha 82: 197-90216-801 (NC) -> 197-90216-803 (NC) | reidentificacao 197-90216-801 -> 197-90216-803 | OHBIN INSTALLATION, LH, W4
+          linha 83: 197-75252-825 (NC) -> REVISION (A) | revisao de 197-75252-825 | OHBIN INSTALLATION, RH, G220
+          linha 84: 197-75393-825 (NC) -> REVISION (A) | revisao de 197-75393-825 | OVHD OPTIONAL DIVIDER, FWD LH , FC, COLLECTOR
+          linha 85: H311711-511 (NC) -> H311711-517 (NC) | reidentificacao H311711-511 -> H311711-517 | SPLINE ASSY, FIRST CLASS
+          linha 86: H311711-511-CFG1 (NC) -> H311711-517-CFG1 (NC) | reidentificacao H311711-511-CFG1 -> H311711-517-CFG1 | SPLINE ASSY, FIRST CLASS
+          linha 87: H311823-47 (NC) -> H311815-69 (NC) | reidentificacao H311823-47 -> H311815-69 | SPLINE, FIRST CLASS
+          linha 88: H311823-47-CFG1 (NC) -> H311815-69-CFG1 (NC) | reidentificacao H311823-47-CFG1 -> H311815-69-CFG1 | SPLINE, FIRST CLASS
+          linha 89: 197-86427-803 (B) -> REVISION (C) | revisao de 197-86427-803 | OVHD CONICAL, TRANSITION & ENDCAP KIT RH, COLLECTOR
+          linha 90: 197-75269-827 (NC) -> REVISION (A) | revisao de 197-75269-827 | OVHD FIRST CLASS 65", COLLECTOR
+          linha 91: H311711-507 (NC) -> H311711-515 (NC) | reidentificacao H311711-507 -> H311711-515 | SPLINE ASSY, FIRST CLASS
+          linha 92: H311711-507-CFG1 (NC) -> H311711-515-CFG1 (NC) | reidentificacao H311711-507-CFG1 -> H311711-515-CFG1 | SPLINE ASSY, FIRST CLASS
+          linha 93: H311812-7 (NC) -> H311812-11 (NC) | reidentificacao H311812-7 -> H311812-11 | SPLINE, FIRST CLASS
+          linha 94: H311812-7-CFG1 (NC) -> H311812-11-CFG1 (NC) | reidentificacao H311812-7-CFG1 -> H311812-11-CFG1 | SPLINE, FIRST CLASS
+          linha 95: 197-75268-819 (C) -> REVISION (D) | revisao de 197-75268-819 | OVHD FIRST CLASS 65", COLLECTOR
+          linha 96: 197-75255-817 (C) -> REVISION (D) | revisao de 197-75255-817 | OVHD FIRST CLASS TRASITION IV, COLLECTOR
+          linha 97: 197-75255-419 (B) -> REVISION (C) | revisao de 197-75255-419 | OVHD FIRST CLASS TRASITION, KIT 4
+          linha 98: H311956-107 (B) -> H311956-109 (NC) | reidentificacao H311956-107 -> H311956-109 | FIRST CLASS TRANSITION, TEMP SENSOR ACCESS, SLOT 4
+          linha 99: H311711-505 (NC) -> H311711-513 (NC) | reidentificacao H311711-505 -> H311711-513 | SPLINE ASSY, FIRST CLASS
+          linha 100: H311711-505-CFG1 (NC) -> H311711-513-CFG1 (NC) | reidentificacao H311711-505-CFG1 -> H311711-513-CFG1 | SPLINE ASSY, FIRST CLASS
+          linha 101: H311814-69 (A) -> H311815-75 (NC) | reidentificacao H311814-69 -> H311815-75 | SPLINE, FIRST CLASS
+          linha 102: H311814-69-CFG1 (A) -> H311815-75-CFG1 (NC) | reidentificacao H311814-69-CFG1 -> H311815-75-CFG1 | SPLINE, FIRST CLASS
+          linha 103: 197-84315-865 (NC) -> 197-84315-867 (NC) | reidentificacao 197-84315-865 -> 197-84315-867 | OVERHEAD OWE BINS, LH, COLLECTOR
+          linha 104: 197-84316-863 (NC) -> 197-84316-865 (NC) | reidentificacao 197-84316-863 -> 197-84316-865 | OHBIN INSTALLATION, OWE RH
+          linha 105: 197-84255-833 (NC) -> 197-84255-837 (NC) | reidentificacao 197-84255-833 -> 197-84255-837 | OHBIN INSTALLATION, RH, G235
+          linha 106: 197-83844-837 (NC) -> 197-83844-841 (NC) | reidentificacao 197-83844-837 -> 197-83844-841 | OHBIN INSTALLATION, LH, S215
+          linha 107: 197-84256-857 (NC) -> REVISION (A) | revisao de 197-84256-857 | OHBIN INSTALLATION, RH, W4
+          linha 108: 197-84431-867 (NC) -> 197-84431-869 (NC) | reidentificacao 197-84431-867 -> 197-84431-869 | OHBIN INSTALLATION, RH, W4
+          linha 109: 197-84432-827 (B) -> 197-84432-829 (NC) | reidentificacao 197-84432-827 -> 197-84432-829 | OHBIN INSTALLATION, LH, W4
+          linha 110: 197-84435-813 (C) -> 197-84435-815 (NC) | reidentificacao 197-84435-813 -> 197-84435-815 | OVHD FIRST CLASS TRANSITION I, COLLECTOR
+          linha 111: 197-84428-813 (C) -> REVISION (D) | revisao de 197-84428-813 | OHBIN INSTALLATION, RH, W4
+          linha 112: 197-84434-813 (C) -> REVISION (D) | revisao de 197-84434-813 | OHB FIRST CLASS 65", POS 3LH, INSTL
+          linha 113: 197-84437-813 (C) -> 197-84437-815 (NC) | reidentificacao 197-84437-813 -> 197-84437-815 | OVHD FIRST CLASS 65", COLLECTOR
+          linha 114: 197-84436-815 (NC) -> 197-84436-817 (NC) | reidentificacao 197-84436-815 -> 197-84436-817 | OHBIN INSTALLATION, LH, W2 FC
+          linha 115: 197-90201-801 (NC) -> 197-90201-803 (NC) | reidentificacao 197-90201-801 -> 197-90201-803 | OHBIN INSTALLATION, LH, W2
+          linha 116: 197-84588-817 (NC) -> REVISION (A) | revisao de 197-84588-817 | OHBIN INSTALLATION, RH, G235
+          linha 117: 197-84589-817 (NC) -> REVISION (A) | revisao de 197-84589-817 | OHBIN INSTALLATION, RH, W4
+          linha 118: 197-84616-809 (NC) -> REVISION (A) | revisao de 197-84616-809 | OHBIN INSTALLATION, LH, W4
+          linha 119: 197-84812-827 (NC) -> 197-84812-829 (NC) | reidentificacao 197-84812-827 -> 197-84812-829 | OHBIN INSTALLATION, LH, S215
+          linha 120: 197-84813-863 (NC) -> 197-84813-865 (NC) | reidentificacao 197-84813-863 -> 197-84813-865 | OHBIN INSTALLATION, RH, W4
+          linha 121: 197-84814-865 (NC) -> 197-84814-867 (NC) | reidentificacao 197-84814-865 -> 197-84814-867 | OHBIN INSTALLATION, LH, W4
+          linha 122: 197-83575-815 (NC) -> REVISION (A) | revisao de 197-83575-815 | OHBIN INSTALLATION, TRANSITION STEP 3
+          linha 123: 197-83575-415 (NC) -> REVISION (A) | revisao de 197-83575-415 | OHBIN KIT LIST, TRANSITION STEP 3
+          linha 124: H311953-113 (NC) -> H311953-115 (NC) | reidentificacao H311953-113 -> H311953-115 | FIRST CLASS TRANSITION, STEP 3
+          linha 125: 197-90029-811 (NC) -> REVISION (A) | revisao de 197-90029-811 | OHBIN INSTALLATION, RH, G220
+          linha 126: 197-90021-813 (NC) -> REVISION (A) | revisao de 197-90021-813 | OVHD 1ST CLASS, WINDSCREEN, LH COLLECTOR
+          linha 127: 197-86018-807 (B) -> REVISION (C) | revisao de 197-86018-807 | OHB - STD INSTL, POS 2 LH
+          linha 128: 197-90023-809 (NC) -> REVISION (A) | revisao de 197-90023-809 | OVHD OPTIONAL G235 FWD, COLLECTOR WITH EE PROVISIONS
+          linha 129: 197-90027-807 (B) -> 197-90027-809 (NC) | reidentificacao 197-90027-807 -> 197-90027-809 | OVERHEAD BIN,L4,RH,INSTL
+          linha 130: 197-86243-855 (NC) -> REVISION (A) | revisao de 197-86243-855 | OHBIN INSTALLATION, LH, S434
+          linha 131: 197-90109-811 (NC) -> REVISION (A) | revisao de 197-90109-811 | OVHD BASIC KIT, AFT LH, COLLECTOR
+          linha 132: 197-90106-857 (NC) -> REVISION (A) | revisao de 197-90106-857 | OVHD BASIC KIT, FWD RH, COLLECTOR
+          linha 133: 197-90107-811 (NC) -> REVISION (A) | revisao de 197-90107-811 | OHBIN INSTALLATION, POS 2 LH
+          linha 134: 197-90108-811 (NC) -> REVISION (A) | revisao de 197-90108-811 | OHBIN INSTALLATION, POS 4 LH
+          linha 135: 197-90105-811 (NC) -> REVISION (A) | revisao de 197-90105-811 | OVHB OPTIONAL G220 FWD, COLLECTOR WITH EE PROVISIONS
+          linha 136: 197-86054-855 (NC) -> 197-86054-857 (NC) | reidentificacao 197-86054-855 -> 197-86054-857 | OHBIN INSTALLATION, RH, W4
+          linha 137: 197-90031-855 (NC) -> REVISION (A) | revisao de 197-90031-855 | OVERHEAD BIN, AFT, W4, LH INSTALL, COLLECTOR
+          linha 138: 197-90035-807 (D) -> REVISION (E) | revisao de 197-90035-807 | OVHD BASIC KIT LH, COLLECTOR
+          linha 139: 197-86174-805 (G) -> REVISION (H) | revisao de 197-86174-805 | OHBIN INSTALLATION, RH
+          linha 140: 197-90147-803 (C) -> REVISION (D) | revisao de 197-90147-803 | OHBIN STD INSTL, POS 2
+          linha 141: 197-76857-819 (NC) -> REVISION (A) | revisao de 197-76857-819 | OHB INSTALLATION, LH, S215
+          linha 142: 197-90036-855 (NC) -> REVISION (A) | revisao de 197-90036-855 | OHB - CONICAL, INSTL RH, L4
+          linha 143: 197-90129-817 (NC) -> REVISION (A) | revisao de 197-90129-817 | OVHD BASIC KIT LH, COLLECTOR
+          linha 144: 197-75266-877 (NC) -> REVISION (A) | revisao de 197-75266-877 | OHBIN INSTALLATION, RH
+          linha 145: 197-86122-809 (NC) -> REVISION (A) | revisao de 197-86122-809 | OHBIN STD INSTL, POS 2
+          linha 146: 197-90128-809 (NC) -> REVISION (A) | revisao de 197-90128-809 | OVHD OPTIONAL G220 FWD, COLLECTOR WITH EE PROVISIONS
+          linha 147: 197-90131-807 (NC) -> REVISION (A) | revisao de 197-90131-807 | OVHD OPTIONAL S210,LH,FWD, COLLECTOR
+          linha 148: 197-90130-857 (NC) -> REVISION (A) | revisao de 197-90130-857 | OVERHEAD BIN, W4, RH, INSTL
+          linha 149: 197-86344-857 (NC) -> 197-86344-859 (NC) | reidentificacao 197-86344-857 -> 197-86344-859 | OHBIN INSTALLATION, FWD STD RH
+          linha 150: 197-86345-855 (NC) -> 197-86345-857 (NC) | reidentificacao 197-86345-855 -> 197-86345-857 | OHBIN INSTALLATION, RH, W4
+          linha 151: 197-86479-807 (NC) -> REVISION (A) | revisao de 197-86479-807 | OHBIN, STD INSTL LH
+          linha 152: 197-86480-809 (NC) -> REVISION (A) | revisao de 197-86480-809 | OHBIN, STD INSTL RH
+          linha 153: 197-86481-807 (NC) -> REVISION (A) | revisao de 197-86481-807 | OHBIN FIRST CLASS TRASITION V, COLLECTOR
+          linha 154: 197-86481-407 (NC) -> REVISION (A) | revisao de 197-86481-407 | OHBIN FC TRANSITION, TEMP SENSOR ACCESS, POS 3LH, KIT LIST
+          linha 155: H311955-107 (NC) -> H311955-109 (NC) | reidentificacao H311955-107 -> H311955-109 | FIRST CLASS TRANSITION, TEMP SENSOR ACCESS, STEP 5
+          linha 156: 197-86484-805 (NC) -> REVISION (A) | revisao de 197-86484-805 | OHBIN STD TEMP SENSOR INSTL, POS 4
+          linha 157: 197-86482-803 (NC) -> REVISION (A) | revisao de 197-86482-803 | OHBIN, FWD, INSTL RH
+          linha 158: 197-86483-853 (NC) -> REVISION (A) | revisao de 197-86483-853 | OHBIN CONICAL INSTAL, RH, W4
+          linha 159: 197-90175-853 (NC) -> REVISION (A) | revisao de 197-90175-853 | OHBIN INSTALLATION, RH, W4
+          linha 160: 197-86725-807 (NC) -> REVISION (A) | revisao de 197-86725-807 | OVHD BASIC KIT LH, COLLECTOR
+          linha 161: 197-86730-853 (NC) -> REVISION (A) | revisao de 197-86730-853 | OHBIN CONICAL INSTAL, RH, W4
+          linha 162: 197-86880-805 (NC) -> 197-86880-807 (NC) | reidentificacao 197-86880-805 -> 197-86880-807 | OHB - STD, AFT LH INST
+          linha 163: 197-90185-853 (NC) -> 197-90185-855 (NC) | reidentificacao 197-90185-853 -> 197-90185-855 | OHBIN INSTALLATION, LH, W4
+          linha 164: 197-90184-803 (NC) -> 197-90184-805 (NC) | reidentificacao 197-90184-803 -> 197-90184-805 | OHBIN INSTALLATION, LH, W2
+          linha 165: 197-76801-831 (NC) -> 197-76801-835 (NC) | reidentificacao 197-76801-831 -> 197-76801-835 | OHBIN, FWD STD INSTL LH
+          linha 166: 197-90205-801 (NC) -> 197-90205-803 (NC) | reidentificacao 197-90205-801 -> 197-90205-803 | OVHD BASIC KIT, AFT LH, COLLECTOR
+          linha 167: 197-90204-801 (NC) -> 197-90204-803 (NC) | reidentificacao 197-90204-801 -> 197-90204-803 | OVHD BASIC KIT, FWD RH, COLLECTOR
+          linha 168: 197-90206-801 (NC) -> 197-90206-803 (NC) | reidentificacao 197-90206-801 -> 197-90206-803 | OVHD BASIC KIT, AFT RH, COLLECTOR
+          linha 169: 197-90200-801 (NC) -> 197-90200-803 (NC) | reidentificacao 197-90200-801 -> 197-90200-803 | OVHB OPTIONAL G220 FWD, COLLECTOR WITH EE PROVISIONS
+          linha 170: H311705-547 (NC) -> H311705-585 (NC) | reidentificacao H311705-547 -> H311705-585 | SPLINE ASSY, ENDCAP, AFT LH
+          linha 171: H311705-547-CFG1 (NC) -> H311705-585-CFG1 (NC) | reidentificacao H311705-547-CFG1 -> H311705-585-CFG1 | SPLINE ASSY, ENDCAP, AFT LH
+          linha 172: H311804-43 (NC) -> H311804-87 (NC) | reidentificacao H311804-43 -> H311804-87 | SPLINE, ENDCAP, AFT LH
+          linha 173: H311804-43-CFG1 (NC) -> H311804-87-CFG1 (NC) | reidentificacao H311804-43-CFG1 -> H311804-87-CFG1 | SPLINE, ENDCAP, AFT LH
+          linha 174: 197-83863-827 (NC) -> 197-83863-833 (NC) | reidentificacao 197-83863-827 -> 197-83863-833 | OHB - STD INSTL, POS 2 LH
+          linha 175: 197-83864-825 (NC) -> 197-83864-831 (NC) | reidentificacao 197-83864-825 -> 197-83864-831 | OHB - STD INSTL, POS 3 LH
+          linha 176: 197-83865-825 (NC) -> 197-83865-831 (NC) | reidentificacao 197-83865-825 -> 197-83865-831 | OHB - STD INSTL, POS 4 LH
+          linha 177: 197-84814-823 (NC) -> 197-84814-827 (NC) | reidentificacao 197-84814-823 -> 197-84814-827 | OHBIN INSTALLATION, LH, W4
+          linha 178: 197-90203-801 (NC) -> 197-90203-803 (NC) | reidentificacao 197-90203-801 -> 197-90203-803 | OVERHEAD BIN, AFT, W4, RH INSTALL, COLLECTOR
+          linha 179: 197-76818-839 (NC) -> 197-76818-845 (NC) | reidentificacao 197-76818-839 -> 197-76818-845 | OVERHEAD OWE BINS, LH, COLLECTOR
+          linha 180: 197-76819-839 (NC) -> 197-76819-845 (NC) | reidentificacao 197-76819-839 -> 197-76819-845 | OVERHEAD OWE BINS, RH, COLLECTOR
+          linha 181: 197-76801-833 (NC) -> 197-76801-837 (NC) | reidentificacao 197-76801-833 -> 197-76801-837 | OHBIN, FWD STD INSTL LH
+          linha 182: 197-83497-829 (NC) -> 197-83497-831 (NC) | reidentificacao 197-83497-829 -> 197-83497-831 | OHB - STD, AFT LH INST
+          linha 183: 197-76802-833 (NC) -> 197-76802-835 (NC) | reidentificacao 197-76802-833 -> 197-76802-835 | OHBIN INSTALLATION, FWD STD RH
+          linha 184: 197-83498-829 (NC) -> 197-83498-831 (NC) | reidentificacao 197-83498-829 -> 197-83498-831 | OHB - STD, AFT RH INST
+          linha 185: 197-76818-843 (NC) -> 197-76818-847 (NC) | reidentificacao 197-76818-843 -> 197-76818-847 | OVERHEAD OWE BINS, LH, COLLECTOR
+          linha 186: 197-76819-843 (NC) -> 197-76819-847 (NC) | reidentificacao 197-76819-843 -> 197-76819-847 | OVERHEAD OWE BINS, RH, COLLECTOR
+          linha 187: 197-84255-831 (NC) -> 197-84255-835 (NC) | reidentificacao 197-84255-831 -> 197-84255-835 | OHBIN INSTALLATION, RH, G235
+          linha 188: 197-83844-835 (NC) -> 197-83844-839 (NC) | reidentificacao 197-83844-835 -> 197-83844-839 | OHBIN INSTALLATION, LH, S215
+          linha 189: 197-87329-801 (A) -> 197-87329-803 (NC) | reidentificacao 197-87329-801 -> 197-87329-803 | OVERHEAD BIN,WINDSCREEN,CTL3,RH,INSTL
+          linha 190: 197-87328-801 (A) -> 197-87328-803 (NC) | reidentificacao 197-87328-801 -> 197-87328-803 | OVERHEAD BIN, AFT, W4, LH INSTALL, COLLECTOR
+          linha 191: 197-83863-829 (NC) -> 197-83863-835 (NC) | reidentificacao 197-83863-829 -> 197-83863-835 | OHB - STD INSTL, POS 2 LH
+          linha 192: 197-83864-827 (NC) -> 197-83864-833 (NC) | reidentificacao 197-83864-827 -> 197-83864-833 | OHB - STD INSTL, POS 3 LH
+          linha 193: 197-83865-827 (NC) -> 197-83865-833 (NC) | reidentificacao 197-83865-827 -> 197-83865-833 | OHB - STD INSTL, POS 4 LH
+          linha 194: 197-87380-801 (NC) -> 197-87380-803 (NC) | reidentificacao 197-87380-801 -> 197-87380-803 | OHBIN INSTALLATION, RH, G220
+          linha 195: 197-90193-801 (NC) -> 197-90193-803 (NC) | reidentificacao 197-90193-801 -> 197-90193-803 | OVHD BASIC KIT, FWD RH, COLLECTOR
+          linha 196: 197-90192-801 (NC) -> 197-90192-803 (NC) | reidentificacao 197-90192-801 -> 197-90192-803 | OVHD OPTIONAL G235 FWD, COLLECTOR WITH EE PROVISIONS
+          linha 197: 197-90191-801 (NC) -> 197-90191-803 (NC) | reidentificacao 197-90191-801 -> 197-90191-803 | OHBIN INSTALLATION, LH, S215
+          linha 198: 197-90195-801 (NC) -> 197-90195-803 (NC) | reidentificacao 197-90195-801 -> 197-90195-803 | OVERHEAD BIN, AFT, W4, LH INSTALL, COLLECTOR
+          linha 199: H311705-548 (NC) -> H311705-586 (NC) | reidentificacao H311705-548 -> H311705-586 | SPLINE ASSY, ENDCAP, AFT RH
+          linha 200: H311705-548-CFG1 (NC) -> H311705-586-CFG1 (NC) | reidentificacao H311705-548-CFG1 -> H311705-586-CFG1 | SPLINE ASSY, ENDCAP, AFT RH
+          linha 201: H311804-44 (NC) -> H311804-88 (NC) | reidentificacao H311804-44 -> H311804-88 | SPLINE, ENDCAP, AFT RH
+          linha 202: H311804-44-CFG1 (NC) -> H311804-88-CFG1 (NC) | reidentificacao H311804-44-CFG1 -> H311804-88-CFG1 | SPLINE, ENDCAP, AFT RH
+          linha 203: CDPA427 (NC) -> REVISION (A) | FORA DO CICLO: documentacao (prefixo CDPA), nao entra no ciclo | LAMINATE PANEL
+          linha 204: LIBRARIAN (-) -> - (-) | FORA DO CICLO: sem PN novo nem revisao nova | Safran Cabin Inc. Material Catalog
+          linha 205: CF-197-76801-869 (-) -> CF-197-76801-871 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 206: CF-197-83497-869 (-) -> CF-197-83497-871 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 207: CF-197-76802-869 (-) -> CF-197-76802-871 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 208: CF-197-83498-869 (-) -> CF-197-83498-871 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 209: CF-197-76818-873 (-) -> CF-197-76818-875 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 210: CF-197-76819-873 (-) -> CF-197-76819-875 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 211: CF-197-83866-845 (-) -> CF-197-83866-847 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 212: CF-197-83826-835 (-) -> CF-197-83826-837 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 213: CF-197-83862-869 (-) -> CF-197-83862-871 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 214: CF-197-83861-867 (-) -> CF-197-83861-869 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 215: CF-197-83863-831 (-) -> CF-197-83863-837 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 216: CF-197-83864-829 (-) -> CF-197-83864-835 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 217: CF-197-83865-829 (-) -> CF-197-83865-835 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 218: CF-197-75250-835 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 219: CF-197-86241-803 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 220: CF-197-83877-823 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 221: CF-197-75253-835 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 222: CF-197-83878-821 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 223: CF-197-75256-827 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 224: CF-197-75270-827 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 225: CF-197-75271-823 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 226: CF-197-90212-801 (-) -> CF-197-90212-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 227: CF-197-90209-801 (-) -> CF-197-90209-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 228: CF-197-83870-829 (-) -> CF-197-83870-831 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 229: CF-197-90216-801 (-) -> CF-197-90216-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 230: CF-197-75252-825 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 231: CF-197-75393-825 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 232: CF-197-86427-803 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 233: CF-197-75269-827 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 234: CF-197-75268-819 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 235: CF-197-75255-817 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 236: CF-197-84315-865 (-) -> CF-197-84315-867 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 237: CF-197-84316-863 (-) -> CF-197-84316-865 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 238: CF-197-84255-833 (-) -> CF-197-84255-837 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 239: CF-197-83844-837 (-) -> CF-197-83844-841 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 240: CF-197-84256-857 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 241: CF-197-84431-867 (-) -> CF-197-84431-869 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 242: CF-197-84432-827 (-) -> CF-197-84432-829 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 243: CF-197-84435-813 (-) -> CF-197-84435-815 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 244: CF-197-84428-813 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 245: CF-197-84434-813 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 246: CF-197-84437-813 (-) -> CF-197-84437-815 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 247: CF-197-84436-815 (-) -> CF-197-84436-817 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 248: CF-197-90201-801 (-) -> CF-197-90201-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 249: CF-197-84588-817 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 250: CF-197-84589-817 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 251: CF-197-84616-809 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 252: CF-197-84812-827 (-) -> CF-197-84812-829 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 253: CF-197-84813-863 (-) -> CF-197-84813-865 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 254: CF-197-84814-865 (-) -> CF-197-84814-867 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 255: CF-197-83575-815 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 256: CF-197-90029-811 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 257: CF-197-90021-813 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 258: CF-197-86018-807 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 259: CF-197-90023-809 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 260: CF-197-90027-807 (-) -> CF-197-90027-809 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 261: CF-197-86243-855 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 262: CF-197-90109-811 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 263: CF-197-90106-857 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 264: CF-197-90107-811 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 265: CF-197-90108-811 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 266: CF-197-90105-811 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 267: CF-197-86054-855 (-) -> CF-197-86054-857 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 268: CF-197-90031-855 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 269: CF-197-90035-807 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 270: CF-197-86174-805 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 271: CF-197-90147-803 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 272: CF-197-76857-819 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 273: CF-197-90036-855 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 274: CF-197-90129-817 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 275: CF-197-75266-877 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 276: CF-197-86122-809 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 277: CF-197-90128-809 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 278: CF-197-90131-807 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 279: CF-197-90130-857 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 280: CF-197-86344-857 (-) -> CF-197-86344-859 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 281: CF-197-86345-855 (-) -> CF-197-86345-857 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 282: CF-197-86479-807 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 283: CF-197-86480-809 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 284: CF-197-86481-807 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 285: CF-197-86484-805 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 286: CF-197-86482-803 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 287: CF-197-86483-853 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 288: CF-197-90175-853 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 289: CF-197-86725-807 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 290: CF-197-86730-853 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 291: CF-197-86880-805 (-) -> CF-197-86880-807 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 292: CF-197-90185-853 (-) -> CF-197-90185-855 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 293: CF-197-90184-803 (-) -> CF-197-90184-805 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 294: CF-197-76801-831 (-) -> CF-197-76801-835 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 295: CF-197-90205-801 (-) -> CF-197-90205-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 296: CF-197-90204-801 (-) -> CF-197-90204-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 297: CF-197-90206-801 (-) -> CF-197-90206-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 298: CF-197-90200-801 (-) -> CF-197-90200-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 299: CF-197-83863-827 (-) -> CF-197-83863-833 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 300: CF-197-83864-825 (-) -> CF-197-83864-831 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 301: CF-197-83865-825 (-) -> CF-197-83865-831 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 302: CF-197-84814-823 (-) -> CF-197-84814-827 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 303: CF-197-90203-801 (-) -> CF-197-90203-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 304: CF-197-76818-839 (-) -> CF-197-76818-845 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 305: CF-197-76819-839 (-) -> CF-197-76819-845 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 306: CF-197-76801-833 (-) -> CF-197-76801-837 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 307: CF-197-83497-829 (-) -> CF-197-83497-831 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 308: CF-197-76802-833 (-) -> CF-197-76802-835 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 309: CF-197-83498-829 (-) -> CF-197-83498-831 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 310: CF-197-76818-843 (-) -> CF-197-76818-847 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 311: CF-197-76819-843 (-) -> CF-197-76819-847 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 312: CF-197-84255-831 (-) -> CF-197-84255-835 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 313: CF-197-83844-835 (-) -> CF-197-83844-839 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 314: CF-197-87329-801 (-) -> CF-197-87329-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 315: CF-197-87328-801 (-) -> CF-197-87328-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 316: CF-197-83863-829 (-) -> CF-197-83863-835 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 317: CF-197-83864-827 (-) -> CF-197-83864-833 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 318: CF-197-83865-827 (-) -> CF-197-83865-833 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 319: CF-197-87380-801 (-) -> CF-197-87380-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 320: CF-197-90193-801 (-) -> CF-197-90193-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 321: CF-197-90192-801 (-) -> CF-197-90192-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 322: CF-197-90191-801 (-) -> CF-197-90191-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 323: CF-197-90195-801 (-) -> CF-197-90195-803 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 324: CF-197-75303-419 (-) -> CF-197-75303-423 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 325: CF-197-75321-411 (-) -> CF-197-75321-413 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 326: CF-197-75322-411 (-) -> CF-197-75322-413 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 327: CF-197-75324-413 (-) -> CF-197-75324-415 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 328: CF-197-75326-407 (-) -> CF-197-75326-409 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 329: CF-197-75327-413 (-) -> CF-197-75327-415 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 330: CF-197-75329-407 (-) -> CF-197-75329-409 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 331: CF-197-75333-401 (-) -> CF-197-75333-403 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 332: CF-197-75338-419 (-) -> CF-197-75338-423 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 333: CF-197-76962-401 (-) -> CF-197-76962-403 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 334: CF-197-76963-401 (-) -> CF-197-76963-403 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 335: CF-197-81110-411 (-) -> CF-197-81110-413 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 336: CF-197-81111-413 (-) -> CF-197-81111-415 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 337: CF-197-81112-411 (-) -> CF-197-81112-413 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 338: CF-197-82802-413 (-) -> CF-197-82802-415 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 339: CF-197-86058-403 (-) -> CF-197-86058-405 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 340: CF-197-86173-401 (-) -> CF-197-86173-403 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 341: CF-197-86544-401 (-) -> CF-197-86544-405 (-) | FORA DO CICLO: documentacao (prefixo CF-), nao entra no ciclo | TRIM AND FINISH
+          linha 342: E55-0009 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 343: E55-0011 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 344: E55-0013 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 345: E55-0014 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 346: E55-0016 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 347: E55-0017 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 348: E55-0018 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 349: E55-0019 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 350: E55-0020 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 351: E55-0021 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 352: E55-0022 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 353: E55-0024 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 354: E55-0025 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 355: E55-0026 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 356: E55-0027 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 357: E55-0028 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 358: E55-0029 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 359: E55-0030 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 360: E55-0031 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 361: E55-0032 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 362: E55-0033 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 363: E55-0034 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 364: E55-0035 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 365: E55-0036 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo E55-), nao entra no ciclo | MKL
+          linha 366: PN'S NFND_SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [PN'S NFND_SJ_CRProcess-028424] | PART NUMBER NOT FOR NEW DESIGN
+          linha 367: CDR197-76801-869-22 (-) -> CDR197-76801-871-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 368: CDR197-83497-869-22 (-) -> CDR197-83497-871-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 369: CDR197-76802-869-22 (-) -> CDR197-76802-871-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 370: CDR197-83498-869-22 (-) -> CDR197-83498-871-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 371: CDR197-76818-873-22 (-) -> CDR197-76818-875-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 372: CDR197-76819-873-22 (-) -> CDR197-76819-875-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 373: CDR197-83866-845-22 (-) -> CDR197-83866-847-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 374: CDR197-83826-835-22 (-) -> CDR197-83826-837-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 375: CDR197-83862-869-22 (-) -> CDR197-83862-871-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 376: CDR197-83861-867-22 (-) -> CDR197-83861-869-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 377: CDR197-83863-831-22 (-) -> CDR197-83863-837-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 378: CDR197-83864-829-22 (-) -> CDR197-83864-835-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 379: CDR197-83865-829-22 (-) -> CDR197-83865-835-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 380: CDR197-75250-835-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 381: CDR197-86241-803-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 382: CDR197-83877-823-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 383: CDR197-75253-835-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 384: CDR197-83878-821-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 385: CDR197-75256-827-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 386: CDR197-75270-827-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 387: CDR197-75271-823-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 388: CDR197-90212-801-22 (-) -> CDR197-90212-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 389: CDR197-90209-801-22 (-) -> CDR197-90209-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 390: CDR197-83870-829-22 (-) -> CDR197-83870-831-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 391: CDR197-90216-801-22 (-) -> CDR197-90216-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 392: CDR197-75252-825-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 393: CDR197-75393-825-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 394: CDR197-86427-803-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 395: CDR197-75269-827-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 396: CDR197-75268-819-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 397: CDR197-75255-817-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 398: CDR197-84315-865-22 (-) -> CDR197-84315-867-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 399: CDR197-84316-863-22 (-) -> CDR197-84316-865-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 400: CDR197-84255-833-22 (-) -> CDR197-84255-837-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 401: CDR197-83844-837-22 (-) -> CDR197-83844-841-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 402: CDR197-84256-857-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 403: CDR197-84431-867-22 (-) -> CDR197-84431-869-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 404: CDR197-84432-827-22 (-) -> CDR197-84432-829-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 405: CDR197-84435-813-22 (-) -> CDR197-84435-815 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 406: CDR197-84428-813-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 407: CDR197-84434-813-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 408: CDR197-84437-813-22 (-) -> CDR197-84437-815-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 409: CDR197-84436-815-22 (-) -> CDR197-84436-817-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 410: CDR197-90201-801-22 (-) -> CDR197-90201-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 411: CDR197-84588-817-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 412: CDR197-84589-817-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 413: CDR197-84616-809-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 414: CDR197-84812-827-22 (-) -> CDR197-84812-829-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 415: CDR197-84813-863-22 (-) -> CDR197-84813-865-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 416: CDR197-84814-865-22 (-) -> CDR197-84814-867-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 417: CDR197-83575-815-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 418: CDR197-90029-811-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 419: CDR197-90021-813-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 420: CDR197-86018-807-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 421: CDR197-90023-809-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 422: CDR197-90027-807-22 (-) -> CDR197-90027-809-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 423: CDR197-86243-855-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 424: CDR197-90109-811-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 425: CDR197-90106-857-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 426: CDR197-90107-811-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 427: CDR197-90108-811-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 428: CDR197-90105-811-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 429: CDR197-86054-855-22 (-) -> CDR197-86054-857-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 430: CDR197-90031-855-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 431: CDR197-90035-807-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 432: CDR197-86174-805-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 433: CDR197-90147-803-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 434: CDR197-76857-819-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 435: CDR197-90036-855-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 436: CDR197-90129-817-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 437: CDR197-75266-877-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 438: CDR197-86122-809-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 439: CDR197-90128-809-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 440: CDR197-90131-807-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 441: CDR197-90130-857-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 442: CDR197-86344-857-22 (-) -> CDR197-86344-859-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 443: CDR197-86345-855-22 (-) -> CDR197-86345-857-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 444: CDR197-86479-807-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 445: CDR197-86480-809-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 446: CDR197-86481-807-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 447: CDR197-86484-805-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 448: CDR197-86482-803-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 449: CDR197-86483-853-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 450: CDR197-90175-853-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 451: CDR197-86725-807-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 452: CDR197-86730-853-22 (-) -> REVISION (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 453: CDR197-86880-805-22 (-) -> CDR197-86880-807-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 454: CDR197-90185-853-22 (-) -> CDR197-90185-855-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 455: CDR197-90184-803-22 (-) -> CDR197-90184-805-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 456: CDR197-76801-831-22 (-) -> CDR197-76801-835-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 457: CDR197-90205-801-22 (-) -> CDR197-90205-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 458: CDR197-90204-801-22 (-) -> CDR197-90204-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 459: CDR197-90206-801-22 (-) -> CDR197-90206-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 460: CDR197-90200-801-22 (-) -> CDR197-90200-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 461: CDR197-83863-827-22 (-) -> CDR197-83863-833-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 462: CDR197-83864-825-22 (-) -> CDR197-83864-831-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 463: CDR197-83865-825-22 (-) -> CDR197-83865-831-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 464: CDR197-84814-823-22 (-) -> CDR197-84814-827-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 465: CDR197-90203-801-22 (-) -> CDR197-90203-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 466: CDR197-76818-839-22 (-) -> CDR197-76818-845-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 467: CDR197-76819-839-22 (-) -> CDR197-76819-845-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 468: CDR197-76801-833-22 (-) -> CDR197-76801-837-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 469: CDR197-83497-829-22 (-) -> CDR197-83497-831-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 470: CDR197-76802-833-22 (-) -> CDR197-76802-835-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 471: CDR197-83498-829-22 (-) -> CDR197-83498-831-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 472: CDR197-76818-843-22 (-) -> CDR197-76818-847-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 473: CDR197-76819-843-22 (-) -> CDR197-76819-847-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 474: CDR197-84255-831-22 (-) -> CDR197-84255-835-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 475: CDR197-83844-835-22 (-) -> CDR197-83844-839-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 476: CDR197-87329-801-22 (-) -> CDR197-87329-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 477: CDR197-87328-801-22 (-) -> CDR197-87328-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 478: CDR197-83863-829-22 (-) -> CDR197-83863-835-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 479: CDR197-83864-827-22 (-) -> CDR197-83864-833-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 480: CDR197-83865-827-22 (-) -> CDR197-83865-833-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 481: CDR197-87380-801-22 (-) -> CDR197-87380-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 482: CDR197-90193-801-22 (-) -> CDR197-90193-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 483: CDR197-90192-801-22 (-) -> CDR197-90192-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 484: CDR197-90191-801-22 (-) -> CDR197-90191-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 485: CDR197-90195-801-22 (-) -> CDR197-90195-803-22 (-) | FORA DO CICLO: documentacao (prefixo CDR), nao entra no ciclo | WEIGHT REPORT, CALCULATED
+          linha 486: - (-) -> CMM 25-27-04 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 487: - (-) -> CMM 25-27-05 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 488: - (-) -> CMM 25-27-06 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 489: - (-) -> CMM 25-27-07 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 490: - (-) -> CMM 25-27-08 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 491: - (-) -> CMM 25-27-09 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 492: - (-) -> CMM 25-27-10 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 493: - (-) -> CMM 25-27-11 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 494: - (-) -> CMM 25-27-12 (-) | FORA DO CICLO: sem PN afetado (criacao de PN novo) | CMM DOCUMENT
+          linha 495: CHECKER NODE - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [CHECKER NODE - CR SJ_CRProcess-028424] | CHECK WORKFLOWS ON CHECKER NODE
+          linha 496: PE NODE - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [PE NODE - CR SJ_CRProcess-028424] | CHECK WORKFLOWS ON PE NODE
+          linha 497: STRESS NODE - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [STRESS NODE - CR SJ_CRProcess-028424] | CHECK WORKFLOWS ON STRESS NODE
+          linha 498: M&P NODE - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [M&P NODE - CR SJ_CRProcess-028424] | CHECK WORKFLOWS ON M&P NODE
+          linha 499: M&P NODE (CF) - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [M&P NODE (CF) - CR SJ_CRProcess-028424] | CHECK CF WORKFLOWS ON M&P NODE
+          linha 500: CCB REVIEW NODE - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [CCB REVIEW NODE - CR SJ_CRProcess-028424] | CHECK WORKFLOWS ON CCB REVIEW NODE
+          linha 501: RELEASED NODE - CR SJ_CRProcess-028424 (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [RELEASED NODE - CR SJ_CRProcess-028424] | CHECK WORKFLOWS ON RELEASED NODE
+          linha 502: CHANGE MANAGEMENT (-) -> - (-) | FORA DO CICLO: PN afetado invalido: [CHANGE MANAGEMENT] | INVESTIGATION/CRF/DI/DIP/CCB
+          linha 503: ADM (-) -> - (-) | FORA DO CICLO: sem PN novo nem revisao nova | ADM
+        Resumo: 134 reidentificacao(oes), 55 revisao(oes), 306 fora do ciclo
+        189 linha(s) entram no ciclo. Rode o ciclo com --linha <numero>.
+
+TUDO CERTO. Mande uma foto desta tela (ou o relatorio).
