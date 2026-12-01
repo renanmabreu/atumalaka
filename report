@@ -1,848 +1,151 @@
-Estudo do Save As (so leitura): PN antigo 197-75333-401 -> PN novo 197-75333-409
 
-##### 1. Profile Card: o que o Save As feito a mao gravou
-PN 197-75333-401: 14 documento(s)
-  classe 684 | id 411689707 | SJ_CATDRW-000226520 | rev NC.01 | state 1 | phase 8 | 197-75333-401_411689707_684.CATDrawing
-  classe 684 | id 411746449 | SJ_CATDRW-000226520 | rev NC.03 | state 1 | phase 8 | 197-75333-401_411746449_684.CATDrawing
-  classe 684 | id 411771516 | SJ_CATDRW-000226520 | rev NC | state 3 | phase 8 | 197-75333-401_411771516_684.CATDrawing
-  classe 684 | id 411693707 | SJ_CATDRW-000226520 | rev NC.02 | state 1 | phase 8 | 197-75333-401_411693707_684.CATDrawing
-  classe 688 | id 411271527 | SJ_CATPRD-000139867 | rev NC.01 | state 1 | phase 8 | 197-75333-401_411271527_688.CATProduct
-  classe 688 | id 411261885 | SJ_CATPRD-000139867 | rev NC.00 | state 1 | phase 8 | 197-75333-401_411261885_688.CATProduct
-  classe 688 | id 411475587 | SJ_CATPRD-000139867 | rev NC.02 | state 1 | phase 8 | 197-75333-401_411475587_688.CATProduct
-  classe 688 | id 411475593 | SJ_CATPRD-000139867 | rev NC.03 | state 1 | phase 8 | 197-75333-401_411475593_688.CATProduct
-  classe 688 | id 411612506 | SJ_CATPRD-000139867 | rev NC.05 | state 1 | phase 8 | 197-75333-401_411612506_688.CATProduct
-  classe 688 | id 411746447 | SJ_CATPRD-000139867 | rev NC.07 | state 1 | phase 8 | 197-75333-401_411746447_688.CATProduct
-  classe 688 | id 411771517 | SJ_CATPRD-000139867 | rev NC | state 3 | phase 8 | 197-75333-401_411771517_688.CATProduct
-  classe 688 | id 411693706 | SJ_CATPRD-000139867 | rev NC.06 | state 1 | phase 8 | 197-75333-401_411693706_688.CATProduct
-  classe 688 | id 411608718 | SJ_CATPRD-000139867 | rev NC.04 | state 1 | phase 8 | 197-75333-401_411608718_688.CATProduct
-  classe 684 | id 411689706 | SJ_CATDRW-000226520 | rev NC.00 | state 1 | phase 8 | 197-75333-401_411689706_684.CATDrawing
-PN 197-75333-409: 0 documento(s)
+VERIFICADOR DO CICLO DE PN - 2026-12-01 06:49
 
-=== Profile Card 3D: antigo id 411771517 rev NC -> novo NAO ACHEI
+[OK]    Python 3.13.5 (C:\Users\RENABREU\Desktop\Projetos\Implementation Bot\.venv\Scripts\python.exe)
+[OK]    19 arquivos certos
+[OK]    Bibliotecas pywin32 e openpyxl carregam
+[OK]    Diagnostico do CATIA e do SmarTeam:
+        DIAG | Python 3.13.5 (64 bits) em Windows-11-10.0.26200-SP0
+        DIAG | Raiz do projeto: C:\CicloPN | MODO=SIMULADO
+        DIAG | pywin32: OK
+        DIAG | CATIA: V5 R32 SP5
+        DIAG | CATIA: 0 documento(s) aberto(s)
+        DIAG | Nomes de automacao encontrados (266): CATIA.3DEXPOperation, CATIA.3DEXPOperation_ENOVIAV5, CATIA.Analysis, CATIA.Application, CATIA.Application.1, CATIA.Catalog, CATIA.Cgr, CATIA.Drawing, CATIA.Licensing, CATIA.Material, CATIA.Model, CATIA.Part, CATIA.Process, CATIA.Product, CATIA.Script, CATIA.Settings, CATIA.Shape, CATIA.System, GamesConfigServer.SmartPower, GamesConfigServer.SmartPower.1, outlspam.SmartScreenFactoryOutlook, qedit.SmartRenderEngine, qedit.SmartRenderEngine.1, SmApplic.SmConfig, SmApplic.SmEngine, SmApplic.SmFreeThreadedEngine, SmApplic.SmSession, SmApplic.SmStrings, SmartAboutDialog.SmarteamAbout, SmartBom2.SmBomPackage, SmartBom2.SmBomPackage.1, SmartBom2.SmEffectivity, SmartBom2.SmEffectivity.1, SmartBom2.SmParentLink, SmartBom2.SmParentLink.1, SmartBom2.SmPartLink, SmartBom2.SmPartLink.1, SmartBomConsolidation.SmBomConsolidationWizard, SmartBomGuiServices.SmBomGuiServices, SmartBomIxf.SmartBomIxfHelper, SmartBomIxf.SmartBomIxfHelper.1, SmartBomServices.SmBomServices, SmartBriefcase.SmBriefcase, SmartClientContextService.SmClientContextService, SmartClientServices.SmClientServices, SmartClientServices.SmClientServices.1, SmartConstants.SmConstants, SmartCustomFilter.SmRawFilterService, SmarTeam.Application, SmarTeam.SmApplication, SmarTeam.Solutions.Infrastructure.SmControlTable, SmarTeam.Solutions.Infrastructure.SmSettingFunctions, SmarTeam.Solutions.Infrastructure.SmTranslator, SmarTeam.Solutions.PLMDB.Application, SmarTeam.Solutions.PLMDB.GUI.Windows.ECADImportUI, SmarTeam.Solutions.PLMDB.GUI.Windows.ImportFromExcelUI, SmarTeam.Solutions.PLMDB.GUI.Windows.QuickCreateUI, SmarTeam.Solutions.PLMDB.GUI.Windows.QuickSearchUI, SmarTeam.Solutions.PLMDB.GUI.Windows.ReplaceTemporaryItemUI, SmarTeam.Solutions.PLMDB.GUI.Windows.SearchAndLinkUI, SmarTeam.Solutions.PLMDB.GUI.Windows.UploadDocumentsUI, SmarTeam.Solutions.PLMDB.WebApplication, SmarTeam.Std.Applications.Bom.Copy.CopyTool, Smarteam.Std.Applications.Bom.Editor.BomEditorGuestControl, Smarteam.Std.Applications.Bom.Editor.EditorApplication, SmarTeam.Std.Applications.WorkFlowTemplate.WorkFlowTemplate, SmarTeam.Std.Bom.Editor.Integration.ButtonMetaInfo, SmarTeam.Std.Client.VaultProcessor.Service.VaultProcessorService, SmarTeam.Std.Client.VaultProcessor.VaultProcessor, SmarTeam.Std.CustomAPI.UserDirectoryHash, SmarTeam.Std.DesignCopy.Plugin, SmarTeam.Std.DesignCopy.SmDesignCopy, SmarTeam.Std.ErrorHandling.UI.MessagesGUIHandler, Smarteam.Std.FilterEditor.FilterEditorHelper, SmarTeam.Std.Foundation.Data.Queries.QueriesManager, SmarTeam.Std.Foundation.ForeignObjects.ForeignObjectsService, SmarTeam.Std.Foundation.Logger.Context, SmarTeam.Std.Foundation.Logger.LoggerEx, SmarTeam.Std.Foundation.Queries.SmQueriesGroupManager, SmarTeam.Std.Foundation.SmPartBehavior.SmDocumentBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmInstanceLinkBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmPartBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmPartHierarchicalLinkBehavior, SmarTeam.Std.Foundation.SmPartBehavior.SmSpecificationLinkBehavior, SmarTeam.Std.Foundation.SmWorkFlowBehavior.SmAttachmentFolderToObjectLinkBehavior, SmarTeam.Std.Foundation.SmWorkFlowBehavior.SmProcessToAttachmentFolderLinkBehavior, SmarTeam.Std.FullTextSearch.Service.Client.FullTextSearchClient, SmarTeam.Std.Help.Help, SmarTeam.Std.Imaging.Thumbnails.ShellThumbnailExtractor, SmarTeam.Std.Imaging.Thumbnails.Thumbnail.ShellThumbnailExtractor, SmarTeam.Std.Integration.BulkLoader.BulkLoadDocument, SmarTeam.Std.Integration.BulkLoader.SmBulkLoader, Smarteam.Std.MenuConvertor.IxfMenuConvertor, SmarTeam.Std.MRU.SmMRUManager, SmarTeam.Std.Nls.TranslationUtils, SmarTeam.Std.Nls.Translator, SmarTeam.Std.Nls.TranslatorUpdate, SmarTeam.Std.PerformLCOperations.PerformLCOperations, SmarTeam.Std.Print.Preview.SmPrintPreview, SmarTeam.Std.Print.Preview.SmProfileCardDraw, SmarTeam.Std.RepliWeb.RepliWeb64, SmarTeam.Std.ReportConnector.OleDbProvider.OleDbComAdapter, SmarTeam.Std.Reports.GUI.Windows.DrawingListUI, SmarTeam.Std.Reports.GUI.Windows.ECRInformationUI, SmarTeam.Std.Reports.GUI.Windows.ItemByStateReportUI, SmarTeam.Std.Reports.GUI.Windows.ItemHistoryUI, SmarTeam.Std.Reports.GUI.Windows.ItemRelatedInformationUI, SmarTeam.Std.Reports.GUI.Windows.MultiLevelBOMReportUI, SmarTeam.Std.Reports.GUI.Windows.PartListUI, SmarTeam.Std.Reports.GUI.Windows.RelatedECRsInBOMUI, SmarTeam.Std.Reports.GUI.Windows.StandardItemsInBOMReportUI, SmarTeam.Std.Reports.GUI.Windows.TopItemsReportUI, SmarTeam.Std.SendMail.SendMailOutlook, SmarTeam.Std.SessionManagement.Authentication.Modules.AuthenticationHelper, SmarTeam.Std.SessionManagement.Service.Client.RuntimeHelper, Smarteam.std.SMO.Wrapper.Implementation.SMODatabase, Smarteam.std.SMO.Wrapper.Implementation.SMOFileGroups, Smarteam.std.SMO.Wrapper.Implementation.SMOLocalMSDEServers, Smarteam.std.SMO.Wrapper.Implementation.SMOLogin, Smarteam.std.SMO.Wrapper.Implementation.SMOLogins, Smarteam.std.SMO.Wrapper.Implementation.SMOSchema, Smarteam.std.SMO.Wrapper.Implementation.SMOSQLServer, Smarteam.std.SMO.Wrapper.Implementation.SMOUser, SmarTeam.Std.SystemConfiguration.Service.Client.ConfigurationHelper, SmarTeam.Std.SystemConfiguration.Service.Client.KeysCollection, SmarTeam.Std.ThumbnailGenerator.ThumbnailGenerator_X64, SmarTeam.Std.Vault.Client.Configuration.VaultClientConfigurationHelper, SmarTeam.Std.Vault.Client.VaultClient, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CloseSessionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CommitTransactionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CopyFileFromVaultToVaultDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.DeleteFileDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.FileExistsDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileAttributesDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileListDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFilePermissionsDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.KeepAliveDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.MoveFileFromVaultToVaultDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.OpenSessionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.PutFileDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.RollbackTransactionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.SetFileAttributesDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.SetFilePermissionsDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileAttributes, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileItem, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileItemCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileMaskDefinitionsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileResultsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Filter, SmarTeam.Std.Vault.Common.Contracts.DataContracts.FilterPatternsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.LocalFileInfo, SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationDefinitionsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationError, SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationResultsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.RemoteFileInfo, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CloseSessionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CommitTransactionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CopyFileFromVaultToVaultResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.DeleteFileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.FileExistsResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileAttributesResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileListResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFilePermissionsResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.KeepAliveResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.MoveFileFromVaultToVaultResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.OpenSessionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.PutFileResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.RollbackTransactionResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.SetFileAttributesResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.SetFilePermissionsResult, SmarTeam.Std.Vault.Common.Contracts.DataContracts.TransactionDefinition, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerInfo, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerOperationDefinitions, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServersOperationDefinitionsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerTicketsCollection, SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServicesConfiguration, SmarTeam.Std.Vault.Common.Formatters.OperationDefinitionsFormatter, SmarTeam.Std.Vault.Common.Formatters.OperationResultsFormatter, SmarTeam.Std.Vault.Data.DataModelListHelper, SmarTeam.Std.Vault.Tickets.TicketBuilder, SmarTeam.Std.Web.Viewers.Markup.Definitions.COMDummy, SmarTeam.Std.Web.Viewers.Markup.Helpers.MarkupServerHelpers, SmarTeam.Std.Web.Viewers.Markup.Helpers.PortalIdRetriever, SmarTeam.Std.Windows.Forms.SplashScreen.SplashMovie, SmarTeam.Std.Windows.Forms.SplashScreen.SplashScreen, SmarTeam.Std.WrapperX64.RepliWebClass, SmarTeam.Std.X64.RepliWeb, Smarteam.Std.xCAD.RepCalcProxy.RepCalcProxy, SmarTeam.Std._3dxmlConverter.Convert3dxml, SmarTeamInternal.SmLifeCycleEvaluateReport, SmarTeamInternal.SmUserAccountManagement, SmarteamWebHooks.WSC, SmarteamWebHooks.WSC.1.00, SmartFavorites.SmFavoriteObject, SmartFlow.SmFlowRepresentation, SmartFlow.SmFlowStore, SmartFTSClient.SmFullTextSearch, SmartFTSClientUI.SmFullTextSearchUI, SmartGraph.SmBfsGraphIterator, SmartGraph.SmBfsGraphIterator.1, SmartGraph.SmDfsGraphIterator, SmartGraph.SmDfsGraphIterator.1, SmartGraph.SmGraph, SmartGraph.SmGraph.1, SmartGraph.SmGraphConnectorType, SmartGraph.SmGraphConnectorType.1, SmartGraph.SmGraphConnectorTypes, SmartGraph.SmGraphConnectorTypes.1, SmartGuiServices.SmApplicationData, SmartGuiServices.SmApplicationData.1, SmartGuiServices.SmGuiServices, SmartGuiServices.SmGuiServices.1, SmartGuiServices.SmHostEvent, SmartGuiServices.SmHostEvent.1, SmartGuiServices.SmScreenParameters, SmartGuiServices.SmScreenParameters.1, SmartIEViewer.SmIEViewer, SmartIEViewer.TeDrawingsEvents, SmartInet.HttpConnection, SmartInet.HttpConnection.1, SmartInet.HttpUtils, SmartInet.HttpUtils.1, SmartInternalOperationDependencies.SmOperationDependenciesStore, SmartIXF1.SmIxfExternalSchemaReader, SmartIXF1.SmIxfExternalSchemaReader.1.0, SmartIXF1.SmIxfExternalSchemaWriter, SmartIXF1.SmIxfExternalSchemaWriter.1.0, SmartIXF1.SmIxfReader, SmartIXF1.SmIxfReader.1.0, SmartIXF1.SmIxfStdHelper, SmartIXF1.SmIxfStdHelper.1.0, SmartIXF1.SmIxfWriter, SmartIXF1.SmIxfWriter.1.0, SmartMassLifeCycleOperation.SmLifeCycleManager, SmartMenu.SmMenu, SmartMenu.SmMenuDbStorage, SmartMessages.SmMessageStore, SmartProgress.SmProgressAccess, SmartQueryHelper.SmSavedQueriesHelper, SmartQueryHelper.SqlParserHelper, SmartQueryHelper.SqlWhereParserHelper, SmartQuickReport.GenerateRpt, SmartQuickReport.PrinterControl, SmartRecordList.ColumnsChangeEvent, SmartRecordList.ColumnsChangeEvent.1, SmartRecordList.MutableColumns, SmartRecordList.MutableColumns.1, SmartRecordList.MutableRecordList, SmartRecordList.MutableRecordList.1, SmartRecordList.PropertyChangeEvent, SmartRecordList.PropertyChangeEvent.1, SmartRecordList.RecordChangeEvent, SmartRecordList.RecordChangeEvent.1, SmartRecordList.RecordListChangeEvent, SmartRecordList.RecordListChangeEvent.1, SmartRecordList.RecordListUtils, SmartRecordList.RecordListUtils.1, SmartRecordList.RecordsFactory, SmartRecordList.RecordsFactory.1, SmartScripts.SmVBScriptEngine, SmartServerHookStd.SmDispatch, SmartVaults.SmVaults, SmartXml.SmXmlService
+        DIAG | SmarTeam: GetActiveObject(SmarTeam.Application) OK
+        DIAG | SmarTeam: membros de Application (SmarTeam.Application) [ISmApplication] (16): AuthorizeAccess(Password) [metodo], Engine [propriedade], GetFlowStoreService(Session) [metodo], GetGUIService(Session) [metodo], GetIntegrationGUITools(Session) [metodo], GetIntegrationTools(Session) [metodo], GetInterfaceService(Session) [metodo], GetMessagesService(Session) [metodo], InitializeSmarTeamSession(BasicSession) [metodo], InitializeSmarTeamSessionExt(BasicSession) [metodo], NewRecord [metodo], NewRecordList [metodo], Quit [metodo], Show [metodo], Visible [propriedade], WindowHandle [propriedade]
+        DIAG | SmarTeam: Engine OK
+        DIAG | SmarTeam: membros de Engine [ISmEngine] (28): AuthorizeAccess(Password) [metodo], Config [propriedade], ConfigurationName [propriedade], Constants [propriedade], CreateObject(ProgID, Location) [metodo], CreateSession(ApplicationName, ConfigurationName) [metodo], Databases(Index) [propriedade], DatabasesCount [propriedade], DemoMode [propriedade], FindDatabase(DatabaseAlias, DataBasePassword) [metodo], FindDatabaseByDatabaseIdentifier(DatabaseIdentifier) [metodo], FindDatabaseByReplicaIdentifier(Identifier) [metodo], FindSession(SessionName) [metodo], FindSessionByDatabaseAlias(DatabaseAlias) [metodo], GetDatabaseAlliasesList [metodo], GetInitFlags [metodo], GlobalData [propriedade], Init(ConfigurationName) [metodo], LoadLibrary(LibraryName) [metodo], ProductName [propriedade], ReloadDatabasesList [metodo], SaveDatabasesList(DefaultDatabaseAlias, DefaultDatabasePassword, PasswordIsEncoded) [metodo], ServerMode [propriedade], Sessions(Index) [propriedade], SessionsCount [propriedade], SetInitFlags(Flags) [metodo], Terminate [metodo], UseMultiLanguage [propriedade]
+        DIAG | SmarTeam: sessao: Sessions(0) OK
+        DIAG | SmarTeam: membros de Session [ISmSession] (35): _Obsolete1 [propriedade], ApplicationName [propriedade], CheckDatabaseDesignation [propriedade], Close [metodo], Config [propriedade], ConfigurationName [propriedade], Constants [propriedade], Database [propriedade], DatabaseConnection [propriedade], DefaultLanguage [propriedade], DefaultLanguageID [propriedade], Engine [propriedade], GetService(ProgID) [metodo], GlobalData [propriedade], Init(SmEngine, ApplicationName, ConfigurationName) [metodo], IsServiceEnabled(ProgID, Reason) [metodo], LastOperationResults [propriedade], MetaInfo [propriedade], MultiLanguageInfo [propriedade], NewSmStrings [metodo], NewVariantList [metodo], ObjectStore [propriedade], OpenDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo], OpenForeignDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo], OpenWizardDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo], Services [propriedade], SessionName [propriedade], SmSecurity [propriedade], UseMultiLanguage [propriedade], UserLoggedOn [propriedade], UserLogin(UserName, Password) [metodo], UserLoginSecure(UserName, Password, PasswordIsEncrypted) [metodo], UserLogoff [metodo], UserMetaInfo [propriedade], USID [propriedade]
+        DIAG | SmarTeam: Session.SessionName = 5A1E92B9A9DF46A7B04DA8ED4D82B49B
+        DIAG | SmarTeam: Session.ApplicationName = SmarTeam
+        DIAG | SmarTeam: Session.ConfigurationName = SMTEAM32.INI
+        DIAG | SmarTeam: Session.UserLoggedOn = True
+        DIAG | SmarTeam: Session.DefaultLanguage = en
+        DIAG | SmarTeam: membros de Session.ObjectStore [ISmObjectStore] (54): _Obsolete1(ClassId, PrimaryIdentity) [metodo], CompositeObjectFromData(RecordList, Index, DisConnect) [metodo], CompositeObjectsFromData(RecordList, DisConnect) [metodo], DefaultBehavior [propriedade], EndOperation [metodo], FailOperation [metodo], GetEnvironmentCommand(SmObject, UseDefaultIfNotDefined) [metodo], GetLookUpList(LookUpClassId) [metodo], GetPossibleLinkClassesBetweenObjects(SmObject1, SmObject2, LinkDirection) [metodo], GetPossibleLinkClassesForObject(SmObject, LinkDirection) [metodo], GetPossibleLinkedClasses(SmObject, LinkClassId, LinkDirection) [metodo], GetPossibleLinkedClassMechanisms(SmObject, LinkClassId, LinkDirection) [metodo], GetPossibleVaultsForObject(VaultType, SmObject) [metodo], GetSmClassReferenceList(ClassId, ProjectionId) [metodo], GetSmClassReferenceObject(ClassId, ObjectId, ProjectionId) [metodo], GetSmLookUp(LookUpClassId, LookUpId) [metodo], GetSmLookUpByUniqueName(LookUpClassId, UniqueName) [metodo], GetTopMostObjects(MainObject, Definition, SpecClassId) [metodo], GetTopMostObjectsEx(MainObject, Definition, SpecClassId, Behavior) [metodo], GetVaultForObject(VaultType, SmObject) [metodo], NewCompositeObject [metodo], NewCompositeObjects [metodo], NewHierLink(LinkClassId, ParentClassId, ParentObjectId, ChildClassId, ChildObjectId) [metodo], NewIncrementalSimpleQuery [metodo], NewMultiCompositeObjects [metodo], NewMultiObjects [metodo], NewObject(ClassId) [metodo], NewObjects [metodo], NewOneLevelLink(LinkClassId, ClassId1, ObjectId1, ClassId2, ObjectId2) [metodo], NewOperationResults [metodo], NewQuery [metodo], NewQueryDefinition [metodo], NewSearchObjectsByReferencedFile [metodo], NewSimpleQuery [metodo], NewTreeFile(TreeFileName) [metodo], ObjectExistsByPrimaryIdentity1(ClassId, PrimaryIdentity) [metodo], ObjectFromData(ARecord, DisConnect) [metodo], ObjectsFromData(RecordList, DisConnect) [metodo], ObjectsFromDataByGroup(RecordList, GroupName, DisConnect) [metodo], RefreshReferencedObjectsList(ClassId) [metodo], RetrieveGeneralLinks(LinkClassId, ClassId1, ObjectId1, ClassId2, ObjectId2) [metodo], RetrieveHierLink(LinkClassId, ParentClassId, ParentObjectId, ChildClassId, ChildObjectId) [metodo], RetrieveMultipleObjectsByPrimaryIdentity(ClassId, PrimaryIdentity) [metodo], RetrieveObject(ClassId, ObjectId) [metodo], RetrieveObjectByPrimaryIdentity(ClassId, PrimaryIdentity) [metodo], RetrieveObjectIdByPrimaryIdentity(ClassId, PrimaryIdentity) [metodo], RetrieveOneLevelLink(LinkClassId, ClassId1, ObjectId1, ClassId2, ObjectId2) [metodo], RunApplicationForObject(SmObject, Operation) [metodo], Sequences [propriedade], Session [propriedade], StartOperation [metodo], StartOperationEx(TransactionIsolation) [metodo], UnsignPendingReleaseObject(ClassId, ObjectId) [metodo], UseTransactions [propriedade]
+        DIAG | SmarTeam: membros de Session.MetaInfo [ISmMetaInfo] (51): AllClassMechanisms [propriedade], AllDatabaseMechanisms [propriedade], AllOperations(OnlyExecutables) [propriedade], AllUserDefinedOperations [propriedade], ClassMechanism(MechanismId) [propriedade], ClassMechanismByName(MechanismName) [propriedade], Database [propriedade], DatabaseMechanism(MechanismId) [propriedade], DatabaseMechanismByName(MechanismName) [propriedade], DatabaseMechanismManaged(MechanismName) [metodo], DefaultApplicationTools [propriedade], GetDefaultStateForClass(ClassId) [metodo], GetInternalSmClass(Name) [metodo], GetPromoteRule(DestStateId, ChildrenTestLevel, ChildrenAllowedState, SpecificationTestLevel, SpecificationAllowedState) [metodo], GetPromoteRuleVar(DestStateId, ChildrenTestLevel, ChildrenAllowedState, SpecificationTestLevel, SpecificationAllowedState) [metodo], GetSmClassesOfType(ClassType) [metodo], HierarchicalLinkClassByClasses(ParentClassId, ChildClassId) [propriedade], IsClassInternal(ClassId) [metodo], IsClassInternalByName(ClassName) [metodo], IsFullReplicationEnabled [propriedade], Languages [propriedade], MainClassId [propriedade], MechanismId(MechanismName) [propriedade], NewClassAttributes(ClassId) [metodo], NewMultiClassAttributes [metodo], NewProjection(ClassId) [metodo], NewSmClasses [metodo], NewSmOperations [metodo], OperationMechanismId(OperationId) [propriedade], OperationsForClass(ClassId, OnlyExecutabls) [propriedade], OperationsForMechanism(MechanismId, OnlyExecutables) [propriedade], Products [propriedade], SmAllClasses [propriedade], SmClass(ClassId) [propriedade], SmClassByName(ClassName) [propriedade], SmClassByTableName(TableName) [propriedade], SmIntegrationFileTypes [propriedade], SmIntegrations [propriedade], SmOperation(OperationId) [propriedade], SmOperationByName(OperationName) [propriedade], SmProjection(ClassId, ProjectionId) [propriedade], SmProjectionByName(ClassId, ProjectionName) [propriedade], SmSession [propriedade], StateMechanismId(StateID) [propriedade], StatesForClass(ClassId) [propriedade], StatesForMechanism(MechanismId) [propriedade], StdClassMechanismNames [propriedade], StdDatabaseMechanismNames [propriedade], StdInternalClassNames [propriedade], SuperClassIdByHierarchicalLinkClass(LinkClassId) [propriedade], UserDefinedOperationsForClass(ClassId) [propriedade]
+        DIAG | SmarTeam: membros de Session.Database [ISmDatabase] (23): _Obsolete1 [propriedade], Alias [propriedade], CloseConnections [metodo], CompanyName [propriedade], Connections(Index) [propriedade], ConnectionsCount [propriedade], CreationDate [propriedade], DatabaseSites [propriedade], DatabaseType [propriedade], Engine [propriedade], Identifier [propriedade], Language [propriedade], LocalName [propriedade], ModificationDate [propriedade], Name [propriedade], OriginalVersion [propriedade], Owner [propriedade], Password [propriedade], ReloadInfo [metodo], ReplicaIdentifier [propriedade], SiteId [propriedade], SmarTeamType [propriedade], Version [propriedade]
+        DIAG | SmarTeam: membros de Session.Services [ISmServices] (7): Add(Key, Service) [metodo], Close(ServiceName) [metodo], CloseAllServices [metodo], Count [propriedade], IndexOf(Service) [metodo], Item(ServiceName) [propriedade], Remove(Index) [metodo]
+        DIAG | SmarTeam: membros de Session.SmSecurity [ISmSecurity] (27): AssignAuthorizationContext(SmObject, ISmAuthorizationContext) [metodo], AssignAuthorizationContextEx(SmObject, ISmAuthorizationContext, Behavior) [metodo], AssignAuthorizationContextEx2(SmObject, ISmAuthorizationContext, Behavior, ShouldContinueOnError) [metodo], AuthorizationContextFromSmObject(SmObject) [metodo], AuthorizationContextFromSmObjectById(ClassId, ObjectId) [metodo], ClearAuthorizationContextAssigment(SmObject) [metodo], GetAllGroups [metodo], GetAllRoles [metodo], GetAllUsers [metodo], GetAuthorizationContextsOfSmObject(SmObject) [metodo], IsAddAuthorizationContextAllowed(SecuredSmObject, SmAuthorizationContext) [metodo], IsAddAuthorizationContextAllowedForNewObject(SecuredObjectClassId, ISmAuthorizationContext) [metodo], IsAddOperationAllowed(ClassId) [metodo], IsAddOperationAllowedForUser(UserId, ClassId) [metodo], IsOperationAllowed(OperationId, SmObject) [metodo], IsOperationAllowedById(OperationId, ClassId, ObjectId) [metodo], IsOperationAllowedForUser(UserId, OperationId, SmObject) [metodo], IsOperationAllowedForUserById(UserId, OperationId, ClassId, ObjectId) [metodo], IsRemoveAuthorizationContextAllowed(SecuredSmObject, ISmAuthorizationContext) [metodo], IsUserAdmin(UserId) [metodo], NewGroup [metodo], NewRole [metodo], PropagateAuthorizationContextAssigmentToChild(SmObject) [metodo], PropagateAuthorizationContextAssigmentToChildEx(SmObject, Behavior) [metodo], RefreshCache [metodo], RemoveAuthorizationContextAssigment(SmObject, ISmAuthorizationContext) [metodo], SmObjectFromAuthorizationContext(SmAuthorizationContext) [metodo]
+        DIAG | SmarTeam: membros de Session.UserMetaInfo [ISmUserMetaInfo] (12): CheckAuthorizationOnClass(ClassId) [metodo], CheckAuthorizationOnSpecificClass(ClassId) [metodo], GetUserObject(UserClassId, UserIdentifier) [metodo], OperationAllowedForObject(SmObject, OperationId, ShowMessage) [metodo], SecurityGroups [propriedade], Session [propriedade], SetUserPwd(Value) [metodo], User [propriedade], UserAdmin [propriedade], UserId [propriedade], UserLogin [propriedade], UserPassword [propriedade]
+        DIAG | SmarTeam: membros de Session.Constants [?] (1): (sem informacao de tipo: (-2147467263, 'Not implemented', None, None))
+        DIAG | SmarTeam: API com 163 tipos (e descricoes) gravada em C:\CicloPN\smarteam_api.txt
+[OK]    Sonda do SmarTeam:
+        SONDA ST | SmarTeam conectado (SmarTeam.Application), sessao Sessions(0) OK
+        SONDA ST | etapa: classes
+        SONDA ST | Classes do banco: 539 (todas, com atributos, em C:\CicloPN\smarteam_classes.txt)
+        SONDA ST |   classe 5 | Documents | externo Documents | superclasse | tabela TN_DOCUMENTATION | super 5 | revisao True | arquivo True
+        SONDA ST |   classe 684 | CATIA Drawing | externo CATIA Drawing | subclasse | tabela TN_CATIA_DRAWING | super 5 | revisao True | arquivo True
+        SONDA ST |   classe 687 | CATIA Part | externo CATIA Part | subclasse | tabela TN_CATIA_PART | super 5 | revisao True | arquivo True
+        SONDA ST |   classe 688 | CATIA Product | externo CATIA Product | subclasse | tabela TN_CATIA_PRODUCT | super 5 | revisao True | arquivo True
+        SONDA ST | Arquivos de exemplo: C:\Users\RENABREU\SmarTeam\Work\170-02366-901.CATPart, C:\Users\RENABREU\SmarTeam\Work\1005-042-001-CFG10.CATProduct, C:\Users\RENABREU\SmarTeam\Work\171-50904-401.CATDrawing
+        SONDA ST | === Arquivo C:\Users\RENABREU\SmarTeam\Work\170-02366-901.CATPart
+        SONDA ST |   etapa: pesquisa (SELECT CLASS_ID, OBJECT_ID, TDM_ID, CN_PART_NUMBER, REVISION, STATE, PHASE, FILE_NAME FROM TN_DOCUMENTATION WHERE CN_PART_NUMBER = '170-02366-901')
+        SONDA ST |   SELECT [SELECT CLASS_ID, OBJECT_ID, TDM_ID, CN_PART_NUMBER, REVISION, STATE, PHASE, FILE_NAME FROM TN_DOCUMENTATION WHERE CN_PART_NUMBER = '170-02366-901']: resultado [ISmRecordList]
+        SONDA ST |   membros do resultado (106): AbsoluteHeaderIndexByGroup(HeaderName, Group) [propriedade], AddHeader(HeaderName, ValueSize, ValueType) [metodo], AddHeader2(HeaderName, ValueSize, ValueType) [metodo], AddRecord [metodo], BinSearch(QueryRecList, IsFound) [metodo], CapacityIncrement [propriedade], Cat(Source, CheckHeader) [metodo], CatEx(Source, CheckHeader) [metodo], CatRecord(Source, RecordIndex) [metodo], CatSmRecord(SmRecord) [metodo], Clear [metodo], ClearValues [metodo], CloneHeaders(CapacityIncrement) [metodo], Constants [propriedade], Copy(Source) [metodo], CopyExternal(Source) [metodo], CopyRecord(Source, SourceRecordIndex, DestinationRecordIndex) [metodo], CopyRecordByOrder(Source, SourceRecordIndex, DestinationRecordIndex) [metodo], CopyRecordExt(Source, SourceRecordIndex, DestinationRecordIndex, SkipDiffTypes) [metodo], CopySmRecord(SmRecord, DestinationRecordIndex) [metodo], CopySmRecordByOrder(SmRecord, DestinationRecordIndex) [metodo], CopySmRecordExt(SmRecord, DestinationRecordIndex, SkipDiffTypes) [metodo], CreateAsCopy(Source, CapacityIncrement) [metodo], CreateFromRecord(Source) [metodo], CreateIndex(Header, IndexType) [metodo], CreateIndexByName(Header, IndexType) [metodo], DeleteElement(HeaderName) [metodo], DeleteElementByIndex(HeaderIndex) [metodo], DeleteRecord(RecordIndex) [metodo], DynamicValueSize(HeaderName, RecordIndex) [propriedade], DynamicValueSizeByIndex(HeaderIndex, RecordIndex) [propriedade], Exchange(HeaderName, SourceRecordIndex, DestinationRecordIndex) [metodo], ExchangeByIndex(SourceRecordIndex, DestinationRecordIndex) [metodo], FormattedValueAsString(HeaderName, RecordIndex, Format) [propriedade], FormattedValueAsStringByIndex(HeaderIndex, RecordIndex, Format) [propriedade], GetGroupRecord(GroupName, RecordIndex) [metodo], GetRecord(RecordIndex) [metodo], GetRecordIndex(HeaderName, Value) [metodo], GetRecordIndexByIndex(HeaderIndex, Value) [metodo], GetRecordIndexStartFromIndex(HeaderIndex, Value, InitRow) [metodo], Group(GroupIndex) [propriedade], GroupBinSearch(GroupName, QueryRecList, IsFound) [metodo], GroupCount [propriedade], GroupDynamicValueSize(Group, HeaderName, RecordIndex) [propriedade], GroupDynamicValueSizeByIndex(Group, RelHeaderIndex, RecordIndex) [propriedade], GroupExist(Group) [metodo], GroupHeaders(Group) [propriedade], GroupSearchRecord(Group, Query) [metodo], GroupValue(Group, AttributeName, RecordIndex) [propriedade], GroupValueByIndex(Group, RelHeaderIndex, RecordIndex) [propriedade], HeaderCount [propriedade], HeaderIndex(HeaderName) [propriedade], HeaderIndexByGroup(HeaderName, Group) [propriedade], HeaderIndexByGroupAndIndex(Group, RelHeaderIndex) [propriedade], HeaderName(HeaderIndex) [propriedade], Headers [propriedade], Init(InitialCapacity, CapactiyIncrement) [metodo], InitialCapacity [propriedade], InsertHeader(HeaderName, ValueSize, ValueType, HeaderIndex) [metodo], InsertRecords(Source, StartRecordIndex, RecordsNumber, DestinationRecordIndex) [metodo], IsIndexed(Header) [metodo], IsIndexedByName(Header) [metodo], MaxValue(HeaderName) [propriedade], Merge(Source1) [metodo], MinValue(HeaderName) [propriedade], MultiFieldFilter(Filter, CopyRealString) [metodo], OneFieldFilter(CopyRealString, HeaderName, FilterValue) [metodo], PrintToFile(Message, FileName) [metodo], RecordCount [propriedade], RecordExists(Source, SourceRecordIndex) [metodo], RemoveIndex(Header) [metodo], RemoveIndexByName(Header) [metodo], SearchRecord(Query) [metodo], SmRecordExists(SmRecord) [metodo], Sort(SortQuery, KeyNo, SortFrom) [metodo], Sub(Source) [metodo], Value(HeaderName, RecordIndex) [propriedade], ValueAsBoolean(HeaderName, RecordIndex) [propriedade], ValueAsBooleanByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsDate(HeaderName, RecordIndex) [propriedade], ValueAsDateByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsDouble(HeaderName, RecordIndex) [propriedade], ValueAsDoubleByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsInteger(HeaderName, RecordIndex) [propriedade], ValueAsIntegerByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsMoney(HeaderName, RecordIndex) [propriedade], ValueAsMoneyByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsObject(HeaderName, RecordIndex) [propriedade], ValueAsObjectByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsRelativeTimeStamp(HeaderName, RecordIndex) [propriedade], ValueAsRelativeTimeStampByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsSmallInt(HeaderName, RecordIndex) [propriedade], ValueAsSmallIntByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsString(HeaderName, RecordIndex) [propriedade], ValueAsStringByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsTime(HeaderName, RecordIndex) [propriedade], ValueAsTimeByIndex(HeaderIndex, RecordIndex) [propriedade], ValueAsTimeStamp(HeaderName, RecordIndex) [propriedade], ValueAsTimeStampByIndex(HeaderIndex, RecordIndex) [propriedade], ValueByIndex(HeaderIndex, RecordIndex) [propriedade], ValueSize(HeaderName) [propriedade], ValueSize2(HeaderName) [propriedade], ValueSizeByIndex(HeaderIndex) [propriedade], ValueSizeByIndex2(HeaderIndex) [propriedade], ValueType(HeaderName) [propriedade], ValueTypeByIndex(HeaderIndex) [propriedade]
+        SONDA ST |   registros lidos por ValueAsString(coluna, linha)
+        SONDA ST |   15 documento(s) com o PN 170-02366-901
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209303546 | TDM_ID=SJ_DOC-1183041 | CN_PART_NUMBER=170-02366-901 | REVISION=NC | STATE=3 | PHASE=1 | FILE_NAME=170-02366-901_1209303546_258.xls
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209288762 | TDM_ID=SJ_DOC-1183041 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.00 | STATE=1 | PHASE=1 | FILE_NAME=170-02366-901_1209288762_258.xls
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209298742 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.01 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209298742_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209303545 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC | STATE=3 | PHASE=8 | FILE_NAME=170-02366-901_1209303545_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209298782 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.02 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209298782_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209299023 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.04 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209299023_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209299024 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.05 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209299024_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209298982 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.03 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209298982_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209299026 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.06 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209299026_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209300804 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.07 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209300804_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209288582 | TDM_ID=SJ_CATDRW-000285369 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.00 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209288582_684.CATDrawing
+        SONDA ST |     CLASS_ID=687 | OBJECT_ID=1209298743 | TDM_ID=SJ_CATPRT-000198221 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.01 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209298743_687.CATPart
+        SONDA ST |     CLASS_ID=687 | OBJECT_ID=1209298922 | TDM_ID=SJ_CATPRT-000198221 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.02 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209298922_687.CATPart
+        SONDA ST |     CLASS_ID=687 | OBJECT_ID=1209299022 | TDM_ID=SJ_CATPRT-000198221 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.03 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209299022_687.CATPart
+        SONDA ST |     CLASS_ID=687 | OBJECT_ID=1209288382 | TDM_ID=SJ_CATPRT-000198221 | CN_PART_NUMBER=170-02366-901 | REVISION=NC.00 | STATE=1 | PHASE=8 | FILE_NAME=170-02366-901_1209288382_687.CATPart
+        SONDA ST |   o que o ciclo entende deste PN (confira com a tela do SmarTeam):
+        SONDA ST |     3D liberado mais recente: NENHUM | em andamento: rev NC.01 (SJ_CATPRT-000198221), rev NC.02 (SJ_CATPRT-000198221), rev NC.03 (SJ_CATPRT-000198221), rev NC.00 (SJ_CATPRT-000198221)
+        SONDA ST |     2D liberado mais recente: rev NC (id 1209303545, SJ_CATDRW-000285369, 170-02366-901_1209303545_684.CATDrawing) | em andamento: nada
+        SONDA ST |   leitura dos campos do documento desligada (abria janelas de erro no SmarTeam)
+        SONDA ST | === Arquivo C:\Users\RENABREU\SmarTeam\Work\1005-042-001-CFG10.CATProduct
+        SONDA ST |   etapa: pesquisa (SELECT CLASS_ID, OBJECT_ID, TDM_ID, CN_PART_NUMBER, REVISION, STATE, PHASE, FILE_NAME FROM TN_DOCUMENTATION WHERE CN_PART_NUMBER = '1005-042-001-CFG10')
+        SONDA ST |   SELECT [SELECT CLASS_ID, OBJECT_ID, TDM_ID, CN_PART_NUMBER, REVISION, STATE, PHASE, FILE_NAME FROM TN_DOCUMENTATION WHERE CN_PART_NUMBER = '1005-042-001-CFG10']: resultado [ISmRecordList]
+        SONDA ST |   2 documento(s) com o PN 1005-042-001-CFG10
+        SONDA ST |     CLASS_ID=790 | OBJECT_ID=406122809 | TDM_ID=SJ_STDCATPR-001302 | CN_PART_NUMBER=1005-042-001-CFG10 | REVISION=NC | STATE=3 | PHASE=1 | FILE_NAME=1005-042-001-CFG10_406122809_790.CATProduct
+        SONDA ST |     CLASS_ID=790 | OBJECT_ID=406061100 | TDM_ID=SJ_STDCATPR-001302 | CN_PART_NUMBER=1005-042-001-CFG10 | REVISION=NC.00 | STATE=1 | PHASE=1 | FILE_NAME=1005-042-001-CFG10_406061100_790.CATProduct
+        SONDA ST |   o que o ciclo entende deste PN (confira com a tela do SmarTeam):
+        SONDA ST |     3D liberado mais recente: NENHUM | em andamento: nada
+        SONDA ST |     2D liberado mais recente: NENHUM | em andamento: nada
+        SONDA ST |   leitura dos campos do documento desligada (abria janelas de erro no SmarTeam)
+        SONDA ST | === Arquivo C:\Users\RENABREU\SmarTeam\Work\171-50904-401.CATDrawing
+        SONDA ST |   etapa: pesquisa (SELECT CLASS_ID, OBJECT_ID, TDM_ID, CN_PART_NUMBER, REVISION, STATE, PHASE, FILE_NAME FROM TN_DOCUMENTATION WHERE CN_PART_NUMBER = '171-50904-401')
+        SONDA ST |   SELECT [SELECT CLASS_ID, OBJECT_ID, TDM_ID, CN_PART_NUMBER, REVISION, STATE, PHASE, FILE_NAME FROM TN_DOCUMENTATION WHERE CN_PART_NUMBER = '171-50904-401']: resultado [ISmRecordList]
+        SONDA ST |   24 documento(s) com o PN 171-50904-401
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209186183 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.01 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209186183_258.pdf
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209184162 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.00 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209184162_258.pdf
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209187863 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=NC | STATE=3 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209187863_258.pdf
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209188135 | TDM_ID=SJ_DOC-1180908 | CN_PART_NUMBER=171-50904-401 | REVISION=NC | STATE=3 | PHASE=1 | FILE_NAME=171-50904-401_1209188135_258.xls
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209186143 | TDM_ID=SJ_DOC-1180908 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.00 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_1209186143_258.xls
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209186263 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.02 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209186263_258.pdf
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209186265 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.03 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209186265_258.pdf
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209303836 | TDM_ID=SJ_DOC-1183314 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.00 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_1209303836_258.xls
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209303837 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=A.00 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209303837_258.pdf
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209306306 | TDM_ID=SJ_DOC-1183314 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.02 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_1209306306_258.xls
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209306304 | TDM_ID=SJ_DOC-1183314 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.01 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_1209306304_258.xls
+        SONDA ST |     CLASS_ID=258 | OBJECT_ID=1209306305 | TDM_ID=SJ_DOC-1180863 | CN_PART_NUMBER=171-50904-401 | REVISION=A.01 | STATE=1 | PHASE=1 | FILE_NAME=171-50904-401_PL_1209306305_258.pdf
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209186182 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.05 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209186182_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209187862 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.08 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209187862_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209162602 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.01 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209162602_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209185702 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.04 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209185702_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209161605 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.00 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209161605_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209188134 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC | STATE=3 | PHASE=8 | FILE_NAME=171-50904-401_1209188134_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209184163 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.02 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209184163_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209184164 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.03 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209184164_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209186262 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.06 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209186262_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209186264 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=NC.07 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209186264_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209303835 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=A.00 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209303835_684.CATDrawing
+        SONDA ST |     CLASS_ID=684 | OBJECT_ID=1209306303 | TDM_ID=SJ_CATDRW-000283327 | CN_PART_NUMBER=171-50904-401 | REVISION=A.01 | STATE=1 | PHASE=8 | FILE_NAME=171-50904-401_1209306303_684.CATDrawing
+        SONDA ST |   o que o ciclo entende deste PN (confira com a tela do SmarTeam):
+        SONDA ST |     3D liberado mais recente: NENHUM | em andamento: nada
+        SONDA ST |     2D liberado mais recente: rev NC (id 1209188134, SJ_CATDRW-000283327, 171-50904-401_1209188134_684.CATDrawing) | em andamento: rev A.00 (SJ_CATDRW-000283327), rev A.01 (SJ_CATDRW-000283327)
+        SONDA ST |   leitura dos campos do documento desligada (abria janelas de erro no SmarTeam)
+        SONDA ST | etapa: listas de estado e fase
+        SONDA ST |   lista de STATE (classe 16392, tabela STATE): 8 linha(s)
+        SONDA ST |     OBJECT_ID=5 | CLASS_ID=16392 | TDM_IMAGE=ST Pending.ico | TDM_NAME=Pending | DESCRIPTION=Pending | VALUE_ORDER=1 | TDM_IS_DEFAULT=1 | TDM_BEHAVIOR_ID=221 | TDM_SYSTEM_VALUE=0 | TDM_ICON_FILE_MASK= | STATE=0 | CREATION_DATE=5/11/2005 11:10:21 PM | USER_OBJECT_ID=1 | USER_ID_MOD=14639 | MODIFICATION_DATE=4/5/2016 1:24:02 PM | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=6 | CLASS_ID=16392 | TDM_IMAGE=ST Active.ico | TDM_NAME=Active | DESCRIPTION=Active | VALUE_ORDER=2 | TDM_IS_DEFAULT=0 | TDM_BEHAVIOR_ID=221 | TDM_SYSTEM_VALUE=0 | TDM_ICON_FILE_MASK= | STATE=0 | CREATION_DATE=5/11/2005 11:10:21 PM | USER_OBJECT_ID=1 | USER_ID_MOD=14639 | MODIFICATION_DATE=4/5/2016 1:24:03 PM | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=7 | CLASS_ID=16392 | TDM_IMAGE=ST Inactive.ico | TDM_NAME=Inactive | DESCRIPTION=Inactive | VALUE_ORDER=0 | TDM_IS_DEFAULT=0 | TDM_BEHAVIOR_ID=221 | TDM_SYSTEM_VALUE=1 | TDM_ICON_FILE_MASK= | STATE=0 | CREATION_DATE=5/11/2005 11:10:21 PM | USER_OBJECT_ID=1 | USER_ID_MOD=14639 | MODIFICATION_DATE=4/5/2016 1:24:01 PM | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=0 | CLASS_ID=16392 | TDM_IMAGE=ST New.ico | TDM_NAME=New | DESCRIPTION=New | VALUE_ORDER=0 | TDM_IS_DEFAULT=1 | TDM_BEHAVIOR_ID= | TDM_SYSTEM_VALUE=1 | TDM_ICON_FILE_MASK= | STATE= | CREATION_DATE= | USER_OBJECT_ID= | USER_ID_MOD= | MODIFICATION_DATE= | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=1 | CLASS_ID=16392 | TDM_IMAGE=ST Checked In.ico | TDM_NAME=Checked In | DESCRIPTION=Checked In | VALUE_ORDER=1 | TDM_IS_DEFAULT=0 | TDM_BEHAVIOR_ID= | TDM_SYSTEM_VALUE=1 | TDM_ICON_FILE_MASK= | STATE= | CREATION_DATE= | USER_OBJECT_ID= | USER_ID_MOD= | MODIFICATION_DATE= | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=2 | CLASS_ID=16392 | TDM_IMAGE=ST Checked Out.ico | TDM_NAME=Checked Out | DESCRIPTION=Checked Out | VALUE_ORDER=2 | TDM_IS_DEFAULT=0 | TDM_BEHAVIOR_ID= | TDM_SYSTEM_VALUE=1 | TDM_ICON_FILE_MASK= | STATE= | CREATION_DATE= | USER_OBJECT_ID= | USER_ID_MOD= | MODIFICATION_DATE= | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=3 | CLASS_ID=16392 | TDM_IMAGE=ST Released.ico | TDM_NAME=Released | DESCRIPTION=Released | VALUE_ORDER=3 | TDM_IS_DEFAULT=0 | TDM_BEHAVIOR_ID= | TDM_SYSTEM_VALUE=1 | TDM_ICON_FILE_MASK= | STATE= | CREATION_DATE= | USER_OBJECT_ID= | USER_ID_MOD= | MODIFICATION_DATE= | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |     OBJECT_ID=4 | CLASS_ID=16392 | TDM_IMAGE=ST Obsolete.ico | TDM_NAME=Obsolete | DESCRIPTION=Obsolete | VALUE_ORDER=4 | TDM_IS_DEFAULT=0 | TDM_BEHAVIOR_ID= | TDM_SYSTEM_VALUE=1 | TDM_ICON_FILE_MASK= | STATE= | CREATION_DATE= | USER_OBJECT_ID= | USER_ID_MOD= | MODIFICATION_DATE= | TDM_DESCRIPTION= | TDM_SITE_ID=1 | TDM_SITE_ID_MOD=1 | TDM_SITE_ID_OWNER=1
+        SONDA ST |   lista de PHASE (classe 16393, tabela PHASE): 3 linha(s)
+        SONDA ST |     OBJECT_ID=1 | CLASS_ID=16393 | VALUE_ORDER=2 | DESCRIPTION=Preliminary Design | TDM_IMAGE= | TDM_NAME=Preliminary Design | TDM_IS_DEFAULT=0
+        SONDA ST |     OBJECT_ID=9 | CLASS_ID=16393 | VALUE_ORDER=6 | DESCRIPTION=Unvalidated Release | TDM_IMAGE= | TDM_NAME=Unvalidated Release | TDM_IS_DEFAULT=0
+        SONDA ST |     OBJECT_ID=8 | CLASS_ID=16393 | VALUE_ORDER=5 | DESCRIPTION=Production Release | TDM_IMAGE= | TDM_NAME=Production Release | TDM_IS_DEFAULT=0
+        SONDA ST | etapa: ligacoes (so SQL)
+        SONDA ST |   tabela DOCUMEN_TREE: colunas OBJECT_ID, CLASS_ID, TDM_AS_STORED_NAME, STATE, CREATION_DATE, USER_OBJECT_ID, USER_ID_MOD, MODIFICATION_DATE, CN_QUANTITY, TDM_REFERENCE_DESIGNATOR, TDM_UNIT_OF_MEASURE, EFFECTIVE_FROM, EFFECTIVE_UNTIL, CLASS_ID1, OBJECT_ID1, CLASS_ID2, OBJECT_ID2, TDM_DESCRIPTION, TDM_INBOM_ATTR, CN_PL_SEQUENCE, TDM_SITE_ID, TDM_SITE_ID_MOD, TDM_SITE_ID_OWNER, TDM_IS_HAS_SATELLITES, PAR_OBJECT_ID, SON_OBJECT_ID
+        SONDA ST |   tabela TDM_CAT_REF_LNK: colunas OBJECT_ID, CLASS_ID, OBJECT_ID1, CLASS_ID1, OBJECT_ID2, CLASS_ID2, STATE, CREATION_DATE, CN_LINK_DESCRIPTION, CN_EFFECTIVE_DATE_START, CN_EFFECTIVE_DATE_FINISHED, CN_SERIAL_NUMBER, USER_OBJECT_ID, USER_ID_MOD, MODIFICATION_DATE, TDM_DESCRIPTION, TDM_ISUPTODATE, TDM_SITE_ID, TDM_SITE_ID_MOD, TDM_SITE_ID_OWNER
+        SONDA ST |   tabela TDM_CAT_DESIGN_LNK: colunas OBJECT_ID, CLASS_ID, OBJECT_ID1, CLASS_ID1, OBJECT_ID2, CLASS_ID2, STATE, CREATION_DATE, CN_LINK_DESCRIPTION, CN_EFFECTIVE_DATE_START, CN_EFFECTIVE_DATE_FINISHED, CN_SERIAL_NUMBER, USER_OBJECT_ID, USER_ID_MOD, MODIFICATION_DATE, TDM_DESCRIPTION, TDM_ISUPTODATE, TDM_SITE_ID, TDM_SITE_ID_MOD, TDM_SITE_ID_OWNER
+        SONDA ST |   tabela TDM_CATIA_INSTANCE_LINK: colunas (nao li)
+        SONDA ST |   tabela CATIA_0_TREE: colunas (nao li)
+        SONDA ST |   tabela TN_LINK_00007: colunas OBJECT_ID, CLASS_ID, OBJECT_ID1, CLASS_ID1, OBJECT_ID2, CLASS_ID2, STATE, CREATION_DATE, CN_LINK_DESCRIPTION, CN_EFFECTIVE_DATE_START, CN_EFFECTIVE_DATE_FINISHED, CN_SERIAL_NUMBER, USER_OBJECT_ID, USER_ID_MOD, MODIFICATION_DATE, TDM_DESCRIPTION, TDM_SITE_ID, TDM_SITE_ID_MOD, TDM_SITE_ID_OWNER
+        SONDA ST | etapa: componentes
+        SONDA ST | Componentes para Save As / New Release / check-in (so os nomes dos comandos):
+        SONDA ST |   integracoes registradas: [ISmObjects] 10 item(ns): [ISmObject], [ISmObject], [ISmObject], [ISmObject], [ISmObject], [ISmObject], [ISmObject], [ISmObject], [ISmObject], [ISmObject]
+        SONDA ST |   Engine.CreateObject(SmartMassLifeCycleOperation.SmLifeCycleManager) [ISmLifeCycleManager] (10): CreateDefaultTaskGroup(Session, BaseOperation) [metodo], CreateSmFileOperationsReport(Session) [metodo], CreateTaskForObject(Session, SourceObject, DefaultTaskList, Operation) [metodo], GetCFOForSingleObject(Session, ObjectList, LinkList, SourceIdx, bRealString, IsCFO) [metodo], GetFailedOperations(Session, UserId) [metodo], GetLinksToSingleObject(Session, LinkList, LinkClassId, ClassId, ObjectId, InOut, IncludeCFO, bRealString) [metodo], GetLinksToSingleObjectReg(Session, LinkList, LinkClassId, ClassId, ObjectId, InOut, IncludeCFO, bRealString) [metodo], LifeCycleOperation [propriedade], NewWorkspaceState [metodo], ThereIsAppropriateObjectToLinkAsChild(ObjectsList, ChildrenDestinationState, ParentState) [metodo]
+        SONDA ST |   Engine.CreateObject(SmarTeam.Std.PerformLCOperations.PerformLCOperations) [_PerformLCOperations] (8): Equals(obj) [metodo], ExecuteOperationOnObjectTree(objForOperation, OperName) [metodo], GetHashCode [metodo], GetType [metodo], Perform(objForOperation, Level) [metodo], PerformLCOperation(smScriptSession, ObjList, LCoperation, Log, LogAttributeList) [metodo], smSession [propriedade], ToString [propriedade]
+        SONDA ST |   Engine.CreateObject(SmarTeam.Std.DesignCopy.SmDesignCopy) [_SmDesignCopy] (0): 
+        SONDA ST |   Engine.CreateObject(SmartClientServices.SmClientServices) [?] (1): (sem informacao de tipo: (-2147312566, 'Error loading type library/DLL.', None, None))
+        SONDA ST |   GetIntegrationTools [ISmIntegrationStore] (14): CreateIntegrationRegistry(IntegrationName, Image) [metodo], GetApplicationName(IntegrationName) [metodo], GetFileTypesForIntegration(IntegrationName) [metodo], GetGroupTypesForApplication(IntegrationName) [metodo], GetIntegrationGUIStore [metodo], GetIntegrationRegistry(IntegrationName) [metodo], Init(SmSession) [metodo], IntegrationRegistered(IntegrationName) [metodo], NewGroupProperty(PropertyGroup) [metodo], NewGroupPropertyMapping(GroupProperty) [metodo], NewPropertyGroup(PropertyGroupType) [metodo], NewSmManagedClass(SmCadFileType) [metodo], Session [propriedade], SpecificIntegrationStore(IntegrationName) [propriedade]
+        SONDA ST |   API desses componentes (com descricoes) em C:\CicloPN\smarteam_api_operacoes.txt
+        SONDA ST | Sonda do SmarTeam terminou: objeto(s) encontrado(s)
+[OK]    CRF SJ_CRProcess-028424_CRF.xlsb:
+        cabecalho na linha 8 do Excel
+          pn_afetado   coluna D = [AFFECTED P/N]
+          rev_afetada  coluna E = [P/N REVISION AFFECTED]
+          pn_novo      coluna F = [NEW P/N OR REVISION]
+          rev_nova     coluna G = [P/N NEW REVISION]
+          descricao    coluna Q = [PN DESCRIPTION]
+        Tabela Design Impact: 495 linha(s) com PN
+        Resumo: 134 reidentificacao(oes), 55 revisao(oes), 306 fora do ciclo
+        189 linha(s) entram no ciclo. Rode o ciclo com --linha <numero>.
 
-=== Profile Card 2D: antigo id 411771516 rev NC -> novo NAO ACHEI
-
-##### 2. Ligacoes do antigo e do novo (todas as tabelas com OBJECT_ID1/OBJECT_ID2)
-Sem documentos para procurar ligacoes
-
-##### 3. API: copiar, check-in/out, ciclo de vida, vault, apagar
---- C:\CicloPN\smarteam_api.txt: 426 linha(s) do assunto
-enum LCStatesCheckLevelEnum
-    lcsclError=0
-    lcsclWarning=1
-    lcsclNone=2
-enum DatabaseErorrEnum
-    dberrDuplicate=1
-    dberrDeadlock=2
-enum DatabaseOperationResultEnum
-    dborDuplicateRecord=1
-enum FileModeEnum
-    modDfltByVault=2
-enum VaultTypeEnum
-    VltDefault=-1
-    VltInWork=1
-    VltApprove=2
-    VltObsolete=3
-    Review=4
-enum ReviewVaultModeEnum
-    rvmNotInUse=1
-    rvmReadWrite=2
-    rvmReadOnly=3
-enum ViewObjectAuthorizationEnum
-    voaCheckAndDeleteFromList=1
-enum ViewSubTypeEnum
-    vstLifeCycle=1
-enum SmBehaviorEnum
-    smbCheckLinksOnDelete=3
-enum CheckLinksOnDeleteEnum - Checking links on deletion flags.
-    cldPromptUser=0
-    cldDelete=2
-    cldAbort=3
-enum SelectModeEnum - Query selection modes.
-    smSelLock=1
-    smSelNoLock=2
-interface ISmSession - Represents a single user session in the system. Provides access to SmaTearm main functionality
-    _Obsolete1 [propriedade]
-    ApplicationName [propriedade]
-    CheckDatabaseDesignation [propriedade] - True is database was designated.
-    Close [metodo] - Terminates the current session.
-    Config [propriedade] - Returns an SmConfig object that represents the session configuration.
-    ConfigurationName [propriedade] - Returns or sets the name of the session
-    Constants [propriedade]
-    Database [propriedade] - Returns an SmDataBase object that represents the connected data base.
-    DatabaseConnection [propriedade] - Returns an SmDataBaseConnection object that represents the current connection to the data base.
-    DefaultLanguage [propriedade] - Returns or sets the default language
-    DefaultLanguageID [propriedade] - Returns Default language id.
-    Engine [propriedade] - Retrurns an SmEngine object that represents the parent engine object.
-    GetService(ProgID) [metodo] - Returns a specific Add In service according to a specified ProgId
-    GlobalData [propriedade] - Returns an SmVariantList object that represents a global data structure.
-    Init(SmEngine, ApplicationName, ConfigurationName) [metodo]
-    IsServiceEnabled(ProgID, Reason) [metodo] - Returns an SmOperationResults collection object that represents a list of last operations result.
-    LastOperationResults [propriedade] - Returns an SmOperationResults collection object that represents a list of last operations result.
-    MetaInfo [propriedade] - Returns an SmMetaInfo object that represents SmarTeam data model functionlaity.
-    MultiLanguageInfo [propriedade]
-    NewSmStrings [metodo] - Creates a new SmStrings object.
-    NewVariantList [metodo] - Creates a new SmVariantList object.
-    ObjectStore [propriedade] - Returns an SmObjectStore object that represent SmarTeam persistent object management.
-    OpenDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo] - Opens a connection to a specified SmarTeam data base.
-    OpenForeignDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo] - Opens a connection to a specified non SmarTeam data base.
-    OpenWizardDatabaseConnection(DatabaseAlias, DataBasePassword, PasswordIsEncoded) [metodo] - Opens a connection to WizSrc data base.
-    Services [propriedade] - Returns an SmServices collection object that represents a list of Add In services.
-    SessionName [propriedade] - Returns the name of the session.
-    SmSecurity [propriedade]
-    UseMultiLanguage [propriedade] - True if multi language usage is enabled.
-    UserLoggedOn [propriedade] - True if a user has logged on the system.
-    UserLogin(UserName, Password) [metodo] - Logins the system as a specified user.
-    UserLoginSecure(UserName, Password, PasswordIsEncrypted) [metodo]
-    UserLogoff [metodo]
-    UserMetaInfo [propriedade] - Returns an SmMetaInfo object that represents the current user in the system.
-    USID [propriedade]
-interface ISmObject - Provides access to a specific persistent object functionality.
-    AddAllAttributes [metodo] - Adds all object attributes to its data.
-    AddAttributes(AttributeNames) [metodo] - Adds attrributes to object data.Attributes name are seperated by a  ; character
-    AddMechanismAttributes(MechanismId) [metodo] - Adds specific mechanism attributes to data.
-    AddNote(NoteDescription, OperationId) [metodo] - Adds a note to object.
-    AddPrimaryAttributes [metodo] - Add all primary identifier attributes to data.
-    AddProjectionAttributes(ProjectionId) [metodo] - Adds specific projection attributes to data.
-    AddToDesktop(MainObject, LinkClassId, LinkObject, RootObject) [metodo] - Saves object to the desktop and creates a relation between the persistent object and a specified MainObject.
-    AddToDesktopEx(MainObject, LinkClassId, Behavior, LinkObject, RootObject) [metodo] - Saves object to the desktop and creates relation between the persistent object and a specified MainObject. Operation is executed according to specified SmBehavior object.
-    AddToDesktopVar(MainObject, LinkClassId, LinkObject, RootObject) [metodo] - Saves object to the desktop and creates a relation between the persistent object and a specified MainObject.
-    AssignToRoot(MainObject, LinkClassId, LinkObject, RootObject) [metodo] - Saves object to the desktop and creates a one level link object betwwen the persistent object and a specified MainObject. Operation is executed according to DefaultBehavior object.
-    AssignToRootEx(MainObject, LinkClassId, LinkObject, RootObject, Behavior) [metodo] - Saves object to the desktop and creates a one level link object betwwen the persistent object and a specified MainObject. Operation is executed according to specified SmBehavior object.
-    Attributes [propriedade] - The collection of attributes which are currently loaded into the object. Corresponds to the values returned by the Value or ValueByIndex properties.
-    CanRestructure [propriedade] - True if object is read/write.
-    CheckReferences(StrongOnly) [metodo] - Returns True if object is referenced.
-    CheckReferences2(StrongOnly) [metodo]
-    CheckStrongReferences [metodo] - Returns True if object is referenced strongly.
-    ClassId [propriedade] - Returns the objects class id.
-    Clear [metodo] - Clears all data setting in object.
-    Clone [metodo] - Returns an independent copy of the object. Returned object is a read/write object.
-    CopyFileFromVault(FileName, Directory) [metodo] - Copies objectd file from vault to a specified file and directory.
-    CopyFileFromVaultEx(FileName, Directory, ShowErrMsgForRedLineFile) [metodo]
-    CopyFileFromVaultPermission(FileName, Directory, FileMode) [metodo] - Copies objectd file from vault to a specified file and directory and assigns permissions to it.
-    CopyFileToVault(FileName, Directory, VaultType) [metodo] - Copies objects file to a specified vault.
-    Count [propriedade] - Returns number of attributes in object data.
-    Data [propriedade] - Returns an SmRecord object that represents the object data.
-    Delete [metodo] - Deletes object. Deletion is executed according to DefaultBehavior object.
-    DeleteChildren(LinkClassId) [metodo] - Deletes all objects children.Operation is executed according to DefaultBehavior object.
-    DeleteChildrenEx(LinkClassId, Behavior) [metodo] - Deletes all objects children.Operation is executed according to specified SmBehavior object.
-    DeleteEx(Behavior) [metodo] - Deletes object. Deletion is executed according to specified SmBehavior object.
-    DeleteEx2(Behavior) [metodo] - Like DeleteEx but return True if sucess false if not found else exception
-    DeleteParents(LinkClassId) [metodo] - Deletes all objects parents.Operation is executed according to DefaultBehavior object.
-    DeleteParentsEx(LinkClassId, Behavior) [metodo] - Deletes all objects parents.Operation is executed according to specified SmBehavior object.
-    DeleteRelations(LinkClassId, RelatedClassId) [metodo] - Deletes all objects relations accroding to specified LinkClassId and RelatedClassId. Operation is executed according to DefaultBehavior object.
-    DeleteRelationsEx(LinkClassId, RelatedClassId, Behavior) [metodo] - Deletes all objects relations accroding to specified LinkClassId and RelatedClassId. Operation is executed according to Specified SmBehavior object.
-    EndOperation [metodo] - Commits a current opened transaction.
-    Exists [metodo] - Returns True if persistent object represented in object exists.
-    FailOperation [metodo] - Rollbacks a current opened transaction.
-    FillDefaults [metodo] - Returns an SmObject object Filled with default values.
-    GetReferencedObject(Index) [metodo] - Returns an SmObject that represents specific attributes referenced object. Attribute is specified either by its name , or its index.
-    GrantOwnership(SiteId, Behavior) [metodo]
-    Insert [metodo] - Saves object to the database. Addition is executed according to DefaultBehavior object.
-    InsertEx(Behavior) [metodo] - Saves object to the database. Addition is executed according to specified SmBehavior object.
-    InsertEx2(Behavior) [metodo] - Like InserEx but return True if sucess false if not found else exception
-    LinkOneLevel(LinkClassId, Object2, LinkAttributes) [metodo] - Links object to a specified object. Operation is executed according to DefaultBehavior object.
-    LinkOneLevelEx(LinkClassId, Object2, LinkAttributes, Behavior) [metodo] - Links object to a specified object. Operation is executed according to specified SmBehavior object.
-    LinkToChild(LinkClassId, Child, LinkAttributes) [metodo] - Links object to a specified child.Operation is executed according to DefaultBehavior object.
-    LinkToChildEx(LinkClassId, Child, LinkAttributes, Behavior) [metodo] - Links object to a specified child.Operation is executed according to specified SmBehavior object.
-    LinkToParent(LinkClassId, Parent, LinkAttributes) [metodo] - Links object to a specified Parent.Operation is executed according to DefaultBehavior object.
-    LinkToParentEx(LinkClassId, Parent, LinkAttributes, Behavior) [metodo] - Links object to a specified Parent.Operation is executed according to specified SmBehavior object.
-    Lock(OperationId) [metodo] - Lock the object
-    MoveChildrenToOtherObject(LinkClassId, NewParent, DeleteOldLinks) [metodo] - Moves objects children to a specified object.
-    MoveFileToVault(FileName, Directory, VaultType) [metodo] - Moves objects file to a specified vault.
-    MoveParentsToOtherObject(LinkClassId, NewSon, DeleteOldLinks) [metodo] - Moves objects parents to a specified object.
-    MoveRelationsToOtherObject(LinkClassId, RelatedClassId, NewObject, DeleteOldLinks) [metodo] - Moves objects one level links of a specific class to a specified object.
-    NewLinkToChild(LinkClassId, Child) [metodo] - Creates a new SmObject representing a new child to object.(Persistent object doesnt yet exist)
-    NewLinkToParent(LinkClassId, Parent) [metodo] - Creates a new SmObject representing a new parent to object.(Persistent object doesnt yet exist)
-    NewOneLevelLink(LinkClassId, Object2) [metodo] - Creates a new SmObject representing one level link persistent object between object and a specified one. (Persistent object doesnt yet exist)
-    Notes [propriedade] - Returns the collection of notes on object
-    ObjectId [propriedade] - Returns or sets the persistent object id.
-    ObjectStore [propriedade] - Returns an SmObjectStore object that represents the associated ObjectStore.
-    OnDesktop [propriedade] - Returns whether object is assigned to the Desktop
-    OptionalClassMechanisms [propriedade] - Returns collection of class mechanisms supported by object
-    PrimaryAttributesAsString(Seperator) [metodo] - Returns objects primary identifier as a string.
-    Refresh [metodo] - Retireves objects data from the database.
-    RemoveAttributes(AttributeNames) [metodo] - Removes attributes from object data.Attributes name are seperated by a ; character.
-    RemoveFromDesktop [metodo] - Removes object from the Desktop
-    RemoveFromDesktopEx(SmBehavior) [metodo]
-    Retrieve [metodo] - Retrieves all object data.
-    RetrieveAllRevisions(ResultAttributes) [metodo]
-    RetrieveAllRevisionsSortedByHistory(ResultAttributes) [metodo]
-    RetrieveAttributes [metodo] - Retrieve all Object attributes to its data.
-    RetrieveChildren(Definition) [metodo] - Creates an SmObjects collection object that represents all objects children. Query is executed according to DefaultBehavior object.
-    RetrieveChildrenAndLinks(Definition) [metodo] - Creates an SmCompositeObjects collection object that represents all objects children and thier links. Query is executed according to DefaultBehavior object.
-    RetrieveChildrenAndLinksEx(Definition, Behavior) [metodo] - Creates an SmCompositeObjects collection object that represents all objects children and thier links. Query is executed according to specified SmBehavior object.
-    RetrieveChildrenEx(Definition, Behavior) [metodo] - Creates an SmObjects collection object that represents all objects children. Query is executed according to specified SmBehavior object.
-    RetrieveCommonFileObjects(SelectAttributes, LatestRevision) [metodo] - Creates an SmObjects collection object that represents objects common file objects. Query is executed according to DefaultBehavior object.
-    RetrieveCommonFileObjectsEx(SelectAttributes, LatestRevision, Behavior) [metodo] - Creates an SmObjects collection object that represents objects common file objects. Query is executed according to specified SmBehavior object.
-    RetrieveDependencies(Definition) [metodo] - Creates an SmObjects collection object that represents objects dependencies. Query is executed according to DefaultBehavior object.
-    RetrieveDependenciesEx(Definition, Behavior) [metodo] - Creates an SmObjects collection object that represents objects dependencies. Query is executed according to specified SmBehavior object.
-    RetrieveDisplayValue(Index, ProjectionId) [metodo] - Returns a display string of a specific atribute referenced object. Attribute is specified either by its name , or its index.
-    RetrieveFileType [metodo] - Returns objects file type.
-    RetrieveLastRevisionObject(RevisionFilter) [metodo] - Creates an SmObject object that represents last revision of object.
-    RetrieveLockStatus [metodo] - Returns the lock status of the object
-    RetrieveLockStatusForOperation(SmOperation) [metodo]
-    RetrieveParents(Definition) [metodo] - Creates an SmObjects collection object that represents all objects parents. Query is executed according to DefaultBehavior object.
-    RetrieveParentsAndLinks(Definition) [metodo] - Creates an SmCompositeObjects collection object that represents all objects parents and thier links. Query is executed according to DefaultBehavior object.
-    RetrieveParentsAndLinksEx(Definition, Behavior) [metodo] - Creates an SmCompositeObjects collection object that represents all objects parents and thier links. Query is executed according to specified SmBehavior object.
-    RetrieveParentsEx(Definition, Behavior) [metodo] - Creates an SmObjects collection object that represents all objects parents. Query is executed according to specified SmBehavior object.
-    RetrievePrimaryIdentity [metodo] - Returns an SmRecord object that represents the objects primary identifier.
-    RetrieveRelatedDesktopObjects(QueryDefinition) [metodo]
-    RetrieveRelatedDesktopObjectsAndLinks(QueryDefinition) [metodo]
-    RetrieveRelatedDesktopObjectsAndLinksEx(QueryDefinition, Behavior) [metodo]
-    RetrieveRelatedDesktopObjectsEx(QueryDefinition, Behavior) [metodo]
-    RetrieveRelations(Definition) [metodo] - Creates an SmObjects collection object that represents all objects relations of a specific class, specified in QueryDefinition by S role. Query is executed according to DefaultBehavior object.
-    RetrieveRelationsAndLinks(Definition) [metodo] - Creates an SmCompositeObjects collection object that represents all objects relations of a specific class, specified in QueryDefinition by S role,  and thier links. Query is executed according to DefaultBehavior object.
-    RetrieveRelationsAndLinksEx(Definition, Behavior) [metodo] - Creates an SmCompositeObjects collection object that represents all objects relations of a specific class, specified in QueryDefinition by S role,  and thier links. Query is executed according to specified SmBehavior object.
-    RetrieveRelationsEx(Definition, Behavior) [metodo] - Creates an SmObjects collection object that represents all objects relations of a specific class, specified in QueryDefinition by S role. Query is executed according to specified SmBehavior object.
-    RetrieveReverseDependencies(Definition) [metodo] - Creates an SmObjects collection object that represents objects reverse dependencies. Query is executed according to DefaultBehavior object.
-    RetrieveReverseDependenciesEx(Definition, Behavior) [metodo] - Creates an SmObjects collection object that represents objects reverse dependencies. Query is executed according to specified SmBehavior object.
-    SetDefaultValues [metodo] - Fills objects default values to objects data.
-    SmClass [propriedade] - Returns an SmClass object that represents tha parent class.
-    SmClassReferenceObject(ProjectionId) [propriedade] - Creates an SmClassReferenceObject object that represents the object.
-    StartOperation [metodo] - Opens a new transaction.
-    TakeOwnership(Behavior) [metodo]
-    UnassignRootObject [metodo] - Unaasigns object from the root. Operation is executed according to DefaultBehavior object.
-    UnAssignRootObjectEx(Behaviour) [metodo] - Unaasigns object from the root. Operation is executed according to Specified SmBehavior object.
-    UnlinkChild(LinkClassId, Child) [metodo] - Unlinks a specific child object from object. Operation is executed according to DefaultBehavior object.
-    UnlinkChildEx(LinkClassId, Child, Behavior) [metodo] - Unlinks a specific child object from object. Operation is executed according to specified SmBehavior object.
-    UnlinkChildrenEx(LinkClassId, Behavior) [metodo] - Unlinks all children from object. Operation is executed according to specified SmBehavior object.
-    UnlinkChlidren(LinkClassId) [metodo] - Unlinks all children from object. Operation is executed according to DefaultBehavior object.
-    UnlinkParent(LinkClassId, Parent) [metodo] - Unlinks a specific parent object from object. Operation is executed according to DefaultBehavior object.
-    UnlinkParentEx(LinkClassId, Parent, Behavior) [metodo] - Unlinks a specific parent object from object. Operation is executed according to specified SmBehavior object.
-    UnlinkParents(LinkClassId) [metodo] - Unlinks all parents from object. Operation is executed according to DefaultBehavior object.
-    UnlinkParentsEx(LinkClassId, Behavior) [metodo] - Unlinks all parents from object. Operation is executed according to specified SmBehavior object.
-    UnlinkRelation(LinkClassId, Object2) [metodo] - Unlinks a specific linked object from object. Operation is executed according to DefaultBehavior object.
-    UnlinkRelationEx(LinkClassId, Object2, Behavior) [metodo] - Unlinks a specific linked object from object. Operation is executed according to specified SmBehavior object.
-    UnlinkRelations(LinkClassId, RelatedClassId) [metodo] - Unlinks all objects of a specific class from object. Operation is executed according to DefaultBehavior object.
-    UnlinkRelationsEx(LinkClassId, Behavior, RelatedClassId) [metodo] - Unlinks all objects of a specific class from object. Operation is executed according to specified SmBehavior object.
-    Unlock(OperationId) [metodo] - Unlock the object
-    Update [metodo] - Updates object. Modification is executed according to DefaultBehavior object.
-    UpdateEx(Behavior) [metodo] - Updates object. Modification is executed according to  specified SmBehavior object.
-    UpdateEx2(Behavior) [metodo] - Like UpdateEx but return True if sucess false if not found else exception
-    UpdateLinkToChild(LinkClassId, Child, LinkAttributes) [metodo] - Updates link attributes of a specific child. Operation is executed according to DefaultBehavior object.
-    UpdateLinkToChildEx(LinkClassId, Child, LinkAttributes, Behavior) [metodo] - Updates link attributes of a specific child. Operation is executed according to specified SmBehavior object.
-    UpdateLinkToParent(LinkClassId, Parent, LinkAttributes) [metodo] - Updates link attributes of a specific parent. Operation is executed according to DefaultBehavior object.
-    UpdateLinkToParentEx(LinkClassId, Parent, LinkAttributes, Behavior) [metodo] - Updates link attributes of a specific parent. Operation is executed according to specified SmBehavior object.
-    UpdateOneLevelLink(LinkClassId, Object2, LinkAttributes) [metodo] - Updates one level link attributes of a specific object. Operation is executed according to DefaultBehavior object.
-    UpdateOneLevelLinkEx(LinkClassId, Object2, LinkAttributes, Behavior) [metodo] - Updates one level link attributes of a specific object. Operation is executed according to specified SmBehavior object.
-    Value(Name) [propriedade] - Retrieves, sets or adds a value to the object data. Specified by header name.
-    ValueByIndex(Index) [propriedade] - Retrieves, sets or adds a value to the object data. Specified by header index.
-interface ISmObjectStore - Provides access to SmarTeam persistent object management.
-    _Obsolete1(ClassId, PrimaryIdentity) [metodo] - Obsolete function
-    CompositeObjectFromData(RecordList, Index, DisConnect) [metodo] - Creates an SmCompositeObjects collection object specified by a grouped record in an SmRecordList object..
-    CompositeObjectsFromData(RecordList, DisConnect) [metodo] - Creates an SmCompositeObject object specified by a grouped SmRecordList object..
-    DefaultBehavior [propriedade] - Returns or sets SmarTeam default behavior represented as SmBehavior object.
-    EndOperation [metodo] - Commits a current opened transaction.
-    FailOperation [metodo] - Roolbacks a current opened transaction.
-    GetEnvironmentCommand(SmObject, UseDefaultIfNotDefined) [metodo]
-    GetLookUpList(LookUpClassId) [metodo] - Creates an SmLookupObjects collection object that represents lookup persistent objects of a given class specified by its id.
-    GetPossibleLinkClassesBetweenObjects(SmObject1, SmObject2, LinkDirection) [metodo]
-    GetPossibleLinkClassesForObject(SmObject, LinkDirection) [metodo]
-    GetPossibleLinkedClasses(SmObject, LinkClassId, LinkDirection) [metodo]
-    GetPossibleLinkedClassMechanisms(SmObject, LinkClassId, LinkDirection) [metodo]
-    GetPossibleVaultsForObject(VaultType, SmObject) [metodo] - Creates an SmObjects collection object that represents possible vaults for a specified SmObject objecty and VaultType.
-    GetSmClassReferenceList(ClassId, ProjectionId) [metodo] - Creates an SmClassReferenceObjects collection object
-    GetSmClassReferenceObject(ClassId, ObjectId, ProjectionId) [metodo] - Creates an SmClassReferenceObject object specified by a persistent object and a projection.
-    GetSmLookUp(LookUpClassId, LookUpId) [metodo] - Creates an SmLookupObject that represents a lookup persistent object specified by its class and object ids.
-    GetSmLookUpByUniqueName(LookUpClassId, UniqueName) [metodo] - Creates an SmLookupObject that represents a lookup persistent object specified by its class id and unique name.
-    GetTopMostObjects(MainObject, Definition, SpecClassId) [metodo] - Creates an SmCompositeObjects collection object that represents all specific class top most persistent object. Retrieval is executed according to DefaultBehavior object.
-    GetTopMostObjectsEx(MainObject, Definition, SpecClassId, Behavior) [metodo] - Creates an SmCompositeObjects collection object that represents all specific class top most persistent object. Retrieval is executed according to  specified  SmBehavior object.
-    GetVaultForObject(VaultType, SmObject) [metodo] - Creates an SmObject representing a vault for a specfied SmObject object and vault type.
-    NewCompositeObject [metodo] - Creates a new SmCompositeObject object.
-    NewCompositeObjects [metodo] - Creates a new SmCompositeObjects collection object.
-    NewHierLink(LinkClassId, ParentClassId, ParentObjectId, ChildClassId, ChildObjectId) [metodo] - Creates a new SmObject representing hierarchical  link persistent object. (Persistent object doesnt yet exist)
-    NewIncrementalSimpleQuery [metodo]
-    NewMultiCompositeObjects [metodo] - Creates a new SmMultiCompositeObjects collection object.
-    NewMultiObjects [metodo] - Creates a new SmMultiObjects collection object.
-    NewObject(ClassId) [metodo] - Creates a new SmObject.
-    NewObjects [metodo] - Creates a new SmObject collection object.
-    NewOneLevelLink(LinkClassId, ClassId1, ObjectId1, ClassId2, ObjectId2) [metodo] - Creates a new SmObject representing one level link persistent object. (Persistent object doesnt yet exist)
-    NewOperationResults [metodo] - Creates a new SmOperationResults collection object.
-    NewQuery [metodo] - Creates a new SmQuery object.
-    NewQueryDefinition [metodo] - Creates a new SmQueryDefinition object.
-    NewSearchObjectsByReferencedFile [metodo]
-    NewSimpleQuery [metodo] - Creates an SmSimpleQuery object.
-    NewTreeFile(TreeFileName) [metodo] - Creates a new SmTreeFile object.
-    ObjectExistsByPrimaryIdentity1(ClassId, PrimaryIdentity) [metodo]
-    ObjectFromData(ARecord, DisConnect) [metodo] - Creates an SmObject object specified by an SmRecord object.
-    ObjectsFromData(RecordList, DisConnect) [metodo] - Creates an SmObjects collection object specified by an SmRecordList object.
-    ObjectsFromDataByGroup(RecordList, GroupName, DisConnect) [metodo] - Creates an SmObjects collection object specified by a grouped SmRecordList object and a group name..
-    RefreshReferencedObjectsList(ClassId) [metodo]
-    RetrieveGeneralLinks(LinkClassId, ClassId1, ObjectId1, ClassId2, ObjectId2) [metodo] - Creates an SmObjects collection object that represents all general links btween two persistent objects.
-    RetrieveHierLink(LinkClassId, ParentClassId, ParentObjectId, ChildClassId, ChildObjectId) [metodo] - Creates an SmObject object that represents an existing hierarchical link persistent object specified by linked objects.
-    RetrieveMultipleObjectsByPrimaryIdentity(ClassId, PrimaryIdentity) [metodo]
-    RetrieveObject(ClassId, ObjectId) [metodo] - Creates an SmObject that represents an existing persistent object specified by class id and object id.
-    RetrieveObjectByPrimaryIdentity(ClassId, PrimaryIdentity) [metodo] - Creates an SmObject that represents an existing persistent object specified by class id and primary id.
-    RetrieveObjectIdByPrimaryIdentity(ClassId, PrimaryIdentity) [metodo] - Returns an id of existing persistent object specified by class id and primary id.
-    RetrieveOneLevelLink(LinkClassId, ClassId1, ObjectId1, ClassId2, ObjectId2) [metodo] - Creates an SmObject object that represents an existing one level link persistent object specified by linked objects.
-    RunApplicationForObject(SmObject, Operation) [metodo] - Executes an Application for a specified SmObject and Operation according to Application Tools..
-    Sequences [propriedade] - Returns a collection of all sequences
-    Session [propriedade] - Returns an SmSession object that represents the parent session.
-    StartOperation [metodo] - Opens a new transaction.Operation is executed according to DefaultBehavior object.
-    StartOperationEx(TransactionIsolation) [metodo] - Opens a new transaction.Operation is executed according to specified SmBehavior object.
-    UnsignPendingReleaseObject(ClassId, ObjectId) [metodo]
-    UseTransactions [propriedade] - True if transaction usage is allowed.
-interface ISmBehavior - Provides access to specific application flags.
-    CheckLinksOnDelete [propriedade] - Returns or sets checking for links on deletion confirmation.
-    Clone [metodo] - Returns an independent copy of the object. Returned object is a read/write object.
-interface ISmObjects - Collection of SmObject objects
-    CanAddRemove [propriedade] - True if members can be removed or added to the collection.
-    Clone [metodo] - Returns an independent copy of the object. Returned object is a read/write object.
-    Remove(Index) [metodo] - Removes a SmObject object from the collection
-interface ISmProjection - Represents a class projection.
-    Delete [metodo] - Deletes the projection from the database.
-    Insert [metodo] - Inserts the projection to the database.
-interface ISmClassAttributes - Collection of SmClassAttribute objects
-    Remove(Index) [metodo] - Removes a SmClassAttribute object from the collection
-interface ISmClasses - Collection of SmClass objects
-    Remove(Index) [metodo] - Removes a SmClass object from the collection
-interface ISmCompositeObjects - Collection of SmCompositeObject objects
-    CanAddRemove [propriedade] - True if members can be removed or added to the collection.
-    Clone [metodo] - Returns an independent copy of the object. Returned object is a read/write object.
-    Remove(Index) [metodo] - Removes a SmCompositeObject object from the collection
-interface ISmCompositeObject - Consists of several composed SmObject objects.
-    Clone [metodo] - Returns an independent copy of the object. Returned object is a read/write object.
-interface ISmMultiObjects - Collection of SmObjects collection objects.
-    Clone [metodo] - Returns an independent copy of the object.
-    Remove(Index) [metodo] - Removes a SmObjects collection object from the collection
-    RemoveObject(Key, ClassId, ObjectId) [metodo] - Removes an SmObject object to one of the members according to its key.
-interface ISmMultiCompositeObjects - Collection of SmCompositeObjects collection objects.
-    Clone [metodo] - Returns an independent copy of the object.
-    Remove(Index) [metodo] - Removes a SmCompositeObjects collection object from the collection
-    RemoveCompositeObjectByClassId(Key, ClassIdRole, ClassId, ObjectId) [metodo] - Removes an SmCompositeObject object to one of the members according to its key.
-interface ISmQueryResultAttributes - Collection of SmQueryResultAttribute objects.
-    Remove(Index) [metodo] - Removes a SmQueryResultAttribute object from the collection
-interface ISmQueryOrderBys - Collection of SmQueryOrderBy object.
-    Remove(Index) [metodo] - Removes a SmQueryOrderBy object from the collection.
-interface ISmQueryWhereConditions - Collection of SmQueryWhereCondition objects.
-    Remove(Index) [metodo] - Removes a SmQueryWhereCondition object from the collection
-interface ISmQueryFilters - Collection fo SmQueryFilter objects.
-    Remove(Index) [metodo] - Removes a SmQueryFilter object from the collection.
-interface ISmQueryRoles - Collection of SmQueryRole objects.
-    Remove(Index) [metodo] - Removes a SmQueryRole object from the collection.
-interface ISmOperationResults - Collection of SmOperatiohResult object.
-    Remove(Index) [metodo] - Removes a SmOperationResult object from the collection.
-interface ISmOperation - Represents a SmarTeam operation.
-    VaultType [propriedade] - Returns the operation vault type.
-interface ISmQueryParameters
-    Delete(ParameterName) [metodo]
-interface ISmNotes
-    Remove(Index) [metodo]
-    RemoveAll [metodo]
-interface ISmNote
-    Delete [metodo]
-interface ISmObjectLockStatus
-    Data [propriedade] - Returns the SmObject of the lock data
-    IsLocked [propriedade]
-    LockDate [propriedade] - Returns the date of locking
-    LockedBy [propriedade] - Returns the user identifier who locked the object
-    LockOperation [propriedade] - Returns the locking operation identifier
-interface ISmSupportedClassMechanisms
-    Remove(Index) [metodo]
-interface ISmDatabaseConnection - Provides access to data base functionality.
-    CopyRecordFromDBCursor(DBCursor, RecordList) [metodo] - Copies a record from a given DB cursor into RecordList
-    DeleteFromTable(TableName, WhereConditionList, WhereConditionListIndex) [metodo] - Deletes records from specified table.
-    DeleteFromTableEx(TableName, WhereConditionList, WhereConditionListIndex) [metodo] - Like DeleteFromTable but return True if sucess false if not found else exception
-    InsertIntoTable(TableName, AttributeList, AttributeListIndex) [metodo] - Inserts records to specified table.
-    InsertIntoTableEx(TableName, AttributeList, AttributeListIndex) [metodo] - Like InsertIntoTable but return True if sucess false if not found else exception
-interface ISmOperations - Collection of SmOperation objects.
-    Remove(Index) [metodo] - Removes a SmOperation object from the collection.
-interface ISmMultiClassAttributes - 1951
-    Clone [metodo] - 1957
-    Remove(Index) [metodo] - 1956
-interface ISmProducts
-    Remove(Index) [metodo]
-interface ISmDatabaseMechanismNames
-    MenuProfiles [propriedade]
-interface ISmConfig - Provides access to SmarTeam configuration functionality.
-    DeleteExpandKey(Key, Params) [metodo] - Deletes a specific key expanded byKey and Params .
-    DeleteExpandSection(Section, Params) [metodo] - Deletes a specific section, expanded by Section and Params.
-    DeleteExpandValue(Location, Params) [metodo]
-    DeleteKey(Location) [metodo] - Deletes a specific key.
-    DeleteSection(Section) [metodo] - Deletes a specific section.
-    DeleteValue(Location) [metodo]
-interface ISmStrings - Collection of strings.
-    Remove(Index) [metodo] - Removes a string from object.
-interface ISmServices - Collection of SmService objects.
-    Remove(Index) [metodo] - Removes a SmService object from the collection.
-interface ISmVariantList - Represents a list of variants.
-    Delete(Index) [metodo] - Dletes specific value by its title.
-interface ISmSecurity
-    IsAddAuthorizationContextAllowedForNewObject(SecuredObjectClassId, ISmAuthorizationContext) [metodo]
-    IsRemoveAuthorizationContextAllowed(SecuredSmObject, ISmAuthorizationContext) [metodo]
-    RemoveAuthorizationContextAssigment(SmObject, ISmAuthorizationContext) [metodo]
-interface ISmRole
-    Delete [metodo]
-    Insert [metodo]
-    RemoveUser(SmUser) [metodo]
-interface ISmUser
-    RemoveGlobalGroupAssigment(SmGroup) [metodo]
-    RemoveGlobalRoleAssigment(SmRole) [metodo]
-interface ISmAuthorizationContext
-    RemoveRoleAssigmentForUser(UserId, RoleId) [metodo]
-interface ISmGroup
-    Delete [metodo]
-    Insert [metodo]
-    RemoveUser(SmUser) [metodo]
-interface ISmRawEngine
-    DeleteDatabase(SmDatabase) [metodo]
-    DeleteSession(Session) [metodo]
-interface ISmRawSession
-    AllocNewObjectIdsRange(ClassId, RangeCount, StartRangeID, EndRangeID) [metodo]
-    CopyMaintFrmPtr [propriedade]
-    ReleaseInternalRefs [metodo]
-    VaultSrvPtr [propriedade]
-interface ISmAccessControl - Dispatch interface for SmAccessControl Object
-    ReviewVaultMode [propriedade]
-interface ISmRawDatabase
-    DeleteDatabaseConnection(Cookie) [metodo]
-    ReleaseInternalRefs [metodo]
-    ReleaseSystemDatabaseConnection [metodo]
-interface ISmRawDatabaseConnection
-    CopyRecordFromDBCursor(DBCursor, RecordList) [metodo] - Copies a record from a given DB cursor into RecordList
-    DeadlockProcessing [propriedade]
-    DeleteColumnsFromTable(TableName, FieldList) [metodo]
-    DeleteFromTable(TableName, WhereConditionList, WhereConditionListIndex) [metodo] - Deletes records from specified table.
-    DeleteFromTableEx(TableName, WhereConditionList, WhereConditionListIndex) [metodo] - Like DeleteFromTable but return True if sucess false if not found else exception
-    DeleteTable(TableName) [metodo]
-    InsertIntoTable(TableName, AttributeList, AttributeListIndex) [metodo] - Inserts records to specified table.
-    InsertIntoTableEx(TableName, AttributeList, AttributeListIndex) [metodo] - Like InsertIntoTable but return True if sucess false if not found else exception
-    ReleaseInternalRefs [metodo]
-interface ISmRawMetaInfo
-    GetStateIdForNewObject(ClassId) [metodo]
-    IsPartStateLocked(StateID) [metodo]
-    ReleaseInternalRefs [metodo]
-interface ISmObjectStoreEvents
-    ObjectDeleted(ClassId, ObjectId) [metodo]
-interface ISmRawConfig
-    ReleaseInternalRefs [metodo]
-interface ISmRawClasses
-    Remove(Index) [metodo] - Removes a SmClass object from the collection
-interface ISmRawObject
-    CopyLinks(DestinationObject, LinksToCopy, ReloadLinkDataFromDb, Behavior) [metodo]
-    CopyLinksByLinkClass(DestinationObject, LinkClass, Behavior) [metodo]
-    DeleteWithRaiseException(Behavior) [metodo]
-    InsertWithRaiseException(Behavior) [metodo]
-    RetrieveAndLockDisplayValue(Index, ProjectionId, LockId) [metodo]
-interface ISmRawSecurityContexts
-    Copy(DestSmObject, Behavior) [metodo]
-    Delete(Index) [metodo]
-    IsRemoveContextAllowed(RemoveContextSmObject) [metodo]
-    Remove(SmObject) [metodo]
-interface ISmRawObjectStore
-    IsPreliminaryLockingOn [metodo]
-    ReleaseReferences [metodo]
-interface ISmRawAccessControl
-    ReleaseInternalRefs [metodo]
-    ReviewVaultMode [propriedade]
-interface ISmRawNotes
-    DeleteNote(Note) [metodo]
-interface ISmRawSequences
-    CreateMask(SequenceID, flLock) [metodo]
-    ReleaseAll [metodo]
-interface ISmRawSecurity
-    CheckAuthorizationForNewObject(UserId, OperationId, ClassId, Quiet) [metodo]
-    CheckAuthorizationForNewObjectForCurrentUser(OperationId, ClassId, Quiet) [metodo]
-    IsAddContextAllowedForNewObject(SecuredObjectClassId, ContextSmObject, ShowMessage) [metodo]
-    IsRemoveContextAllowed(SecuredObject, RemoveContextSmObject) [metodo]
-    RemoveUserRoleFromContext(UserId, RoleId, ContextClassId, ContextObjectId) [metodo]
-interface ISmRawRoles
-    Delete(Index) [metodo]
-    Remove(SmRole) [metodo]
-interface ISmRawUsers
-    Delete(Index) [metodo]
-    Remove(SmUser) [metodo]
---- C:\CicloPN\smarteam_api_operacoes.txt: 94 linha(s) do assunto
-interface ISmDesignCopy
-    GetCopiedObject(ClassId, ObjectId) [metodo] - Retrieves the new copied object
-    Init(SmSession, ClassId, ObjectId) [metodo] - Initializes the session variables
-    IntegrationName [propriedade]
-    PluginProgID [propriedade]
-    Run [metodo] - Activates the design copy operation
-interface _SmDesignCopy - SmDesignCopy Class
-interface IPerfromOperation
-    PerformLCOperation(smScriptSession, ObjList, LCpoperation, Log, LogAttributeList) [metodo]
-interface _PerformLCOperations
-    Equals(obj) [metodo]
-    ExecuteOperationOnObjectTree(objForOperation, OperName) [metodo]
-    GetHashCode [metodo]
-    GetType [metodo]
-    Perform(objForOperation, Level) [metodo]
-    PerformLCOperation(smScriptSession, ObjList, LCoperation, Log, LogAttributeList) [metodo]
-    smSession [propriedade]
-    ToString [propriedade]
-interface ISmLifeCycleOperation - Dispatch interface for SmMassLifeCycleOperation Object
-    BaseOperation [propriedade]
-    BuildTree(LeadingObjects, CopiedClasses, LinkedClasses, ObjectList, LinkList, CheckFiles) [metodo]
-    Close [metodo]
-    Evaluate(LeadingObjects, Links, DefaultTasks, Tasks, LinkTypes) [metodo]
-    ExpandTreeNodes(ObjectsToExpand, ExpandLevel, ObjectList, Links, DefaultTasks, Tasks, LinkTypes) [metodo]
-    FileEvaluate(WorkspaceState, FilesLocation) [metodo]
-    GetFileOperationsReport [metodo]
-    GetFilesInformation [metodo]
-    GetFilesOperationDefinitions [metodo]
-    GetLifeCycleEvaluationReport [metodo]
-    Init(BaseOperation, LifeCycleOptions) [metodo]
-    IsIntegrationEnvironment [propriedade]
-    Run(FileOperationsResult) [metodo]
-    Session [propriedade]
-    ValidateFileOperationsResults(FileOperationsResult) [metodo]
-interface ISmWorkspaceState
-    Add(ClassId, ObjectId, ReadOnly, IsModified, ExistsInFileSystem, ExistsInCatalog, FileId, VaultFileId, LocalState, FileName, Directory, ComponentName, FileVersion, IsLocked, IsDeleteAllowed, IsReplaceAllowed, IsSetReadOnlyAllowed, IsSetRWAllowed) [metodo]
-    Delete(Index) [metodo]
-interface ISmWorkspaceFile
-    IsDeleteAllowed [propriedade]
-    IsLocked [propriedade]
-    VaultFileId [propriedade]
-interface ISmDirectoriesMappings
-    Delete(Index) [metodo]
-interface ISmFileOperationsReport
-    Delete(Index) [metodo]
-interface ISmLifeCycleManager
-    CreateDefaultTaskGroup(Session, BaseOperation) [metodo]
-    CreateSmFileOperationsReport(Session) [metodo]
-    CreateTaskForObject(Session, SourceObject, DefaultTaskList, Operation) [metodo]
-    GetCFOForSingleObject(Session, ObjectList, LinkList, SourceIdx, bRealString, IsCFO) [metodo]
-    GetFailedOperations(Session, UserId) [metodo]
-    GetLinksToSingleObject(Session, LinkList, LinkClassId, ClassId, ObjectId, InOut, IncludeCFO, bRealString) [metodo]
-    GetLinksToSingleObjectReg(Session, LinkList, LinkClassId, ClassId, ObjectId, InOut, IncludeCFO, bRealString) [metodo]
-    LifeCycleOperation [propriedade]
-    NewWorkspaceState [metodo]
-    ThereIsAppropriateObjectToLinkAsChild(ObjectsList, ChildrenDestinationState, ParentState) [metodo]
-interface ISmFailedLCOperations
-    Count [propriedade]
-    Delete(Index) [metodo]
-    Item(ItemIndex) [propriedade]
-    RecoverOperation(Index) [metodo]
-    Remove(Index) [metodo]
-interface ISmFailedLCOperation
-    ComputerName [propriedade]
-    CreationDate [propriedade]
-    Description [propriedade]
-    LogFileDirectory [propriedade]
-    LogFileId [propriedade]
-    OperationId [propriedade]
-    SmOperationName [propriedade]
-interface ISmWorkspaceComponents
-    Remove(Index) [metodo]
-interface ISmWorkspaceReferences
-    Remove [metodo]
-interface ISmPropertyGroups - Collection of SmPropertyGroup objects.
-    Remove(Index) [metodo] - Removes a SmPropertyGroup object from the collection
-interface ISmGroupProperties - Collection of SmGroupProperty objects.
-    Remove(Index) [metodo] - Removes a SmGroupProperty object from the collection
-interface ISmClassesMappings - Collection of SmClassMapping objects.
-    Remove(Index) [metodo] - Removes a SmGroupProperty object from the collection
-interface ISmClassMappings - Collection of SmClassMapping objects that reference to attribute of a specific class.
-    Remove(Index) [metodo] - Removes a SmGroupProperty object from the collection
-interface ISmManagedClasses - Collection of SmManagedClass objects.
-    Remove(Index) [metodo] - Removes a SmManagedClass object from the collection
-interface ISmIntegrationGUIStore - Propvides access to integration GUI services.
-    ObjectProfile(PossibleClasses, Attributes, AddToDesktop, ModalResult) [metodo] - Opens persistent object's profile card.
-    ObjectProfileEx(PossibleClasses, Attributes, AddToDesktop, ModalResult) [metodo] - Opens persistent object's profile card, extended
-    OpenObjectForAddEx(SmObject, LinkObject, AsRoot, DispProfileCardOnErrorfromScript) [metodo]
-    OpenObjectForMultiAdd(SmObject, LinkObject, ModalResult, DispProfileCardOnErrorfromScript) [metodo]
-interface ISmRawSpecificIntegrationStore
-    DeleteClassMapping(SmObject) [metodo]
-    DeleteGroupProperty(SmObject) [metodo]
-    DeleteManagedClass(SmObject) [metodo]
-    DeletePropertyGroup(SmObject) [metodo]
-
-##### 4. Componentes do SmarTeam no Windows
-Componentes registrados: 296 (mostro ate 400)
-  GamesConfigServer.SmartPower {E851CB66-C839-4E96-8363-8535EB16FE2C} | 64 bits: C:\Windows\System32\DriverStore\FileRepository\nvdm.inf_amd64_72b719430e6c2107\nvgames.dll | 32 bits: -
-  GamesConfigServer.SmartPower.1 {E851CB66-C839-4E96-8363-8535EB16FE2C} | 64 bits: C:\Windows\System32\DriverStore\FileRepository\nvdm.inf_amd64_72b719430e6c2107\nvgames.dll | 32 bits: -
-  qedit.SmartRenderEngine {498B0949-BBE9-4072-98BE-6CCAEB79DC6F} | 64 bits: C:\Windows\System32\qedit.dll | 32 bits: C:\Windows\SysWOW64\qedit.dll
-  qedit.SmartRenderEngine.1 {498B0949-BBE9-4072-98BE-6CCAEB79DC6F} | 64 bits: C:\Windows\System32\qedit.dll | 32 bits: C:\Windows\SysWOW64\qedit.dll
-  SmApplic.SmConfig {31DF6358-F0C8-11D1-A49D-00A0C9551A25} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmApplic.SmEngine {AC36A3F4-7F85-11D1-B409-006008463214} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmApplic.SmFreeThreadedEngine {66CE7E10-259F-11D4-8070-005004FD6A8D} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmApplic.SmSession {AC36A3F6-7F85-11D1-B409-006008463214} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmApplic.SmStrings {F7502701-0DF7-11D3-BF5C-00104B07477C} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmartAboutDialog.SmarteamAbout {DA579C0F-A9F7-4439-9B7A-DAA318F86C71} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartAbout.ocx
-  SmartBom2.SmBomPackage {77872925-09ED-45E4-A509-A86C8AA3BEEB} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmBomPackage.1 {77872925-09ED-45E4-A509-A86C8AA3BEEB} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmEffectivity {34734D14-B3FA-4472-8C83-B075C49E14D9} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmEffectivity.1 {34734D14-B3FA-4472-8C83-B075C49E14D9} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmParentLink {E2D85776-9792-440B-9D7A-DBBB9FCC30D9} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmParentLink.1 {E2D85776-9792-440B-9D7A-DBBB9FCC30D9} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmPartLink {046234B7-CE3C-4C25-B2AE-ABDFB21ECB6F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBom2.SmPartLink.1 {046234B7-CE3C-4C25-B2AE-ABDFB21ECB6F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBom2.dll
-  SmartBomConsolidation.SmBomConsolidationWizard {28602046-D8FD-43E5-BC6C-092B475F83E1} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBomServices.dll
-  SmartBomGuiServices.SmBomGuiServices {0900E41D-E250-4957-8488-FE8CC007CCA0} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBomGuiServices.dll
-  SmartBomIxf.SmartBomIxfHelper {E42B2B90-34F7-48CC-A2EC-84CB39FFE80F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBomIxf.dll
-  SmartBomIxf.SmartBomIxfHelper.1 {E42B2B90-34F7-48CC-A2EC-84CB39FFE80F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBomIxf.dll
-  SmartBomServices.SmBomServices {6194903E-2651-46DF-A94E-CCD532CDB9DE} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBomServices.dll
-  SmartBriefcase.SmBriefcase {29DB11C5-CB1E-472B-B25E-AD0C49620375} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartBriefcase.dll
-  SmartClientContextService.SmClientContextService {64708A61-C4BD-4A18-B06A-217446ADA712} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmartClientContextService.dll
-  SmartClientServices.SmClientServices {64CDFBDB-5D84-4A91-8E19-E9634051A56C} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SMARTC~4.DLL
-  SmartClientServices.SmClientServices.1 {64CDFBDB-5D84-4A91-8E19-E9634051A56C} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SMARTC~4.DLL
-  SmartConstants.SmConstants {5AB18122-0988-11D4-8052-005004FD6A8D} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartConstants.dll
-  SmartCustomFilter.SmRawFilterService {29A227EF-7DAD-4F85-BA18-774DE50DF45B} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmarTeam.Application {5D166BC1-A5F7-11D0-BEE2-00A02454D170} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmarTeam.exe
-  SmarTeam.SmApplication {5D166BC1-A5F7-11D0-BEE2-00A02454D170} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmarTeam.exe
-  SmarTeam.Solutions.Infrastructure.SmControlTable {386D091D-FFD1-43FD-B6C7-8B4038B3B3E8} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Solutions.Infrastructure.SmSettingFunctions {2AB5DF05-C6ED-4876-962D-A94B4322A4F8} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Solutions.Infrastructure.SmTranslator {0C4DA654-CBE3-4CE7-9327-0FFE4493598C} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.Application {BFBAC88A-642A-4503-9136-59CDB087CBC0} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.ECADImportUI {E4C336B9-0070-41F6-9AFF-91C78C241A62} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.ImportFromExcelUI {E5D42FF9-07FC-410C-88D9-CA306C0E1366} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.QuickCreateUI {FC1156BA-58BE-4451-8937-954369832000} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.QuickSearchUI {2C93599B-8462-40A1-A30F-A489AEC21FF6} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.ReplaceTemporaryItemUI {A65AD4B2-1772-463D-A484-9A1969FCFA2A} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.SearchAndLinkUI {9B74B449-6C18-433A-898D-C2D49A80415A} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.GUI.Windows.UploadDocumentsUI {3AEDF02E-5D72-4ADE-938D-8EF8C07584CF} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Solutions.PLMDB.WebApplication {EF1093F4-E20F-42AC-AC36-992059BE150A} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std._3dxmlConverter.Convert3dxml {42487253-E813-4886-91C6-3ACBC55197C1} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.Applications.Bom.Copy.CopyTool {602D8073-C540-4DFF-B8A7-4D0373177F8B} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.Std.Applications.Bom.Editor.BomEditorGuestControl {7EAC7FAB-7C04-4E41-95C2-5D74A3EF0250} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.Std.Applications.Bom.Editor.EditorApplication {74ACCB67-76BC-4F45-8A14-F5E5B27EC90A} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Applications.WorkFlowTemplate.WorkFlowTemplate {F1D52C6C-01E0-397D-9BAF-7AD0088E8605} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Bom.Editor.Integration.ButtonMetaInfo {878207B1-FF49-45B4-B55C-7DF2EA240719} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Client.VaultProcessor.Service.VaultProcessorService {8CE5C3BC-A083-4908-BBAA-4C998E9D5D8B} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Client.VaultProcessor.VaultProcessor {6DBF391D-40F8-4EAC-A68D-12D4258674DC} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.CustomAPI.UserDirectoryHash {B215966E-C133-4DB7-9F55-13F2160F282B} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.DesignCopy.Plugin {14DBE3E9-B160-4ADB-9A8D-E86B6A7A3D0D} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.DesignCopy.SmDesignCopy {030D8E90-EC99-4A79-82A8-A997D6C6077B} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.ErrorHandling.UI.MessagesGUIHandler {7745BA32-0108-425F-8803-ACD5627A59F7} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.Std.FilterEditor.FilterEditorHelper {A79ED9A5-1732-4E2F-A496-0DC053051CD3} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.Data.Queries.QueriesManager {D7F4A07F-6166-42D6-95EB-7EDFD0485AB7} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.ForeignObjects.ForeignObjectsService {1C640F0F-23DC-450B-AD52-C15181019E39} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.Logger.Context {838FD959-82DC-48F7-AD2C-286FC97C74D7} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.Logger.LoggerEx {63DC7300-A4E7-42FD-9B4D-7D24F477D708} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.Queries.SmQueriesGroupManager {F4BEC3E3-C78C-40EB-B673-366F867128D4} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmPartBehavior.SmDocumentBehavior {059CAF0E-3615-49AB-93DB-E3506AA47CBF} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmPartBehavior.SmInstanceLinkBehavior {D9B2CFFB-2D09-4687-BDE8-DF26BE82B91A} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmPartBehavior.SmPartBehavior {C907BFB7-F96A-4CB0-9DF4-8BE74635DB74} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmPartBehavior.SmPartHierarchicalLinkBehavior {BC807994-7CC8-45DA-A89A-02BADD1F870E} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmPartBehavior.SmSpecificationLinkBehavior {59BEBAD6-AD39-421E-8801-CEDE90DA62E2} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmWorkFlowBehavior.SmAttachmentFolderToObjectLinkBehavior {FB7B5F3E-1E9D-4C3C-B734-4C848931A793} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Foundation.SmWorkFlowBehavior.SmProcessToAttachmentFolderLinkBehavior {AA573FB7-94A0-4FD9-8C7B-B57CAAB60404} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.FullTextSearch.Service.Client.FullTextSearchClient {3FDCCE61-E5A8-44DE-BE83-5EDD3CA4EB06} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Help.Help {E1DC414B-7C79-4B92-B799-40F2B2276FE8} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Imaging.Thumbnails.ShellThumbnailExtractor {E9193443-BBF3-439A-A692-7C46BEDACA3C} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Imaging.Thumbnails.Thumbnail.ShellThumbnailExtractor {C32944D6-2EFE-4BFF-B775-4A2051DE65A1} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Integration.BulkLoader.BulkLoadDocument {5A4F8D5D-7285-46FC-A44D-672B6F77B01F} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.Integration.BulkLoader.SmBulkLoader {54611F88-1EB5-45A4-8819-3C9B374A16E2} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  Smarteam.Std.MenuConvertor.IxfMenuConvertor {294CB863-7F03-43BF-BD0F-F5D8E25927A6} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.MRU.SmMRUManager {25532C13-E9EF-4D1B-B3F1-BFC90C313CBC} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.Nls.TranslationUtils {713F9B5E-3FB2-4E33-89AE-B07E061F5C75} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Nls.Translator {E0A0A00A-5C86-4F85-A25F-3FCDF1693D53} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Nls.TranslatorUpdate {EA2271C7-F916-49F2-8CCF-3F0BDCAB348E} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.PerformLCOperations.PerformLCOperations {E8376653-582B-4297-BB7E-43142477E963} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Print.Preview.SmPrintPreview {9615DAFC-98C6-4D3C-8940-C69EF93DE93E} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Print.Preview.SmProfileCardDraw {AA615BD7-D687-4600-98B7-50F8B28AB5D3} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.RepliWeb.RepliWeb64 {DA37719E-81C8-437A-AF34-26B3B9AFEF25} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.ReportConnector.OleDbProvider.OleDbComAdapter {E05A61C4-E282-4D4D-B7E6-BEB269FC2026} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.DrawingListUI {63F02317-C820-4B64-958C-AD8469B8C0C5} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.ECRInformationUI {0D0C3421-ADDB-4CB8-BF73-97D127253DF6} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.ItemByStateReportUI {F7327272-FE91-4DE7-8CFB-2EC0CE91B4C7} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.ItemHistoryUI {8C404A8C-719C-4965-8749-8909690385BC} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.ItemRelatedInformationUI {CDC765A4-3BA3-4C9A-B76E-AB11C15037DB} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.MultiLevelBOMReportUI {313DCF31-CD27-4038-A611-98501ED576D5} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.PartListUI {626FC337-7C2B-4442-9FD8-B89006A304D8} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.RelatedECRsInBOMUI {333417F7-2F52-4830-8B9E-068C0961E832} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.StandardItemsInBOMReportUI {F59C249F-9390-45E9-ACE3-9CCD9C138AA0} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Reports.GUI.Windows.TopItemsReportUI {D64629DF-8246-4399-A8FF-D6019F81650B} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.SendMail.SendMailOutlook {1FF0CA59-1D98-4F33-9EF4-8A5B871664A0} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.SessionManagement.Authentication.Modules.AuthenticationHelper {79AECB93-F302-41CB-9936-D751F9152989} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.SessionManagement.Service.Client.RuntimeHelper {DADC17B2-B870-4B4F-B90C-BD423B62DD97} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMODatabase {13DF80DC-74C4-4F1E-9075-4BA62AB55CEF} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOFileGroups {08D7F1ED-ADB2-4D04-BB6E-FC5498C4BE34} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOLocalMSDEServers {3B1DF323-F0CB-412E-ACBE-1BFB8920D839} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOLogin {3EDEC088-9FA6-4C02-BF2A-EFEDAAF6B5E6} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOLogins {57729EF3-08A0-4CC9-A647-5E2CA8C98137} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOSchema {331B4939-F398-49BF-A7B0-E22CB9EC1E3E} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOSQLServer {3CFB43C2-6AF9-4C65-931C-4BC775F0199B} | 64 bits: - | 32 bits: mscoree.dll
-  Smarteam.std.SMO.Wrapper.Implementation.SMOUser {27971D91-8E10-44FF-8990-7740E3B4543C} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.SystemConfiguration.Service.Client.ConfigurationHelper {5A049231-C32C-4FEE-B1C0-FC54BB7C5C94} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.SystemConfiguration.Service.Client.KeysCollection {21109F51-B617-4C3B-9FC7-BC35ED8B1FD2} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.ThumbnailGenerator.ThumbnailGenerator_X64 {325ED14B-9610-4FAE-9DD8-B28F31A97073} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Client.Configuration.VaultClientConfigurationHelper {E974DE8E-F29B-43BC-95E9-4300617759BF} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Client.VaultClient {2465220A-B99F-4F8F-9055-77C5BEE30479} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CloseSessionDefinition {3A910826-2683-4556-BFE4-7DE0049D0BD1} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CommitTransactionDefinition {F2B06666-8408-4F7C-B50B-254B876B9269} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.CopyFileFromVaultToVaultDefinition {0BE2A069-4974-4F5C-A2FC-0F54A6CDF317} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.DeleteFileDefinition {200380C2-F8D3-45B8-B948-B28DB37BA277} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.FileExistsDefinition {C4636BEA-400F-4DF4-BFBC-A7CA10F08EEC} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileAttributesDefinition {23312238-DA20-4305-B0F0-17BE9E6858A5} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileDefinition {C97717A8-5225-4955-90A1-D67B0A7C219F} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFileListDefinition {D0359AAE-CCCC-4476-B8C1-00C4A13420CD} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.GetFilePermissionsDefinition {D6968EB7-BA99-4E54-B5AA-96934931AC31} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.KeepAliveDefinition {73D43E94-D379-409D-ADB7-364D27C18838} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.MoveFileFromVaultToVaultDefinition {157B7B80-7C6C-46A9-BBF9-A99B5F0E1E3E} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.OpenSessionDefinition {CE0937CE-8DE9-4719-9893-19C88181550F} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.PutFileDefinition {38293DE8-8505-44D7-9844-122079ABEB56} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.RollbackTransactionDefinition {9ACF8E25-B757-46BA-9448-0D6D696676B0} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.SetFileAttributesDefinition {70AC63B0-BCCC-4B60-8C73-E95E5C6C71B4} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Definitions.SetFilePermissionsDefinition {9BEF75FC-AD0F-42C8-8D2A-312C08034236} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileAttributes {7C5907BB-61BA-4298-BA64-1FF95CB31A90} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileItem {101F83F1-0FA1-4B6D-9453-53AEED08655A} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileItemCollection {6AB230BD-73B7-41FD-9A52-48ED08B2E3CB} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileMaskDefinitionsCollection {DF94C95D-E554-4A37-842C-6172E2C75290} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileResult {D9F196A5-54B2-4E49-88F0-B15D797ED261} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FileResultsCollection {7FDBF95C-1A8E-4926-87FB-28F1CF260CFE} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Filter {B8C6EE11-0032-4CE0-B02B-2EB422F68B90} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.FilterPatternsCollection {2A2122EE-9B45-43CF-9A20-20A645A37006} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.LocalFileInfo {14C61D55-B2AA-4FE3-9E48-D66733A7CA5A} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationDefinitionsCollection {C3694B2D-5CD2-4217-88BF-AA6AE9136B41} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationError {2C920DB6-378C-4193-B53E-B122790A9E81} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.OperationResultsCollection {BC3AB8DE-B92C-4F86-BF63-035A17BA5A06} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.RemoteFileInfo {24A9047A-9967-46F1-BEC8-505EC3DAC123} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CloseSessionResult {2F8974D8-BFBB-418F-B0CF-55D872CF996D} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CommitTransactionResult {26B8E1C6-4570-4B8B-B13D-C3307D66716B} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.CopyFileFromVaultToVaultResult {68576112-6041-4449-8A43-8B24EF994D85} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.DeleteFileResult {FD6727D2-BD56-4B96-AF04-F07EEC6B9864} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.FileExistsResult {A8F06722-16BF-43C8-ABC1-4999035CE14E} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileAttributesResult {DE1DC6EE-9222-4C5D-92B3-F8E693561C1A} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileListResult {0D918BB3-CC07-4154-BE33-5D077709FB2C} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFilePermissionsResult {90EF29F6-7130-4E4B-ACCB-C4AF08E53B9A} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.GetFileResult {6BB103F0-6AA8-4B25-A83A-BF2F64A522F5} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.KeepAliveResult {6BA5BEFE-8C07-49AF-818B-A69DD3D9442F} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.MoveFileFromVaultToVaultResult {F467C3E7-5242-4CC0-A665-8550994A46AC} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.OpenSessionResult {BC5E913F-EAFF-4409-87A6-5DD20EA7B2BC} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.PutFileResult {6029CD01-DB7D-4C77-A727-4FEC85E481AA} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.RollbackTransactionResult {2973A6CD-4DB6-432D-933D-9F8A389AF6E4} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.SetFileAttributesResult {03E9D124-2D61-4C5A-94E8-768ECE0B61AC} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.Results.SetFilePermissionsResult {D7D4D26B-86E5-461B-96C0-3A1C4A2ACC0F} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.TransactionDefinition {F66242FD-36CB-4283-A242-9FED164D5936} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerInfo {C2D3E7DA-491B-4D2F-B3A4-E941D7EF6122} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerOperationDefinitions {6220A2BF-CECB-422B-867E-8F21A12758B2} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServersOperationDefinitionsCollection {73548DAF-8A41-4C58-9FB2-BCDB29720B06} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServerTicketsCollection {5757167A-9A3F-4965-8FE1-19F9251DC4A9} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Contracts.DataContracts.VaultServicesConfiguration {0DBDEBCC-6511-44C9-8DF6-9276E503D8E5} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Formatters.OperationDefinitionsFormatter {8FF2F19D-8B5C-47E3-8C45-F63FA85ED26F} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Common.Formatters.OperationResultsFormatter {7AC0AA74-AA1D-46A7-9FF1-5F9D9982E523} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Data.DataModelListHelper {B97620B2-978B-4C21-85DF-528C6485C7B0} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Vault.Tickets.TicketBuilder {D2762C09-9740-4A13-818D-04727702C619} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Web.Viewers.Markup.Definitions.COMDummy {2C39F024-F680-4709-B27F-35465922367C} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Web.Viewers.Markup.Helpers.MarkupServerHelpers {B9EF074D-292E-46B3-9547-2E42E6D8F989} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Web.Viewers.Markup.Helpers.PortalIdRetriever {EA6B04CB-CDF6-49E7-A895-8F76BB9D276C} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Windows.Forms.SplashScreen.SplashMovie {E22A5678-8E76-41E6-BADB-5AC688610310} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.Windows.Forms.SplashScreen.SplashScreen {4DE1DA66-F187-456A-ABC1-E02A447D4580} | 64 bits: - | 32 bits: mscoree.dll
-  SmarTeam.Std.WrapperX64.RepliWebClass {937B57B6-FEA2-436F-8B67-EBC532D93EAA} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeam.Std.X64.RepliWeb {0B83F043-98DD-46E6-AAFC-E21588748084} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  Smarteam.Std.xCAD.RepCalcProxy.RepCalcProxy {A8AC2C83-8B1C-49A2-A0FF-B14829AABBE3} | 64 bits: mscoree.dll | 32 bits: mscoree.dll
-  SmarTeamInternal.SmLifeCycleEvaluateReport {4C994D6A-DA31-403A-A01F-A7DC121C0124} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmarTeamInternal.SmUserAccountManagement {93859CD2-0026-4552-BD94-FE2F473B13C5} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmarteamWebHooks.WSC {D2FD349E-40BA-4160-8B0B-662F14025A74} | 64 bits: - | 32 bits: C:\Windows\SysWOW64\scrobj.dll
-  SmarteamWebHooks.WSC.1.00 {D2FD349E-40BA-4160-8B0B-662F14025A74} | 64 bits: - | 32 bits: C:\Windows\SysWOW64\scrobj.dll
-  SmartFavorites.SmFavoriteObject {A38D1865-7703-4A16-981C-5C9D99C25780} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmartFlow.SmFlowRepresentation {5C7AA517-D5B7-42C9-805D-93B286DB82F7} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartFlow.dll
-  SmartFlow.SmFlowStore {2F0F085F-E4FF-11D1-B750-0060080B7694} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartFlow.dll
-  SmartFTSClient.SmFullTextSearch {8C3114D3-841D-4D75-8761-3B9BC2D8DA5D} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Utilities\SmartFTS\Client\Bin\SmartFTSClient.dll
-  SmartFTSClientUI.SmFullTextSearchUI {532AE62A-97B6-46BB-A5D6-C3721777531C} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Utilities\SmartFTS\Client\Bin\SmartFTSClientUI.dll
-  SmartGraph.SmBfsGraphIterator {D64EB9B1-2958-11D4-9082-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmBfsGraphIterator.1 {D64EB9B1-2958-11D4-9082-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmDfsGraphIterator {D64EB9B3-2958-11D4-9082-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmDfsGraphIterator.1 {D64EB9B3-2958-11D4-9082-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmGraph {67535105-0312-11D4-9057-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmGraph.1 {67535105-0312-11D4-9057-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmGraphConnectorType {D2F29E32-0871-11D4-905D-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmGraphConnectorType.1 {D2F29E32-0871-11D4-905D-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmGraphConnectorTypes {365EAAB1-21C4-11D4-907B-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGraph.SmGraphConnectorTypes.1 {365EAAB1-21C4-11D4-907B-005004FD6A8F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGraph.dll
-  SmartGuiServices.SmApplicationData {712CB051-AA64-4256-8EC9-D4A6CB12C6EF} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmApplicationData.1 {712CB051-AA64-4256-8EC9-D4A6CB12C6EF} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmGuiServices {362ECAB3-365B-434E-9381-B6D97BAF96C0} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmGuiServices.1 {362ECAB3-365B-434E-9381-B6D97BAF96C0} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmHostEvent {3DAC5248-4374-4618-9778-E14D8FA9369D} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmHostEvent.1 {3DAC5248-4374-4618-9778-E14D8FA9369D} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmScreenParameters {9CD5F746-6452-400A-A073-DF6A0EE3BCCE} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartGuiServices.SmScreenParameters.1 {9CD5F746-6452-400A-A073-DF6A0EE3BCCE} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartGuiServices.dll
-  SmartIEViewer.SmIEViewer {156B79D3-C69C-11D4-B595-00104B3E8C2C} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIEViewerPlugin.OCX
-  SmartIEViewer.TeDrawingsEvents {AD6CFD1A-54BE-497D-95ED-7A12ABC6919E} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIEViewerPlugin.OCX
-  SmartInet.HttpConnection {6F628F7A-B972-4929-83DA-C3C16AC0022F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartInet.dll
-  SmartInet.HttpConnection.1 {6F628F7A-B972-4929-83DA-C3C16AC0022F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartInet.dll
-  SmartInet.HttpUtils {532D3C60-4422-4D96-833F-EDEFEB5C5E15} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartInet.dll
-  SmartInet.HttpUtils.1 {532D3C60-4422-4D96-833F-EDEFEB5C5E15} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartInet.dll
-  SmartInternalOperationDependencies.SmOperationDependenciesStore {4FFB1530-6030-40E1-82AE-4E634471A6D8} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmartIXF1.SmIxfExternalSchemaReader {C9238BB3-05DC-4107-8B8F-B4C03D8C89C4} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfExternalSchemaReader.1.0 {C9238BB3-05DC-4107-8B8F-B4C03D8C89C4} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfExternalSchemaWriter {FA19E05A-2088-4588-933B-F713E534468E} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfExternalSchemaWriter.1.0 {FA19E05A-2088-4588-933B-F713E534468E} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfReader {3A68E3F9-3B48-4015-910E-05D61EA3385A} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfReader.1.0 {3A68E3F9-3B48-4015-910E-05D61EA3385A} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfStdHelper {538FF245-1AA5-44C6-AFB9-130E68DE636D} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfStdHelper.1.0 {538FF245-1AA5-44C6-AFB9-130E68DE636D} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfWriter {29D4A9F9-65CE-4B2D-B884-5F59CA827BF7} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartIXF1.SmIxfWriter.1.0 {29D4A9F9-65CE-4B2D-B884-5F59CA827BF7} | 64 bits: - | 32 bits: C:\Program Files (x86)\Common Files\SmarTeam\Common\SmartIXF1.dll
-  SmartMassLifeCycleOperation.SmLifeCycleManager {EF5BC1D4-DFDA-46F0-BF8F-1B55C91B10C8} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartMassLifeCycleOperation.dll
-  SmartMenu.SmMenu {45FE135F-84AF-11D3-943F-00105A72D1E0} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmartMenu.SmMenuDbStorage {911FE183-E77B-11D3-902F-005004FD6A8F} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmartMessages.SmMessageStore {08B0E6FF-2ACB-11D2-B78A-0060080B7694} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartFlow.dll
-  SmartProgress.SmProgressAccess {CD2F3BB8-51FF-487E-AB30-A2ABE690D12F} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\smartprogress.dll
-  SmartQueryHelper.SmSavedQueriesHelper {163354BD-8B27-4BB9-9845-0CB69EB3A9D5} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartQueryHelper.dll
-  SmartQueryHelper.SqlParserHelper {759D08F7-E81C-4D74-8690-6C42C58E3A93} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartQueryHelper.dll
-  SmartQueryHelper.SqlWhereParserHelper {7BC50016-90A7-4FD0-A970-BED9A4F4B39D} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartQueryHelper.dll
-  SmartQuickReport.GenerateRpt {78B6D2F6-E5B1-4904-86F7-F85E1758C42A} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartQuickReport.dll
-  SmartQuickReport.PrinterControl {4FB8EF41-8C93-4741-8B54-C647DA43EA66} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartQuickReport.dll
-  SmartRecordList.ColumnsChangeEvent {54910A4A-68A5-4DA8-8B24-33D6A6C70CB1} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.ColumnsChangeEvent.1 {54910A4A-68A5-4DA8-8B24-33D6A6C70CB1} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.MutableColumns {C96921C6-BC09-4FEA-8F37-95917A7D027C} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.MutableColumns.1 {C96921C6-BC09-4FEA-8F37-95917A7D027C} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.MutableRecordList {C73901AC-34F6-4BB9-991E-9EA5ED22ADD4} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.MutableRecordList.1 {C73901AC-34F6-4BB9-991E-9EA5ED22ADD4} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.PropertyChangeEvent {9A9DABC4-5744-4673-9098-22893ABF8FAD} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.PropertyChangeEvent.1 {9A9DABC4-5744-4673-9098-22893ABF8FAD} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordChangeEvent {B9EEC088-7E11-4389-B2DD-04866627929A} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordChangeEvent.1 {B9EEC088-7E11-4389-B2DD-04866627929A} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordListChangeEvent {6651AF92-A8BE-4129-9A5F-F7D42362E040} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordListChangeEvent.1 {6651AF92-A8BE-4129-9A5F-F7D42362E040} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordListUtils {FE090CC4-5D4D-4422-BEA0-5652A2AAC9B9} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordListUtils.1 {FE090CC4-5D4D-4422-BEA0-5652A2AAC9B9} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordsFactory {592690AC-DBDC-4162-84CB-C7934F4F0696} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartRecordList.RecordsFactory.1 {592690AC-DBDC-4162-84CB-C7934F4F0696} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartRecordList.dll
-  SmartScripts.SmVBScriptEngine {8208C724-9059-11D3-8538-00105A0B558A} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmartServerHookStd.SmDispatch {82F7EBD2-61D9-4CEB-8FD8-535EF32DEB2C} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartServerHookStd.dll
-  SmartVaults.SmVaults {AEF24FE4-F1DD-11D4-855F-00104B07477C} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmartXml.SmXmlService {08944343-C78A-11D3-9DA6-00105A72D1DB} | 64 bits: - | 32 bits: C:\Smarteam\EditorClient\Bin\SmApplic.dll
-  SmCad.SmCADInterface {6FD2AA8F-3A63-11D2-BD22-00104B27975F} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SmCad.dll
-  SmCad.SmEventsListener {35452704-E1CD-4CC0-9DDE-778D7948EC1B} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SmCad.dll
-  SmCad.SmEventsListener.1 {35452704-E1CD-4CC0-9DDE-778D7948EC1B} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SmCad.dll
-  SmClientConfiguration.SmClientConfi {AB6A43D4-0291-4AAD-BC80-DF88592AF558} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartClientConfiguration.dll
-  SmClientConfiguration.SmClientConfi.1.0 {AB6A43D4-0291-4AAD-BC80-DF88592AF558} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartClientConfiguration.dll
-  SmClientContext.SmClientContext {E6576F70-11E0-46A3-B509-8C10428F1EF8} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SMARTC~2.DLL
-  SmClientContext.SmClientContext.1.0 {E6576F70-11E0-46A3-B509-8C10428F1EF8} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SMARTC~2.DLL
-  SmConfigurationValueList.SmConfigur {FF55340F-F464-4010-9AC8-63E5321D1FAB} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartClientConfiguration.dll
-  SmConfigurationValueList.SmConfigur.1.0 {FF55340F-F464-4010-9AC8-63E5321D1FAB} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartClientConfiguration.dll
-  SmEmbeddedScripts.SmEmbeddedScripts {01932093-F909-400B-B02E-7AEDABA33A36} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartEmbeddedScripts.dll
-  SmEmbeddedScripts.SmEmbeddedScripts.1.0 {01932093-F909-400B-B02E-7AEDABA33A36} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartEmbeddedScripts.dll
-  SmFileCatalog.SmFileCatalog {05A05FEE-63D7-42FD-A4A3-A38708991135} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SMARTF~1.DLL
-  SmFileCatalog.SmFileCatalog.1.0 {05A05FEE-63D7-42FD-A4A3-A38708991135} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\bin\SMARTF~1.DLL
-  SmFileComponentsInfoInternal.SmFile {EA3D86AC-C74E-4232-BB08-35F5D8241C53} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIXFConverter.dll
-  SmFileComponentsInfoInternal.SmFile.1.0 {EA3D86AC-C74E-4232-BB08-35F5D8241C53} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIXFConverter.dll
-  SmFileComponentsInfoReaderInternal. {FA47BC5C-BDEC-480C-98E6-A6B60FA369D3} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIXFConverter.dll
-  SmFileComponentsInfoReaderInternal..1.0 {FA47BC5C-BDEC-480C-98E6-A6B60FA369D3} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIXFConverter.dll
-  SmFileComponentsInfoWriterInternal. {489024D5-2C7A-48C8-8DE4-58849050AB55} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIXFConverter.dll
-  SmFileComponentsInfoWriterInternal..1.0 {489024D5-2C7A-48C8-8DE4-58849050AB55} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIXFConverter.dll
-  SmFTRecList.SmFreeThreadedRecordList {93CBFB26-91E1-4981-8FA5-2B1AF3DFD60B} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmRecList.dll
-  SmGUISrv.SmCommonGUI {23443E88-89FB-11D3-8537-00105A0B558A} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmGUISrv.dll
-  SmGUISrv.SmGUIServices {542C9ED3-30EA-11D2-81FA-00104B3E8CC0} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmGUISrv.dll
-  SmIntegrationFilesState.SmIntegrati {5049F960-C014-44E4-BC1B-FDB450BD3187} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmIntegrationFilesState.SmIntegrati.1.0 {5049F960-C014-44E4-BC1B-FDB450BD3187} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmIntegrationFileState.SmIntegratio {FFA8383B-7408-4A19-B84C-826567BCF4C2} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmIntegrationFileState.SmIntegratio.1.0 {FFA8383B-7408-4A19-B84C-826567BCF4C2} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmIntegrationHelper.SmIntegrationHe {6AF01458-CE9A-4694-B70D-1C66A6CBCF41} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationHelper.dll
-  SmIntegrationHelper.SmIntegrationHe.1.0 {6AF01458-CE9A-4694-B70D-1C66A6CBCF41} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationHelper.dll
-  SmIntegrationServices.SmIntegration {E91F65E2-1A3D-4D61-B5CD-955B8C935BA4} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmIntegrationServices.SmIntegration.1.0 {E91F65E2-1A3D-4D61-B5CD-955B8C935BA4} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmIntegrationTool.SmIntegrationGUIStore {02424EF7-8860-11D2-80DC-00104B3E8C17} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmIntegrationTools.dll
-  SmIntegrationTool.SmIntegrationStore {791581A3-5DC1-11D2-80B8-00104B3E8C17} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmIntegrationTools.dll
-  SmProvider.SmProvider {AC933B1E-1A0C-4B9B-A53C-9F31455F6ABA} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmProvider.dll
-  SmProvider.SmProvider.1 {AC933B1E-1A0C-4B9B-A53C-9F31455F6ABA} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmProvider.dll
-  SmRecList.SmRecord {31788561-0E53-11D2-81F3-00104B3E8CC0} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmRecList.dll
-  SmRecList.SmRecordList {C85E7014-8B4F-11D1-8E20-00A02498EA3C} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmRecList.dll
-  SMSAppPub.1 {C612F052-C85C-4156-B974-87947FAA7569} | 64 bits: C:\WINDOWS\CCM\SMSARPPub.dll | 32 bits: -
-  SmScenario.SmScenario {246B1F1F-FD61-4BF6-A868-C3FF16956CD3} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SmScenario.SmScenario.1.0 {246B1F1F-FD61-4BF6-A868-C3FF16956CD3} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmartIntegrationServices.dll
-  SMTMultiCADRepCalculatorWrap.Converte.1 {3185C891-5451-46C2-B987-15CC1480E236} | 64 bits: C:\Smarteam\EditorClient\XCADConverters\x64\SMTMultiCADRepCalculatorWrap.Dll | 32 bits: C:\Smarteam\EDITOR~1\XCADCO~1\SMTMUL~1.DLL
-  SMTMultiCADRepCalculatorWrap.ConverterL {3185C891-5451-46C2-B987-15CC1480E236} | 64 bits: C:\Smarteam\EditorClient\XCADConverters\x64\SMTMultiCADRepCalculatorWrap.Dll | 32 bits: C:\Smarteam\EDITOR~1\XCADCO~1\SMTMUL~1.DLL
-  SMTMultiCADRepCalculatorWrap.MultiCAD.1 {10258086-D865-4BF5-B82C-450367B9D333} | 64 bits: C:\Smarteam\EditorClient\XCADConverters\x64\SMTMultiCADRepCalculatorWrap.Dll | 32 bits: C:\Smarteam\EDITOR~1\XCADCO~1\SMTMUL~1.DLL
-  SMTMultiCADRepCalculatorWrap.MultiCADRe {10258086-D865-4BF5-B82C-450367B9D333} | 64 bits: C:\Smarteam\EditorClient\XCADConverters\x64\SMTMultiCADRepCalculatorWrap.Dll | 32 bits: C:\Smarteam\EDITOR~1\XCADCO~1\SMTMUL~1.DLL
-  SMTXCADCATIAConvPlugIn.CATIAC {BFEBC24E-F426-4596-A677-0DE04FBD3079} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\XCADCO~1\SMTXCA~2.DLL
-  SMTXCADCATIAConvPlugIn.CATIAC.1 {BFEBC24E-F426-4596-A677-0DE04FBD3079} | 64 bits: - | 32 bits: C:\Smarteam\EDITOR~1\XCADCO~1\SMTXCA~2.DLL
-  SmUtil.SmLogFile {B274D893-6689-11D3-8518-00104B074582} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmUtil.SmMiscUtil {A6890C21-219F-11D3-A863-00104B3E8C17} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
-  SmUtil.SmSessionUtil {AB1BE422-CEE0-11D1-95B2-00A02498EA46} | 64 bits: - | 32 bits: C:\SmarTeam\EditorClient\Bin\SmUtil.dll
+TUDO CERTO. Mande uma foto desta tela (ou o relatorio).
