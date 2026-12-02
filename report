@@ -1,3 +1,445 @@
+Espiao de telas (so leitura) - inicio 2026-12-01 22:01:58
+22:02:08.516 | JANELA NOVA: 'CATIA V5' (classe CATDlgDocument [ l_CATDlgMfcDocumentMDI ], 34 controle(s))
+        Menu 'SmarTeam' classe=#32768
+          MenuItem 'Connect' id=368
+          MenuItem 'Disconnect' id=32
+          MenuItem 'New From...' id=541
+          MenuItem 'Find'
+          MenuItem 'Save' id=73
+          MenuItem 'Save As...' id=57
+          MenuItem 'Save As Type...' id=58
+          MenuItem 'Bulk Loading...' id=59
+          MenuItem 'Batch Mode Save' id=60
+          MenuItem 'Properties'
+          MenuItem 'Show Profile Card' id=77
+          MenuItem 'Impact Analysis' id=78
+          MenuItem 'Where Used' id=79
+          MenuItem 'Switch To SmarTeam' id=80
+          MenuItem 'Replace with Selected Revision' id=81
+          MenuItem 'Collaboration'
+          MenuItem 'Life Cycle'
+          MenuItem 'Tools'
+          MenuItem 'Large Assembly'
+          MenuBar 'System' id=MenuBar
+            MenuItem 'System'
+        MenuBar 'Application' id=MenuBar
+          MenuItem 'Document Window'
+          MenuItem 'Start'
+          MenuItem 'SmarTeam'
+          MenuItem 'File'
+          MenuItem 'Edit'
+          MenuItem 'View'
+          MenuItem 'Insert'
+          MenuItem 'Tools'
+          MenuItem 'Analyze'
+          MenuItem 'Window'
+          MenuItem 'Help'
+22:02:08.517 | JANELA NOVA: 'ENOVIA SmarTeam' (classe TSmarTeamMainForm, 248 controle(s))
+      Window 'ENOVIA SmarTeam' classe=TSmarTeamMainForm
+        Pane '' id=265446 classe=TMDIFormCaption
+          Pane '' id=68932 classe=TAdvGlowButton
+          Pane '' id=68930 classe=TAdvGlowButton
+          Pane '' id=68928 classe=TAdvGlowButton
+        Pane '' id=68924 classe=TAdvDockPanel
+          Pane '' id=134462 classe=TAdvToolBar
+        Pane '' id=68922 classe=TAdvOfficeStatusBar
+        Pane '' id=461964 classe=TPanel
+          Pane '' id=1182880 classe=TAdvOfficeTabSet
+            Pane '' id=331010 classe=TAdvGlowButton
+            Pane '' id=265408 classe=TAdvGlowButton
+        Pane '' id=68916 classe=TAdvToolBarPager
+          Pane '' id=266144 classe=TAdvGlowButton
+          Pane '' id=331676 classe=TAdvGlowButton
+          Pane '' id=134734 classe=TAdvGlowButton
+          Pane '' id=68918 classe=TAdvPage
+            Pane '' id=68920 classe=TDock97
+              Pane 'Smart Flow' id=134612 classe=TToolbar97
+                Pane 'tbarbtnSmartBox_104' id=134614 classe=TAdvGlowButton
+              Pane 'Standard' id=134584 classe=TToolbar97
+                Pane 'tbarbtnSimpleSearch_102' id=134586 classe=TAdvGlowButton
+                Pane 'tbarbtnTreeFilter_101' id=134588 classe=TAdvGlowButton
+                Pane 'tbarbtnFindText_100' id=134590 classe=TAdvGlowButton
+                Pane 'tbarbtnQBE_99' id=134592 classe=TAdvGlowButton
+                Pane 'tbarbtnQBA_98' id=134596 classe=TAdvGlowButton
+                Pane 'tbarbtnFindObject_97' id=134598 classe=TAdvGlowButton
+                Pane 'tbarbtnPaste_95' id=134602 classe=TAdvGlowButton
+                Pane 'tbarbtnCopy_94' id=134604 classe=TAdvGlowButton
+                Pane 'tbarbtnCut_93' id=134606 classe=TAdvGlowButton
+                Pane 'tbarbtnPrintSetup_91' id=134608 classe=TAdvGlowButton
+                Pane 'tbarbtnPrint_90' id=134610 classe=TAdvGlowButton
+              Pane 'Help' id=134580 classe=TToolbar97
+                Pane 'tbarbtnHelpContents_88' id=134582 classe=TAdvGlowButton
+              Pane 'Window' id=200106 classe=TToolbar97
+                Pane 'tbarbtnCascade_86' id=134572 classe=TAdvGlowButton
+                Pane 'tbarbtnTileVertically_85' id=134574 classe=TAdvGlowButton
+                Pane 'tbarbtnTileHorizontally_84' id=134576 classe=TAdvGlowButton
+                Pane 'mniLookAndFeel_83' id=134578 classe=TAdvGlowButton
+              Pane 'PGM' id=134562 classe=TToolbar97
+                Pane 'Open in MS-Project' id=134564 classe=TAdvGlowButton
+                Pane 'tbarbtnMyTasksView_80' id=134568 classe=TAdvGlowButton
+              Pane 'Actions' id=331158 classe=TToolbar97
+                Pane 'tbarbtnAddAsCopy_78' id=200096 classe=TAdvGlowButton
+                Pane 'tbarbtnDeleteLink_77' id=200094 classe=TAdvGlowButton
+                Pane 'tbarbtndeleteObject_76' id=200092 classe=TAdvGlowButton
+                Pane 'tbarbtnUpdate_75' id=200090 classe=TAdvGlowButton
+                Pane 'tbarbtnAdd_74' id=200088 classe=TAdvGlowButton
+              Pane 'Browser' id=200058 classe=TToolbar97
+                Pane 'mniSubBrowser_24_66' id=134524 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_23_65' id=134526 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_22_64' id=134528 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_21_63' id=134530 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_18_62' id=134532 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_15_61' id=134534 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_13_60' id=134536 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_11_59' id=134538 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_8_58' id=134540 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_7_57' id=134542 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_6_56' id=134544 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_1_55' id=134546 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_0_54' id=134548 classe=TAdvGlowButton
+        Pane 'Workspace' classe=MDIClient
+          Window '' id=65282 classe=THostMDIChild
+            Pane '' id=1380660 classe=TMDIChildForm
+              Pane '' id=2036250 classe=TPanel
+                Pane '' id=1380932 classe=TPanel
+                  Pane '' id=529108 classe=TDock97
+                    Pane '' id=725434 classe=TToolWindow97
+                      Pane '' id=1577320 classe=TPanel
+                        Pane '' id=1315364 classe=TAdvOfficeTabSet
+                          Pane '' id=660150 classe=TAdvGlowButton
+                  Pane '' id=135888 classe=TDock97
+                  Pane '' id=397994 classe=TDock97
+                  Pane '' id=2363238 classe=TPanel
+                    Pane '' id=922074 classe=TAdvOfficePager
+                  Pane '' id=1249434 classe=TPanel
+                    Pane '' id=1118376 classe=TPanel
+                      Pane '' id=660182 classe=SMTScrollBox
+                        Edit '' id=1118716 classe=TNewMaskEdit valor='M1'
+                        Edit '' id=529092 classe=TNewMaskEdit valor=''
+                        ComboBox '' id=1446116 classe=SMTLookupCombo valor='9E991'
+                          Edit '' id=1001 classe=Edit valor='9E991'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=529094 classe=SMTLookupCombo valor='9A991.d'
+                          Edit '' id=1001 classe=Edit valor='9A991.d'
+                          Button 'Open' id=DropDown
+                        Edit '' id=922174 classe=SMTMemo valor=''
+                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                            Button 'Line up' id=UpButton
+                            Button 'Line down' id=DownButton
+                        CheckBox 'Show in BOM' id=921806 classe=SMTCheckBox valor='1'
+                        Edit '' id=791118 classe=TNewMaskEdit valor='H245212-501'
+                        CheckBox 'Spareable' id=1643064 classe=SMTCheckBox valor='0'
+                        CheckBox 'Trim and Finish Configurable' id=856652 classe=SMTCheckBox valor='1'
+                        CheckBox 'Zodiac Intellectual Property' id=856650 classe=SMTCheckBox valor='0'
+                        CheckBox 'Not For New Design' id=594626 classe=SMTCheckBox valor='0'
+                        Edit '' id=529076 classe=TNewMaskEdit valor=''
+                        Edit '' id=1053202 classe=TNewMaskEdit valor='CATIAV5R27'
+                        Edit '' id=922196 classe=TNewMaskEdit valor='H24'
+                        Edit '' id=1315332 classe=TNewMaskEdit valor='SA'
+                        CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=1511588 classe=SMTCheckBox valor='0'
+                        CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=332490 classe=SMTCheckBox valor='0'
+                        Edit '' id=1315366 classe=TNewMaskEdit valor='H72-1-KI1'
+                        Edit '' id=1315420 classe=TmultiComboBox valor=''
+                          Pane '' id=921232 classe=TMultiComboBrowseObjectButton
+                        Edit '' id=1380862 classe=TNewMaskEdit valor=''
+                        Edit '' id=660160 classe=TNewMaskEdit valor='H245212-501'
+                        Edit '' id=1184310 classe=TNewMaskEdit valor='SPLINE, SIDEWALL ASSY'
+                        Edit '' id=987720 classe=SMTMemo valor='SPLINE, SIDEWALL ASSY'
+                        Edit '' id=1117868 classe=TNewMaskEdit valor='0.0679209161'
+                        Edit '' id=856764 classe=TNewMaskEdit valor=''
+                        Edit '' id=1642990 classe=TNewMaskEdit valor='made'
+                        ComboBox '' id=922298 classe=SMTLookupCombo valor='Production Release'
+                          Edit '' id=1001 classe=Edit valor='Production Release'
+                          Button 'Open' id=DropDown
+                        Edit '' id=1839668 classe=TNewMaskEdit valor='NC'
+                        ComboBox '' id=529068 classe=SMTLookupCombo valor='Released'
+                          Edit '' id=1001 classe=Edit valor='Released'
+                          Button 'Open' id=DropDown
+                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                          Button 'Line up' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page down' id=DownPageButton
+                          Button 'Line down' id=DownButton
+                      Pane '' id=2036282 classe=TPanel
+                      Pane '' id=1052866 classe=TPanel
+                Pane '' id=856278 classe=TPanel
+                  Pane '' id=1184088 classe=TAdvOfficeTabSet
+                  Pane '' id=1381028 classe=TTDMGrid
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+          Window 'CATIA Product' id=65281 classe=THostMDIChild
+            Pane 'CATIA Product' id=462496 classe=TMDIChildForm
+              Pane '' id=396958 classe=TPanel
+                Pane '' id=396932 classe=TPanel
+                  Pane '' id=1118766 classe=TDock97
+                  Pane '' id=855880 classe=TDock97
+                  Pane '' id=396934 classe=TDock97
+                    Pane '' id=396948 classe=TToolWindow97
+                      Pane '' id=396938 classe=TPanel
+                        Pane '' id=396940 classe=TAdvOfficeTabSet
+                          Pane '' id=462466 classe=TAdvGlowButton
+                  Pane '' id=725262 classe=TPanel
+                    Pane '' id=855872 classe=TAdvOfficePager
+                  Pane '' id=463218 classe=TPanel
+                    Pane '' id=462498 classe=TPanel
+                      Pane '' id=987370 classe=SMTScrollBox
+                        Edit '' id=1381024 classe=TNewMaskEdit valor='M1'
+                        Edit '' id=463096 classe=TNewMaskEdit valor=''
+                        ComboBox '' id=1380968 classe=SMTLookupCombo valor='EAR99'
+                          Edit '' id=1001 classe=Edit valor='EAR99'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=725162 classe=SMTLookupCombo valor='EAR99'
+                          Edit '' id=1001 classe=Edit valor='EAR99'
+                          Button 'Open' id=DropDown
+                        Edit '' id=528854 classe=SMTMemo valor=''
+                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                            Button 'Line up' id=UpButton
+                            Button 'Line down' id=DownButton
+                        CheckBox 'Show in BOM' id=922212 classe=SMTCheckBox valor='1'
+                        Edit '' id=1577480 classe=TNewMaskEdit valor='H245212-519'
+                        CheckBox 'Spareable' id=332232 classe=SMTCheckBox valor='0'
+                        CheckBox 'Trim and Finish Configurable' id=332126 classe=SMTCheckBox valor='0'
+                        CheckBox 'Zodiac Intellectual Property' id=332132 classe=SMTCheckBox valor='0'
+                        CheckBox 'Not For New Design' id=463094 classe=SMTCheckBox valor='0'
+                        Edit '' id=463092 classe=TNewMaskEdit valor=''
+                        Edit '' id=332130 classe=TNewMaskEdit valor='CATIAV5-6R2017'
+                        Edit '' id=594132 classe=TNewMaskEdit valor='H24'
+                        Edit '' id=790752 classe=TNewMaskEdit valor='SA'
+                        CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=332234 classe=SMTCheckBox valor='0'
+                        CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=856202 classe=SMTCheckBox valor='0'
+                        Edit '' id=1905310 classe=TNewMaskEdit valor=''
+                        Edit '' id=462482 classe=TmultiComboBox valor=''
+                          Pane '' id=1184320 classe=TMultiComboBrowseObjectButton
+                        Edit '' id=725182 classe=TNewMaskEdit valor=''
+                        Edit '' id=332236 classe=TNewMaskEdit valor='H245212-519'
+                        Edit '' id=332138 classe=TNewMaskEdit valor='SPLINE, SIDEWALL ASSY'
+                        Edit '' id=659150 classe=SMTMemo valor='SPLINE, SIDEWALL ASSY'
+                        Edit '' id=790684 classe=TNewMaskEdit valor='0.0679209161'
+                        Edit '' id=790706 classe=TNewMaskEdit valor=''
+                        Edit '' id=3871066 classe=TNewMaskEdit valor='made'
+                        ComboBox '' id=593576 classe=SMTLookupCombo valor='Production Release'
+                          Edit '' id=1001 classe=Edit valor='Production Release'
+                          Button 'Open' id=DropDown
+                        Edit '' id=594092 classe=TNewMaskEdit valor='NC.00'
+                        ComboBox '' id=2495020 classe=SMTLookupCombo valor='New'
+                          Edit '' id=1001 classe=Edit valor='New'
+                          Button 'Open' id=DropDown
+                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                          Button 'Line up' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page down' id=DownPageButton
+                          Button 'Line down' id=DownButton
+                        ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                          Button 'Column left' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page right' id=DownPageButton
+                          Button 'Column right' id=DownButton
+                        Thumb ''
+                      Pane '' id=593544 classe=TPanel
+                      Pane '' id=922076 classe=TPanel
+                Pane '' id=396928 classe=TPanel
+                  Pane '' id=396942 classe=TAdvOfficeTabSet
+                  Pane '' id=856282 classe=TTDMGrid
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+            Pane '' id=593558 classe=TMDIFormCaption
+              Pane '' id=1118822 classe=TAdvGlowButton
+              Pane '' id=528028 classe=TAdvGlowButton
+              Pane '' id=593560 classe=TAdvGlowButton
+          Window 'Projects: ' id=65280 classe=THostMDIChild
+            Pane 'Projects: ' id=69090 classe=TMDIChildForm
+              Pane '' id=69092 classe=TPanel
+                Pane '' id=69098 classe=TPanel
+                  Pane '' id=134646 classe=TDock97
+                  Pane '' id=69100 classe=TDock97
+                    Pane '' id=69102 classe=TToolWindow97
+                      Pane '' id=69104 classe=TPanel
+                        Pane '' id=69106 classe=TAdvOfficeTabSet
+                          Pane '' id=69148 classe=TAdvGlowButton
+                  Pane '' id=134686 classe=TDock97
+                  Pane '' id=69176 classe=TPanel
+                    Pane '' id=69178 classe=TAdvOfficePager
+                  Pane '' id=134648 classe=TPanel
+                    Pane '' id=134650 classe=TPanel
+                      Pane '' id=134710 classe=SMTScrollBox
+                        Edit '' id=134706 classe=TNewMaskEdit valor=''
+                        Edit '' id=134704 classe=TNewMaskEdit valor='OEM'
+                      Pane '' id=69128 classe=TPanel
+                      Pane '' id=69126 classe=TPanel
+                Pane '' id=69094 classe=TPanel
+                  Pane '' id=134708 classe=TTree
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+            Pane '' id=200160 classe=TMDIFormCaption
+              Pane '' id=134696 classe=TAdvGlowButton
+              Pane '' id=200156 classe=TAdvGlowButton
+              Pane '' id=200158 classe=TAdvGlowButton
+22:02:08.994 | JANELA NA FRENTE: 'Configuration Manager' (classe TfrmSaveAsDialog, 28 controle(s))
+      Pane 'Configuration Manager' classe=TfrmSaveAsDialog
+        Pane '' id=267158 classe=TMDIFormCaption
+          Pane '' id=136126 classe=TAdvGlowButton
+        Edit '' id=70588 classe=SMTEdit valor='HB_CONFIG-000431 195-E2'
+        Pane '' id=136036 classe=TTreeComboBox
+          Edit '' id=70586 classe=TTreeComboBoxEdit valor='Projects Tree'
+          Pane '' id=136080 classe=TTreeComboBoxButton
+        CheckBox 'Create/Update BOM' id=70584 classe=SMTCheckBox valor='0'
+        CheckBox 'Propagate Security' id=70582 classe=SMTCheckBox valor='0'
+        CheckBox 'Secured By' id=70580 classe=SMTCheckBox valor='0'
+        CheckBox 'Add to Desktop' id=70576 classe=SMTCheckBox valor='0'
+        Edit '' id=70574 classe=SMTEdit valor='H245212-501'
+        CheckBox 'Link to Project' id=70572 classe=SMTCheckBox valor='1'
+        Pane 'Options...' id=136076 classe=TAdvGlowButton
+        ComboBox '' id=267164 classe=SMTComboBox valor='CATIA Product'
+          Text ''
+          Button 'Open' id=DropDown
+        Pane '' id=136104 classe=TTree
+        Pane 'Help' id=136074 classe=TAdvGlowButton
+        Pane 'Cancel' id=136072 classe=TAdvGlowButton
+        Pane 'Save' id=136070 classe=TAdvGlowButton
+        Pane '' id=136068 classe=TAdvGlowButton
+        Pane 'Select Projects' id=136066 classe=TAdvGlowButton
+        Pane '' id=136064 classe=TAdvGlowButton
+        Pane '' id=136100 classe=TAdvGlowButton
+        Pane 'Find Parent' id=136062 classe=TAdvGlowButton
+        Pane '' id=136060 classe=TAdvGlowButton
+        Pane 'shaderBottom' id=136102 classe=TShader
+22:02:09.004 | FOCO: Edit '' id=70574 (janela 'CATIA V5')
+22:02:17.353 | JANELA NA FRENTE: 'SmarTeam' (classe WindowsForms10.Window.8.app.0.5c39d4_r46_ad1, 8 controle(s))
+      Window 'SmarTeam' id=ErrorForm classe=WindowsForms10.Window.8.app.0.5c39d4_r46_ad1
+        Pane '' id=pnlMainError classe=WindowsForms10.Window.8.app.0.5c39d4_r46_ad1
+          Button '&OK' id=btnOK classe=WindowsForms10.Window.b.app.0.5c39d4_r46_ad1
+          Pane '' id=iconError classe=WindowsForms10.Window.8.app.0.5c39d4_r46_ad1
+          Edit '' id=txtLastError classe=WindowsForms10.EDIT.app.0.5c39d4_r46_ad1 valor="Error No: 00042\r\nAttribute 'ECCN Prod Matl' is mandatory for Class 'CATIA Product'. You must enter a value in the Profile Card."
+            ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+              Button 'Line up' id=UpButton
+              Button 'Line down' id=DownButton
+22:02:17.368 | FOCO: Button '&OK' id=btnOK (janela 'SmarTeam')
+22:02:22.767 | JANELA NA FRENTE: 'Profile Card' (classe TfrmObjectAttribute, 65 controle(s))
+      Window 'Profile Card' classe=TfrmObjectAttribute
+        Pane '' id=332608 classe=TMDIFormCaption
+          Pane '' id=398220 classe=TAdvGlowButton
+          Pane '' id=267180 classe=TAdvGlowButton
+          Pane '' id=267182 classe=TAdvGlowButton
+        Pane '' id=463750 classe=TPanel
+          ComboBox '' id=463746 classe=SMTComboBox valor='CATIA Product'
+            Text ''
+            Button 'Open' id=DropDown
+        Pane '' id=398242 classe=TPanel
+          Pane '' id=463736 classe=TAdvOfficePager
+            Pane '' id=332712 classe=TAdvOfficePage
+              Pane '' id=529308 classe=SMTScrollBox
+                Edit '' id=70644 classe=TNewMaskEdit valor='M1'
+                Edit '' id=70642 classe=TNewMaskEdit valor=''
+                ComboBox '' id=201662 classe=SMTLookupCombo valor=''
+                  Edit '' id=1001 classe=Edit valor=''
+                  Button 'Open' id=DropDown
+                ComboBox '' id=201658 classe=SMTLookupCombo valor=''
+                  Edit '' id=1001 classe=Edit valor=''
+                  Button 'Open' id=DropDown
+                Edit '' id=70640 classe=SMTMemo valor=''
+                  ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                    Button 'Line up' id=UpButton
+                    Button 'Line down' id=DownButton
+                CheckBox 'Show in BOM' id=70638 classe=SMTCheckBox valor='0'
+                Edit '' id=70636 classe=TNewMaskEdit valor=''
+                CheckBox 'Spareable' id=70634 classe=SMTCheckBox valor='0'
+                CheckBox 'Trim and Finish Configurable' id=70632 classe=SMTCheckBox valor='0'
+                CheckBox 'Zodiac Intellectual Property' id=70630 classe=SMTCheckBox valor='0'
+                CheckBox 'Not For New Design' id=70628 classe=SMTCheckBox valor='0'
+                Edit '' id=70626 classe=TNewMaskEdit valor=''
+                Edit '' id=70624 classe=TNewMaskEdit valor='CATIAV5-6R2017'
+                Edit '' id=70622 classe=TNewMaskEdit valor=''
+                Edit '' id=70620 classe=TNewMaskEdit valor='SA'
+                CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=70618 classe=SMTCheckBox valor='0'
+                CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=70616 classe=SMTCheckBox valor='0'
+                Edit '' id=70614 classe=TNewMaskEdit valor=''
+                Edit '' id=267108 classe=TmultiComboBox valor=''
+                  Pane '' id=398226 classe=TMultiComboButton
+                Edit '' id=70612 classe=TNewMaskEdit valor=''
+                Edit '' id=70610 classe=TNewMaskEdit valor='H245212-501'
+                Edit '' id=70608 classe=TNewMaskEdit valor='SPLINE, SIDEWALL ASSY'
+                Edit '' id=70606 classe=SMTMemo valor='SPLINE, SIDEWALL ASSY'
+                Edit '' id=70604 classe=TNewMaskEdit valor='0.0679209161'
+                Edit '' id=70602 classe=TNewMaskEdit valor=''
+                Edit '' id=332742 classe=TNewMaskEdit valor='made'
+                ComboBox '' id=201654 classe=SMTLookupCombo valor='Production Release'
+                  Edit '' id=1001 classe=Edit valor='Production Release'
+                  Button 'Open' id=DropDown
+                Edit '' id=267208 classe=TNewMaskEdit valor='-.000'
+                ComboBox '' id=201648 classe=SMTLookupCombo valor=''
+                  Edit '' id=1001 classe=Edit valor=''
+                  Button 'Open' id=DropDown
+                ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                  Button 'Line up' id=UpButton
+                  Thumb 'Position' id=ScrollbarThumb
+                  Button 'Page down' id=DownPageButton
+                  Button 'Line down' id=DownButton
+          Pane '' id=332708 classe=TAdvOfficeTabSet
+        Pane '' id=463764 classe=TPanel
+          Pane 'Help' id=594750 classe=TAdvGlowButton
+          Pane 'OK' id=332668 classe=TAdvGlowButton
+          Pane 'Cancel' id=398202 classe=TAdvGlowButton
+        Pane 'shaderBottom' id=398216 classe=TShader
+22:02:22.782 | FOCO: Edit '' id=70610 (janela 'Profile Card')
+22:02:27.807 | CAMPO 'Edit|70610|': 'H245212-501' -> 'H245212-519'
+22:02:27.807 | CAMPO 'Edit|70622|': '' -> 'H'
+22:02:27.826 | FOCO: Edit '' id=70622 (janela 'Profile Card')
+22:02:34.874 | CAMPO 'ComboBox|201658|': '' -> 'EAR99'
+22:02:34.874 | CAMPO 'Edit|70622|': 'H' -> 'H24'
+22:02:34.899 | FOCO: Edit '' id=1001 (janela 'Profile Card')
+22:02:39.123 | CAMPO 'CheckBox|70616|CN_SURF_TOOL_PRE_RELEASE': '0' -> None
+22:02:39.123 | CAMPO 'CheckBox|70618|CN_GEO_FREEZE_PRE_RELEASE': '0' -> None
+22:02:39.123 | CAMPO 'CheckBox|70628|Not For New Design': '0' -> None
+22:02:39.123 | CAMPO 'CheckBox|70630|Zodiac Intellectual Property': '0' -> None
+22:02:39.123 | CAMPO 'CheckBox|70632|Trim and Finish Configurable': '0' -> None
+22:02:39.123 | CAMPO 'CheckBox|70634|Spareable': '0' -> None
+22:02:39.123 | CAMPO 'CheckBox|70638|Show in BOM': '0' -> None
+22:02:39.123 | CAMPO 'ComboBox|201648|': '' -> None
+22:02:39.123 | CAMPO 'ComboBox|201654|': 'Production Release' -> None
+22:02:39.123 | CAMPO 'ComboBox|201658|': 'EAR99' -> None
+22:02:39.123 | CAMPO 'ComboBox|201662|': '' -> None
+22:02:39.123 | CAMPO 'Edit|1001|': '' -> None
+22:02:39.123 | CAMPO 'Edit|267108|': '' -> None
+22:02:39.123 | CAMPO 'Edit|267208|': '-.000' -> None
+22:02:39.123 | CAMPO 'Edit|332742|': 'made' -> None
+22:02:39.123 | CAMPO 'Edit|70602|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70604|': '0.0679209161' -> None
+22:02:39.123 | CAMPO 'Edit|70606|': 'SPLINE, SIDEWALL ASSY' -> None
+22:02:39.123 | CAMPO 'Edit|70608|': 'SPLINE, SIDEWALL ASSY' -> None
+22:02:39.123 | CAMPO 'Edit|70610|': 'H245212-519' -> None
+22:02:39.123 | CAMPO 'Edit|70612|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70614|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70620|': 'SA' -> None
+22:02:39.123 | CAMPO 'Edit|70622|': 'H24' -> None
+22:02:39.123 | CAMPO 'Edit|70624|': 'CATIAV5-6R2017' -> None
+22:02:39.123 | CAMPO 'Edit|70626|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70636|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70640|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70642|': '' -> None
+22:02:39.123 | CAMPO 'Edit|70644|': 'M1' -> None
+22:02:39.140 | FOCO: Pane 'CATWindowsDrawingArea' id=1 (janela 'H245212-501 SJ_CATPRD-000092974 NC SPLINE, SIDEWALL ASSY (ReadOnly) ')
+22:02:50.401 | JANELA NA FRENTE (ja vista): 'CATIA V5'
+22:02:50.406 | FOCO: MenuItem 'SmarTeam' id= (janela 'CATIA V5')
+22:03:07.567 | JANELA NA FRENTE: 'Check In: CATIA Product' (classe TMDIChildForm, 1 controle(s))
+      Window 'Check In: CATIA Product' classe=TMDIChildForm
+22:03:07.622 | FOCO: Pane '' id=463814 (janela 'Check In: CATIA Product')
+22:03:14.412 | JANELA NA FRENTE: '' (classe WindowsForms10.Window.8.app.0.5c39d4_r46_ad1, 5 controle(s))
+      Window '' id=FrmSplashMovie classe=WindowsForms10.Window.8.app.0.5c39d4_r46_ad1
+        Pane '' id=tableLayoutPanel classe=WindowsForms10.Window.8.app.0.5c39d4_r46_ad1
+          Text "The selected 'Check In' operation has already started for object 'SJ_CATPRD-000176649 NC.00'." id=lblStatus classe=WindowsForms10.STATIC.app.0.5c39d4_r46_ad1
+          Text 'Check In' id=lblHeader classe=WindowsForms10.STATIC.app.0.5c39d4_r46_ad1
+          Pane '' id=stAnimation classe=WindowsForms10.SysAnimate32.app.0.5c39d4_r46_ad1
+22:03:14.489 | FOCO: Window '' id=FrmSplashMovie (janela 'Check In: CATIA Product')
+fim 22:03:19
 Estudo do Save As (so leitura): PN antigo ? -> PN novo ?
 
 ##### 3. API: operacoes, sequencias, estados (o que faltou na rodada anterior)
