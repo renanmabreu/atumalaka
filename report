@@ -1,1333 +1,623 @@
-Espiao de telas (so leitura) - inicio 2026-12-05 12:18:57
-12:19:05.866 | JANELA NOVA: 'ENOVIA SmarTeam' (classe TSmarTeamMainForm, 192 controle(s))
-      Window 'ENOVIA SmarTeam' classe=TSmarTeamMainForm
-        Pane '' id=69474 classe=TMDIFormCaption
-          Pane '' id=135030 classe=TAdvGlowButton
-          Pane '' id=135032 classe=TAdvGlowButton
-          Pane '' id=135034 classe=TAdvGlowButton
-        Pane '' id=69490 classe=TAdvDockPanel
-          Pane '' id=135028 classe=TAdvToolBar
-        Pane '' id=69488 classe=TAdvOfficeStatusBar
-        Pane '' id=1313420 classe=TPanel
-          Pane '' id=528030 classe=TAdvOfficeTabSet
-            Pane '' id=69470 classe=TAdvGlowButton
-            Pane '' id=985614 classe=TAdvGlowButton
-        Pane '' id=69482 classe=TAdvToolBarPager
-          Pane '' id=593578 classe=TAdvGlowButton
-          Pane '' id=1642254 classe=TAdvGlowButton
-          Pane '' id=397422 classe=TAdvGlowButton
-          Pane '' id=69484 classe=TAdvPage
-            Pane '' id=69486 classe=TDock97
-              Pane 'Smart Flow' id=2165698 classe=TToolbar97
-                Pane 'tbarbtnSmartBox_104' id=10816972 classe=TAdvGlowButton
-              Pane 'Standard' id=265924 classe=TToolbar97
-                Pane 'tbarbtnSimpleSearch_102' id=331444 classe=TAdvGlowButton
-                Pane 'tbarbtnTreeFilter_101' id=265928 classe=TAdvGlowButton
-                Pane 'tbarbtnFindText_100' id=200510 classe=TAdvGlowButton
-                Pane 'tbarbtnQBE_99' id=200508 classe=TAdvGlowButton
-                Pane 'tbarbtnQBA_98' id=200506 classe=TAdvGlowButton
-                Pane 'tbarbtnFindObject_97' id=200502 classe=TAdvGlowButton
-                Pane 'tbarbtnPaste_95' id=200504 classe=TAdvGlowButton
-                Pane 'tbarbtnCopy_94' id=396988 classe=TAdvGlowButton
-                Pane 'tbarbtnCut_93' id=396944 classe=TAdvGlowButton
-                Pane 'tbarbtnPrintSetup_91' id=396986 classe=TAdvGlowButton
-                Pane 'tbarbtnPrint_90' id=396984 classe=TAdvGlowButton
-              Pane 'Help' id=331416 classe=TToolbar97
-                Pane 'tbarbtnHelpContents_88' id=331458 classe=TAdvGlowButton
-              Pane 'Window' id=528000 classe=TToolbar97
-                Pane 'tbarbtnCascade_86' id=265896 classe=TAdvGlowButton
-                Pane 'tbarbtnTileVertically_85' id=266032 classe=TAdvGlowButton
-                Pane 'tbarbtnTileHorizontally_84' id=266030 classe=TAdvGlowButton
-                Pane 'mniLookAndFeel_83' id=331564 classe=TAdvGlowButton
-              Pane 'PGM' id=396998 classe=TToolbar97
-                Pane 'Open in MS-Project' id=331418 classe=TAdvGlowButton
-                Pane 'tbarbtnMyTasksView_80' id=331414 classe=TAdvGlowButton
-              Pane 'Actions' id=1575312 classe=TToolbar97
-                Pane 'tbarbtnAddAsCopy_78' id=855098 classe=TAdvGlowButton
-                Pane 'tbarbtnDeleteLink_77' id=985480 classe=TAdvGlowButton
-                Pane 'tbarbtndeleteObject_76' id=790300 classe=TAdvGlowButton
-                Pane 'tbarbtnUpdate_75' id=266074 classe=TAdvGlowButton
-                Pane 'tbarbtnAdd_74' id=266076 classe=TAdvGlowButton
-              Pane 'Browser' id=330240 classe=TToolbar97
-                Pane 'mniSubBrowser_24_66' id=855352 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_23_65' id=1052422 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_22_64' id=1052196 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_21_63' id=593680 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_18_62' id=1050984 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_15_61' id=264690 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_13_60' id=264724 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_11_59' id=264684 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_8_58' id=331554 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_7_57' id=264702 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_6_56' id=264678 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_1_55' id=1183318 classe=TAdvGlowButton
-                Pane 'mniSubBrowser_0_54' id=1379834 classe=TAdvGlowButton
-        Pane 'Workspace' classe=MDIClient
-          Window '' id=65282 classe=THostMDIChild
-            Pane '' id=659416 classe=TMDIChildForm
-              Pane '' id=659452 classe=TPanel
-                Pane '' id=528368 classe=TPanel
-                  Pane '' id=593906 classe=TDock97
-                    Pane '' id=331930 classe=TToolWindow97
-                      Pane '' id=331934 classe=TPanel
-                        Pane '' id=462930 classe=TAdvOfficeTabSet
-                          Pane '' id=266984 classe=TAdvGlowButton
-                  Pane '' id=660016 classe=TDock97
-                  Pane '' id=529048 classe=TDock97
-                  Pane '' id=529086 classe=TPanel
-                    Pane '' id=1245342 classe=TAdvOfficePager
-                  Pane '' id=659450 classe=TPanel
-                    Pane '' id=1184246 classe=TPanel
-                      Pane '' id=1511738 classe=SMTScrollBox
-                        Edit '' id=463554 classe=TNewMaskEdit valor='M1'
-                        Edit '' id=725680 classe=TNewMaskEdit valor=''
-                        ComboBox '' id=791228 classe=SMTLookupCombo valor='9E991'
-                          Edit '' id=1001 classe=Edit valor='9E991'
-                          Button 'Open' id=DropDown
-                        ComboBox '' id=1118734 classe=SMTLookupCombo valor='9A991.d'
-                          Edit '' id=1001 classe=Edit valor='9A991.d'
-                          Button 'Open' id=DropDown
-                        Edit '' id=721064 classe=SMTMemo valor=''
-                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
-                            Button 'Line up' id=UpButton
-                            Button 'Line down' id=DownButton
-                        CheckBox 'Show in BOM' id=332516 classe=SMTCheckBox valor='1'
-                        Edit '' id=1245364 classe=TNewMaskEdit valor='H245212-501'
-                        CheckBox 'Spareable' id=786596 classe=SMTCheckBox valor='0'
-                        CheckBox 'Trim and Finish Configurable' id=922098 classe=SMTCheckBox valor='1'
-                        CheckBox 'Zodiac Intellectual Property' id=594574 classe=SMTCheckBox valor='0'
-                        CheckBox 'Not For New Design' id=594590 classe=SMTCheckBox valor='0'
-                        Edit '' id=332514 classe=TNewMaskEdit valor=''
-                        Edit '' id=332512 classe=TNewMaskEdit valor='CATIAV5R27'
-                        Edit '' id=266982 classe=TNewMaskEdit valor='H24'
-                        Edit '' id=594614 classe=TNewMaskEdit valor='SA'
-                        CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=856614 classe=SMTCheckBox valor='0'
-                        CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=791180 classe=SMTCheckBox valor='0'
-                        Edit '' id=790602 classe=TNewMaskEdit valor='H72-1-KI1'
-                        Edit '' id=462948 classe=TmultiComboBox valor=''
-                          Pane '' id=463078 classe=TMultiComboBrowseObjectButton
-                        Edit '' id=987670 classe=TNewMaskEdit valor=''
-                        Edit '' id=1053210 classe=TNewMaskEdit valor='H245212-501'
-                        Edit '' id=987678 classe=TNewMaskEdit valor='SPLINE, SIDEWALL ASSY'
-                        Edit '' id=1118798 classe=SMTMemo valor='SPLINE, SIDEWALL ASSY'
-                        Edit '' id=2494780 classe=TNewMaskEdit valor='0.0679209161'
-                        Edit '' id=922140 classe=TNewMaskEdit valor=''
-                        Edit '' id=1249892 classe=TNewMaskEdit valor='made'
-                        ComboBox '' id=332026 classe=SMTLookupCombo valor='Production Release'
-                          Edit '' id=1001 classe=Edit valor='Production Release'
-                          Button 'Open' id=DropDown
-                        Edit '' id=1512012 classe=TNewMaskEdit valor='NC'
-                        ComboBox '' id=463080 classe=SMTLookupCombo valor='Released'
-                          Edit '' id=1001 classe=Edit valor='Released'
-                          Button 'Open' id=DropDown
-                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
-                          Button 'Line up' id=UpButton
-                          Thumb 'Position' id=ScrollbarThumb
-                          Button 'Page down' id=DownPageButton
-                          Button 'Line down' id=DownButton
-                      Pane '' id=594182 classe=TPanel
-                      Pane '' id=1642604 classe=TPanel
-                Pane '' id=922100 classe=TPanel
-                  Pane '' id=528364 classe=TAdvOfficeTabSet
-                  Pane '' id=1642642 classe=TTDMGrid
-                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
-                      Button 'Column left' id=UpButton
-                      Thumb 'Position' id=ScrollbarThumb
-                      Button 'Page right' id=DownPageButton
-                      Button 'Column right' id=DownButton
-          Window 'CATIA Product' id=65281 classe=THostMDIChild
-            Pane 'CATIA Product' id=2099644 classe=TMDIChildForm
-              Pane '' id=1773942 classe=TPanel
-                Pane '' id=1641588 classe=TPanel
-                  Pane '' id=397898 classe=TDock97
-                  Pane '' id=266844 classe=TDock97
-                  Pane '' id=1641418 classe=TDock97
-                  Pane '' id=1313894 classe=TPanel
-                    Pane '' id=1773844 classe=TAdvOfficePager
-                      Pane '' id=266952 classe=TAdvGlowButton
-                      Pane '' id=332480 classe=TAdvGlowButton
-                  Pane '' id=791178 classe=TPanel
-                    Pane '' id=659700 classe=TPanel
-                      Pane '' id=659600 classe=TPanel
-                Pane '' id=2232688 classe=TPanel
-                  Pane '' id=987540 classe=TAdvOfficeTabSet
-                  Pane '' id=2362456 classe=TTDMGrid
-                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
-                      Button 'Column left' id=UpButton
-                      Thumb 'Position' id=ScrollbarThumb
-                      Button 'Page right' id=DownPageButton
-                      Button 'Column right' id=DownButton
-            Pane '' id=2429220 classe=TMDIFormCaption
-              Pane '' id=266850 classe=TAdvGlowButton
-              Pane '' id=856456 classe=TAdvGlowButton
-              Pane '' id=1577014 classe=TAdvGlowButton
-          Window 'Projects: ' id=65280 classe=THostMDIChild
-            Pane 'Projects: ' id=462460 classe=TMDIChildForm
-              Pane '' id=855568 classe=TPanel
-                Pane '' id=200322 classe=TPanel
-                  Pane '' id=200528 classe=TDock97
-                  Pane '' id=265868 classe=TDock97
-                    Pane '' id=265910 classe=TToolWindow97
-                      Pane '' id=330182 classe=TPanel
-                        Pane '' id=134984 classe=TAdvOfficeTabSet
-                          Pane '' id=134990 classe=TAdvGlowButton
-                  Pane '' id=266066 classe=TDock97
-                  Pane '' id=69538 classe=TPanel
-                    Pane '' id=69540 classe=TAdvOfficePager
-                  Pane '' id=265930 classe=TPanel
-                    Pane '' id=265900 classe=TPanel
-                      Pane '' id=135066 classe=SMTScrollBox
-                        Edit '' id=200522 classe=TNewMaskEdit valor=''
-                        Edit '' id=135068 classe=TNewMaskEdit valor='OEM'
-                      Pane '' id=331544 classe=TPanel
-                      Pane '' id=2821160 classe=TPanel
-                Pane '' id=200370 classe=TPanel
-                  Pane '' id=135072 classe=TTree
-                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
-                      Button 'Column left' id=UpButton
-                      Thumb 'Position' id=ScrollbarThumb
-                      Button 'Page right' id=DownPageButton
-                      Button 'Column right' id=DownButton
-            Pane '' id=331398 classe=TMDIFormCaption
-              Pane '' id=2428170 classe=TAdvGlowButton
-              Pane '' id=331440 classe=TAdvGlowButton
-              Pane '' id=331410 classe=TAdvGlowButton
-12:19:05.867 | JANELA NOVA: 'CATIA V5' (classe CATDlgDocument [ l_CATDlgMfcDocumentMDI ], 12 controle(s))
-          MenuBar 'System' id=MenuBar
-            MenuItem 'System'
-        MenuBar 'Application' id=MenuBar
-          MenuItem 'Start'
-          MenuItem 'SmarTeam'
-          MenuItem 'File'
-          MenuItem 'Edit'
-          MenuItem 'View'
-          MenuItem 'Insert'
-          MenuItem 'Tools'
-          MenuItem 'Window'
-          MenuItem 'Help'
-12:19:09.716 | JANELA NA FRENTE (ja vista): 'ENOVIA SmarTeam'
-12:19:09.751 | FOCO: Pane '' id= (janela '')
-12:19:13.487 | JANELA MENU ABERTO: '' (classe #32768, 6 controle(s))
-      Menu '' classe=#32768
-        MenuItem '' id=149
-        MenuItem '' id=150
-        MenuItem '' id=151
-        MenuItem '' id=152
-        MenuItem '' id=153
-12:19:13.487 | JANELA MENU ABERTO: 'Context' (classe #32768, 14 controle(s))
-      Menu 'Context' classe=#32768
-        MenuItem ''
-        MenuItem ''
-        MenuItem '' id=134
-        MenuItem '' id=135
-        MenuItem ''
-        MenuItem '' id=146
-        MenuItem ''
-        MenuItem ''
-        MenuItem ''
-        MenuItem ''
-        MenuItem ''
-        MenuItem ''
-        MenuItem '' id=228
-12:19:26.778 | JANELA NA FRENTE: 'Open SJ_CATPRD-000092974 NC 4' (classe TfrmSelectEditOption, 14 controle(s))
-      Window 'Open SJ_CATPRD-000092974 NC 4' classe=TfrmSelectEditOption
-        Pane '' id=789656 classe=TMDIFormCaption
-          Pane '' id=920628 classe=TAdvGlowButton
-        Pane 'Help' id=461936 classe=TAdvGlowButton
-        Pane 'Open options' id=397728 classe=SMTGroupBox
-          CheckBox 'Switch children to latest under copied objects' id=1051468 classe=SMTCheckBox valor='0'
-          CheckBox 'Switch children to latest under checked out objects' id=1444812 classe=SMTCheckBox valor='0'
-          CheckBox 'Use Light Weight Mode' id=396402 classe=SMTCheckBox valor='0'
-          RadioButton 'View temporary copy' id=592952 classe=SMTRadioButton
-          RadioButton 'Open for edit' id=855594 classe=SMTRadioButton
-          RadioButton 'Open as read-only' id=658444 classe=SMTRadioButton
-        Pane 'Cancel' id=2031776 classe=TAdvGlowButton
-        Pane 'OK' id=791244 classe=TAdvGlowButton
-        Pane 'shaderBottom' id=658558 classe=TShader
-12:19:26.785 | FOCO: Pane 'OK' id=791244 (janela 'Open SJ_CATPRD-000092974 NC 4')
-12:19:30.973 | CAMPO 'CheckBox|1051468|Switch children to latest under copied objects': '0' -> '1'
-12:19:30.982 | FOCO: CheckBox 'Switch children to latest under copied objects' id=1051468 (janela 'Open SJ_CATPRD-000092974 NC 4')
-12:19:40.279 | JANELA NA FRENTE: 'Copy File: CATIA Product' (classe TMDIChildForm, 39 controle(s))
-      Window 'Copy File: CATIA Product' classe=TMDIChildForm
-        Pane '' id=462106 classe=TDock97
-          Pane 'Life cycle Tools' id=789448 classe=TToolbar97
-            Pane 'Set Default' id=1379838 classe=TMDITaskButtom
-            Pane 'Actions' id=987816 classe=TMDITaskButtom
-            Pane 'Tree Views' id=657756 classe=TMDITaskButtom
-          Pane 'Actions ToolBar' id=791220 classe=TToolbar97
-            Pane 'Help' id=855160 classe=TMDITaskButtom
-            Pane 'Cancel' id=1117476 classe=TMDITaskButtom
-            Pane 'OK' id=593002 classe=TMDITaskButtom
-        Pane '' id=987660 classe=TMDIFormCaption
-          Pane '' id=791158 classe=TAdvGlowButton
-        Pane '' id=2559338 classe=TAdvOfficeStatusBar
-        Pane '' id=724024 classe=TPanel
-          Pane '' id=527474 classe=TPanel
-            Pane '' id=594618 classe=TDock97
-            Pane '' id=922316 classe=TDock97
-            Pane '' id=3084586 classe=TDock97
-            Pane '' id=592900 classe=TPanel
-              Pane '' id=526692 classe=TAdvOfficePager
-            Pane '' id=986666 classe=TPanel
-              Pane '' id=266660 classe=TPanel
-                Pane '' id=1641420 classe=TPanel
-                  Pane '' id=592918 classe=TPanel
-                    CheckBox 'Use lightweight copy for child file' id=1381012 classe=SMTCheckBox valor='0'
-                    CheckBox 'Use lightweight copy for file' id=1905162 classe=SMTCheckBox valor='0'
-                  Pane '' id=1509762 classe=TPanel
-                  Pane '' id=527438 classe=TPanel
-                    Edit '' id=1182794 classe=SMTEdit valor='H245212-501.CATProduct'
-                    Edit '' id=985924 classe=TVaultBEdit valor='C:\\Users\\RENABREU\\SmarTeam\\Work\\          '
-                      Button '' id=1182060 classe=TVaultBButton
-                Pane '' id=527374 classe=TPanel
-          Pane '' id=2167078 classe=TPanel
-            Pane '' id=657738 classe=TTree
-              ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
-                Button 'Column left' id=UpButton
-                Thumb 'Position' id=ScrollbarThumb
-                Button 'Page right' id=DownPageButton
-                Button 'Column right' id=DownButton
-12:19:40.290 | FOCO: Pane '' id=657738 (janela 'Copy File: CATIA Product')
-12:19:52.965 | JANELA NA FRENTE: '' (classe WindowsForms10.Window.8.app.0.5c39d4_r45_ad1, 5 controle(s))
-      Window '' id=FrmSplashMovie classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-        Pane '' id=tableLayoutPanel classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-          Text 'Checking file information.' id=lblStatus classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
-          Text 'Copy File' id=lblHeader classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
-          Pane '' id=stAnimation classe=WindowsForms10.SysAnimate32.app.0.5c39d4_r45_ad1
-12:19:53.958 | FOCO: Window '' id=FrmSplashMovie (janela 'Copy File: CATIA Product')
-12:20:02.955 | JANELA NA FRENTE (ja vista): 'CATIA V5'
-12:20:02.975 | FOCO: Window 'Loading in progress' id= (janela 'CATIA V5')
-12:20:07.704 | FOCO: Pane 'CATWindowsDrawingArea' id=1 (janela 'H245212-501 SJ_CATPRD-000092974 NC SPLINE, SIDEWALL ASSY (ReadOnly) ')
-12:20:12.412 | JANELA MENU ABERTO: 'Context' (classe #32768, 19 controle(s))
-      Menu 'Context' classe=#32768
-        MenuItem 'Center graph' id=215
-        MenuItem 'Reframe On' id=520
-        MenuItem 'Hide/Show' id=506
-        MenuItem 'Properties' id=507
-        MenuItem 'Open Sub-Tree' id=437
-        MenuItem 'Cut' id=529
-        MenuItem 'Copy' id=528
-        MenuItem 'Paste' id=347
-        MenuItem 'Paste Special...' id=348
-        MenuItem 'Delete' id=352
-        MenuItem 'SPLINE, SIDEWALL  [1.1] object'
-        MenuItem 'Show Profile Card' id=534
-        MenuItem 'Life Cycle'
-        MenuItem 'Replace with Selected Revision' id=539
-        MenuItem 'Impact Analysis' id=538
-        MenuItem 'Components'
-        MenuItem 'Representations'
-        MenuItem 'Selection Mode'
-12:20:12.870 | FOCO: MenuBar 'Application' id=MenuBar (janela 'CATIA V5')
-12:20:21.607 | JANELA NA FRENTE: 'File Selection' (classe #32770, 3 controle(s))
-      Window 'File Selection' classe=#32770
-        TitleBar ''
-          Button 'Close'
-12:20:22.021 | FOCO: Edit 'File name:' id=1148 (janela 'File Selection')
-12:20:26.422 | CAMPO 'CheckBox|PreviewButton|Preview pane': None -> '0'
-12:20:26.422 | CAMPO 'CheckBox||Open as read-only': None -> '0'
-12:20:26.422 | CAMPO 'ComboBox|1136|Files of type:': None -> 'All Files (*.*)'
-12:20:26.422 | CAMPO 'ComboBox|1148|File name:': None -> ''
-12:20:26.422 | CAMPO 'Edit|1148|File name:': None -> ''
-12:20:26.422 | CAMPO 'Edit|SearchEditBox|Search Box': None -> ''
-12:20:26.422 | CAMPO 'Edit|System.ItemNameDisplay|Name': None -> 'H245212-501.CATProduct'
-12:20:41.469 | JANELA NA FRENTE: 'Browse' (classe #32770, 17 controle(s))
-      Window 'Browse' classe=#32770
-        Button 'Cancel' id=-809261712 classe=Button
-        Button 'CATFmuDLNameDocEnv' id=215 classe=Button
-        Image 'Logical File System' id=520 classe=Static
-        Button 'CATFmuFolderDocEnv' id=506 classe=Button
-        Image 'File' id=507 classe=Static
-        Button 'DocSelBrowser' id=437 classe=Button
-        Image 'Catalog' id=529 classe=Static
-        Button 'FmuSessionDialog' id=528 classe=Button
-        Image 'Loaded document' id=347 classe=Static
-        Button 'SmarTeamDocSelector' id=348 classe=Button
-        Image 'SmarTeam' id=352 classe=Static
-        Button 'SmarTeamDocSelectorFind' id=534 classe=Button
-        Image 'SmarTeam Query' id=540 classe=Static
-        TitleBar ''
-          Button 'Context help'
-          Button 'Close'
-12:20:41.472 | FOCO: Button 'Cancel' id=-809261712 (janela 'Browse')
-12:20:53.819 | FOCO: Button 'SmarTeamDocSelector' id=348 (janela 'Browse')
-12:21:02.134 | JANELA NA FRENTE: 'lote_ciclopn - Excel' (classe XLMAIN, 349 controle(s))
-      Window 'lote_ciclopn - Excel' classe=XLMAIN
-        Pane 'DropShadowTop' classe=DropShadow
-        Pane '' classe=EXCEL2
-          ToolBar '' classe=MsoCommandBar
-            Pane 'Status Bar' classe=MsoWorkPane
-              Pane '' classe=NUIPane
-                Pane '' classe=NetUIHWNDElement
-                  StatusBar 'Status Bar' classe=NetUInetpane
-                    Text 'Status Message Select destination and press ENTER or choose Paste' classe=NetUISimpleButton
-                    Button 'Normal' classe=NetUIStickyButton
-                    Button 'Page Layout' classe=NetUIStickyButton
-                    Button 'Page Break Preview' classe=NetUIStickyButton
-                    Button 'Zoom Out' classe=NetUIRepeatButton
-                    Slider 'Zoom' classe=NetUISlider
-                      Button 'Zoom Out' classe=NetUIRepeatButton
-                      Thumb 'Position' classe=NetUIThumb
-                      Button 'Zoom In' classe=NetUIRepeatButton
-                    Button 'Zoom In' classe=NetUIRepeatButton
-                    Text 'Zoom 100%' classe=NetUISimpleButton
-                    Thumb 'Size box' classe=NetUIGrippie
-        Pane '' classe=EXCEL2
-          ToolBar '' classe=MsoCommandBar
-            Pane 'Ribbon' classe=MsoWorkPane
-              Pane '' classe=NUIPane
-                Pane '' classe=NetUIHWNDElement
-                  Pane 'Ribbon' classe=NetUInetpane
-                    ToolBar 'Quick Access Toolbar' classe=NetUIElement
-                      Button 'AutoSave' id=AutoSaveSwitch classe=NetUISwitch
-                      Button 'Save' id=FileSave classe=NetUIRibbonButton
-                      SplitButton 'Undo' id=Undo classe=NetUISplitButtonAnchor
-                        Button 'Undo' classe=NetUIRibbonButton
-                        MenuItem 'More Options' id=Undo_Dropdown classe=NetUIRibbonButton
-                      SplitButton 'Redo' id=Redo classe=NetUISplitButtonAnchor
-                        Button 'Redo' classe=NetUIRibbonButton
-                        MenuItem 'More Options' id=Redo_Dropdown classe=NetUIRibbonButton
-                      MenuItem 'Customize Quick Access Toolbar' classe=NetUIAnchor
-                    TitleBar '\u202alote_ciclopn\u202c  -  Reserved  -  Saved to this PC' classe=NetUIOfficeCaption
-                      MenuItem '\u202alote_ciclopn\u202c  -  Reserved  -  Saved to this PC' classe=NetUIAnchor
-                    MenuItem 'Type to search and use the up and down arrow keys to navigate' id=TellMeControlAnchor classe=NetUISearchBoxAnchor
-                      Edit 'Microsoft search' id=TellMeTextBoxAutomationId classe=NetUISearchBoxTextbox valor='Search'
-                    MenuItem 'RENAN MAGALHAES CAMPOS DE ABREU' id=MeControlWidget classe=NetUIAnchor
-                    Button 'Minimize' classe=NetUIAppFrameHelper
-                    Button 'Maximize' classe=NetUIAppFrameHelper
-                    Button 'Close' classe=NetUIAppFrameHelper
-                    Button 'File Tab' id=FileTabButton classe=NetUIRibbonTab
-                    Tab 'Ribbon Tabs' classe=NetUIPanViewer
-                      TabItem 'Home' id=TabHome classe=NetUIRibbonTab
-                      TabItem 'Insert' id=TabInsert classe=NetUIRibbonTab
-                      TabItem 'Draw' id=TabDrawInk classe=NetUIRibbonTab
-                      TabItem 'Page Layout' id=TabPageLayoutExcel classe=NetUIRibbonTab
-                      TabItem 'Formulas' id=TabFormulas classe=NetUIRibbonTab
-                      TabItem 'Data' id=TabData classe=NetUIRibbonTab
-                      TabItem 'Review' id=TabReview classe=NetUIRibbonTab
-                      TabItem 'View' id=TabView classe=NetUIRibbonTab
-                      TabItem 'Automate' id=TabAutomate classe=NetUIRibbonTab
-                      TabItem 'Developer' id=TabDeveloper classe=NetUIRibbonTab
-                      TabItem 'Help' id=HelpTab classe=NetUIRibbonTab
-                      TabItem 'SmarTeam BOM' classe=NetUIRibbonTab
-                      TabItem 'SMARTEAM' classe=NetUIRibbonTab
-                      Button 'Comments' classe=NetUIStickyButton
-                      MenuItem 'Share' classe=NetUIAnchor
-                    Pane 'Lower Ribbon' classe=NetUIPanViewer
-                      Group 'Home' classe=NetUIOrderedGroup
-                        Group 'Clipboard' classe=NetUIChunk
-                          SplitButton 'Paste' classe=NetUISplitButtonAnchor
-                            Button 'Paste' id=Paste classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=PasteMenu_Dropdown classe=NetUIRibbonButton
-                          Button 'Cut' id=Cut classe=NetUIRibbonButton
-                          SplitButton 'Copy' classe=NetUISplitButtonAnchor
-                            Button 'Copy' id=Copy classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=CopySplitButton_Dropdown classe=NetUIRibbonButton
-                          Button 'Format Painter' id=FormatPainter classe=NetUIRibbonButton
-                          Button 'Office Clipboard...' id=ShowClipboard classe=NetUISimpleButton
-                        Group 'Font' classe=NetUIChunk
-                          ComboBox 'Font' id=Font classe=NetUIComboboxAnchor valor='Calibri'
-                            Edit 'Font' classe=NetUITextbox valor='Calibri'
-                            Button 'Open' classe=NetUIStickyButton
-                          ComboBox 'Font Size' id=FontSize classe=NetUIComboboxAnchor valor='11'
-                            Edit 'Font Size' classe=NetUITextbox valor='11'
-                            Button 'Open' classe=NetUIStickyButton
-                          Button 'Increase Font Size' id=FontSizeIncrease classe=NetUIRibbonButton
-                          Button 'Decrease Font Size' id=FontSizeDecrease classe=NetUIRibbonButton
-                          Button 'Bold' id=Bold classe=NetUIRibbonButton
-                          Button 'Italic' id=Italic classe=NetUIRibbonButton
-                          SplitButton 'Underline' classe=NetUISplitButtonAnchor
-                            Button 'Underline' id=Underline classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=UnderlineGallery_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Borders' classe=NetUISplitButtonAnchor
-                            Button 'Bottom Border' id=BorderBottomNoToggle classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=BordersGallery_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Fill Color' id=CellFillColorPicker classe=NetUISplitButtonAnchor
-                            Button 'Fill Color RGB(255, 255, 0)' classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=CellFillColorPicker_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Font Color' id=FontColorPicker classe=NetUISplitButtonAnchor
-                            Button 'Font Color RGB(255, 0, 0)' classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=FontColorPicker_Dropdown classe=NetUIRibbonButton
-                          Button 'Format Cell Font' id=FormatCellsFontDialog classe=NetUISimpleButton
-                        Group 'Alignment' classe=NetUIChunk
-                          Button 'Top Align' id=AlignTopExcel classe=NetUIRibbonButton
-                          Button 'Middle Align' id=AlignMiddleExcel classe=NetUIRibbonButton
-                          Button 'Bottom Align' id=AlignBottomExcel classe=NetUIRibbonButton
-                          MenuItem 'Orientation' id=OrientationMenu classe=NetUIAnchor
-                          Button 'Align Left' id=AlignLeft classe=NetUIRibbonButton
-                          Button 'Center' id=AlignCenter classe=NetUIRibbonButton
-                          Button 'Align Right' id=AlignRight classe=NetUIRibbonButton
-                          Button 'Decrease Indent' id=IndentDecreaseExcel classe=NetUIRibbonButton
-                          Button 'Increase Indent' id=IndentIncreaseExcel classe=NetUIRibbonButton
-                          Button 'Wrap Text' id=WrapText classe=NetUIRibbonButton
-                          SplitButton 'Merge & Center' classe=NetUISplitButtonAnchor
-                            Button 'Merge & Center' id=MergeCenter classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=MergeCenterMenu_Dropdown classe=NetUIRibbonButton
-                          Button 'Format Cell Alignment' id=CellAlignmentOptions classe=NetUISimpleButton
-                        Group 'Number' classe=NetUIChunk
-                          ComboBox 'Number Format' id=NumberFormatGallery classe=NetUIComboboxAnchor valor='General'
-                            Edit 'Number Format' classe=NetUITextbox valor='General'
-                            Button 'Open' classe=NetUIStickyButton
-                          SplitButton 'Accounting Number Format' classe=NetUISplitButtonAnchor
-                            Button 'Accounting Number Format' id=AccountingFormat classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=AccountingFormatMenu_Dropdown classe=NetUIRibbonButton
-                          Button 'Percent Style' id=PercentStyle classe=NetUIRibbonButton
-                          Button 'Comma Style' id=CommaStyle classe=NetUIRibbonButton
-                          Button 'Increase Decimal' id=DecimalsIncrease classe=NetUIRibbonButton
-                          Button 'Decrease Decimal' id=DecimalsDecrease classe=NetUIRibbonButton
-                          Button 'Format Cell Number' id=FormatCellsNumberDialog classe=NetUISimpleButton
-                        Group 'Styles' classe=NetUIChunk
-                          MenuItem 'Conditional Formatting' id=ConditionalFormattingMenu classe=NetUIAnchor
-                          MenuItem 'Format as Table' id=FormatAsTableGallery classe=NetUIAnchor
-                          MenuItem 'Cell Styles' id=CellStylesGallery classe=NetUIAnchor
-                        Group 'Cells' classe=NetUIChunk
-                          SplitButton 'Insert' classe=NetUISplitButtonAnchor
-                            Button 'Insert Cells' id=CellsInsertSmart classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=InsertCellstMenu_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Delete' classe=NetUISplitButtonAnchor
-                            Button 'Delete Cells...' id=CellsDeleteSmart classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=TableDeleteRowsAndColumnsMenu_Dropdown classe=NetUIRibbonButton
-                          MenuItem 'Format' id=FormatCellsMenu classe=NetUIAnchor
-                        Group 'Editing' classe=NetUIChunk
-                          MenuItem 'Editing' classe=NetUIAnchor
-                        Group 'Sensitivity' classe=NetUIChunk
-                          MenuItem 'Sensitivity' id=ClassifyLabelProtect classe=NetUIAnchor
-                        Group 'Add-ins' classe=NetUIChunk
-                          Button 'Add‑ins' id=OfficeExtensionsShowAddinFlyout classe=NetUIRibbonButton
-                    MenuItem 'Ribbon Display Options' classe=NetUIAnchor
-                    Group '' classe=NetUIElement
-                      Group '' classe=NetUIElement
-                        Button 'Copilot Chat' id=DAB_In_Ribbon_Button_Root classe=NetUIElement
-                          Text 'Copilot' classe=NetUILabel
-        Pane '' classe=EXCEL;
-          ComboBox 'Name Box' id=13 classe=ComboBox valor=''
-            Edit 'Name Box' id=1001 classe=Edit valor=''
-            Button 'Open' id=DropDown
-        Edit 'Formula Bar' id=FormulaBar classe=XLFormulaBarEditor valor='H245212-11'
-        Pane '' classe=XLDESK
-          Pane 'Horizontal' id=3 classe=NUIScrollbar
-            Pane '' classe=NetUIHWNDElement
-              ScrollBar '' classe=NetUIScrollBar
-                Button 'Column left' classe=NetUIRepeatButton
-                Button 'Page left' classe=NetUIRepeatButton
-                Thumb '' classe=NetUIThumb
-                Button 'Page right' classe=NetUIRepeatButton
-                Button 'Column right' classe=NetUIRepeatButton
-          Pane '' id=7 classe=XLCTL
-          Pane 'Vertical' id=2 classe=NUIScrollbar
-            Pane '' classe=NetUIHWNDElement
-              ScrollBar '' classe=NetUIScrollBar
-                Button 'Line up' classe=NetUIRepeatButton
-                Button 'Page up' classe=NetUIRepeatButton
-                Thumb '' classe=NetUIThumb
-                Button 'Page down' classe=NetUIRepeatButton
-                Button 'Line down' classe=NetUIRepeatButton
-          Pane 'lote_ciclopn' id=lote_ciclopn.xlsx classe=ExcelGrid
-            Tab 'lote_ciclopn' id=lote_ciclopn.xlsx classe=ExcelBookTabControl
-              Button 'Scroll Left' id=SheetTab
-              Button 'Scroll Right' id=SheetTab
-              Button 'Add Sheet' id=SheetTab
-              TabItem 'LOTE' id=SheetTab
-              TabItem 'COMO PREENCHER' id=SheetTab
-            Pane 'Sheet LOTE' id=LOTE
-              DataGrid 'Top Pane' id=Grid classe=XLSpreadsheetSplitGrid
-                HeaderItem 'Select All' classe=XLSelectAllHeader
-                DataItem 'A' classe=XLGridColumnHeader
-                DataItem 'B' classe=XLGridColumnHeader
-                DataItem 'C' classe=XLGridColumnHeader
-                DataItem 'D' classe=XLGridColumnHeader
-                DataItem 'E' classe=XLGridColumnHeader
-                DataItem 'F' classe=XLGridColumnHeader
-                DataItem 'G' classe=XLGridColumnHeader
-                DataItem '1' classe=XLGridRowHeader
-                DataItem 'A1' id=A1 classe=XLSpreadsheetCell
-                DataItem 'B1' id=B1 classe=XLSpreadsheetCell
-                DataItem 'C1' id=C1 classe=XLSpreadsheetCell
-                DataItem 'D1' id=D1 classe=XLSpreadsheetCell
-                DataItem 'E1' id=E1 classe=XLSpreadsheetCell
-                DataItem 'F1' id=F1 classe=XLSpreadsheetCell
-                DataItem 'G1' id=G1 classe=XLSpreadsheetCell
-              DataGrid 'Bottom Pane' id=Grid classe=XLSpreadsheetSplitGrid
-                DataItem '2' classe=XLGridRowHeader
-                DataItem 'A2' id=A2 classe=XLSpreadsheetCell
-                DataItem 'B2' id=B2 classe=XLSpreadsheetCell
-                DataItem 'C2' id=C2 classe=XLSpreadsheetCell
-                DataItem 'D2' id=D2 classe=XLSpreadsheetCell
-                DataItem 'E2' id=E2 classe=XLSpreadsheetCell
-                DataItem 'F2' id=F2 classe=XLSpreadsheetCell
-                DataItem 'G2' id=G2 classe=XLSpreadsheetCell
-                DataItem '3' classe=XLGridRowHeader
-                DataItem 'A3' id=A3 classe=XLSpreadsheetCell
-                DataItem 'B3' id=B3 classe=XLSpreadsheetCell
-                DataItem 'C3' id=C3 classe=XLSpreadsheetCell
-                DataItem 'D3' id=D3 classe=XLSpreadsheetCell
-                DataItem 'E3' id=E3 classe=XLSpreadsheetCell
-                DataItem 'F3' id=F3 classe=XLSpreadsheetCell
-                DataItem 'G3' id=G3 classe=XLSpreadsheetCell
-                DataItem '4' classe=XLGridRowHeader
-                DataItem 'A4' id=A4 classe=XLSpreadsheetCell
-                DataItem 'B4' id=B4 classe=XLSpreadsheetCell
-                DataItem 'C4' id=C4 classe=XLSpreadsheetCell
-                DataItem 'D4' id=D4 classe=XLSpreadsheetCell
-                DataItem 'E4' id=E4 classe=XLSpreadsheetCell
-                DataItem 'F4' id=F4 classe=XLSpreadsheetCell
-                DataItem 'G4' id=G4 classe=XLSpreadsheetCell
-                DataItem '5' classe=XLGridRowHeader
-                DataItem 'A5' id=A5 classe=XLSpreadsheetCell
-                DataItem 'B5' id=B5 classe=XLSpreadsheetCell
-                DataItem 'C5' id=C5 classe=XLSpreadsheetCell
-                DataItem 'D5' id=D5 classe=XLSpreadsheetCell
-                DataItem 'E5' id=E5 classe=XLSpreadsheetCell
-                DataItem 'F5' id=F5 classe=XLSpreadsheetCell
-                DataItem 'G5' id=G5 classe=XLSpreadsheetCell
-                DataItem '6' classe=XLGridRowHeader
-                DataItem 'A6' id=A6 classe=XLSpreadsheetCell
-                DataItem 'B6' id=B6 classe=XLSpreadsheetCell
-                DataItem 'C6' id=C6 classe=XLSpreadsheetCell
-                DataItem 'D6' id=D6 classe=XLSpreadsheetCell
-                DataItem 'E6' id=E6 classe=XLSpreadsheetCell
-                DataItem 'F6' id=F6 classe=XLSpreadsheetCell
-                DataItem 'G6' id=G6 classe=XLSpreadsheetCell
-                DataItem '7' classe=XLGridRowHeader
-                DataItem 'A7' id=A7 classe=XLSpreadsheetCell
-                DataItem 'B7' id=B7 classe=XLSpreadsheetCell
-                DataItem 'C7' id=C7 classe=XLSpreadsheetCell
-                DataItem 'D7' id=D7 classe=XLSpreadsheetCell
-                DataItem 'E7' id=E7 classe=XLSpreadsheetCell
-                DataItem 'F7' id=F7 classe=XLSpreadsheetCell
-                DataItem 'G7' id=G7 classe=XLSpreadsheetCell
-                DataItem '8' classe=XLGridRowHeader
-                DataItem 'A8' id=A8 classe=XLSpreadsheetCell
-                DataItem 'B8' id=B8 classe=XLSpreadsheetCell
-                DataItem 'C8' id=C8 classe=XLSpreadsheetCell
-                DataItem 'D8' id=D8 classe=XLSpreadsheetCell
-                DataItem 'E8' id=E8 classe=XLSpreadsheetCell
-                DataItem 'F8' id=F8 classe=XLSpreadsheetCell
-                DataItem 'G8' id=G8 classe=XLSpreadsheetCell
-                DataItem '9' classe=XLGridRowHeader
-                DataItem 'A9' id=A9 classe=XLSpreadsheetCell
-                DataItem 'B9' id=B9 classe=XLSpreadsheetCell
-                DataItem 'C9' id=C9 classe=XLSpreadsheetCell
-                DataItem 'D9' id=D9 classe=XLSpreadsheetCell
-                DataItem 'E9' id=E9 classe=XLSpreadsheetCell
-                DataItem 'F9' id=F9 classe=XLSpreadsheetCell
-                DataItem 'G9' id=G9 classe=XLSpreadsheetCell
-                DataItem '10' classe=XLGridRowHeader
-                DataItem 'A10' id=A10 classe=XLSpreadsheetCell
-                DataItem 'B10' id=B10 classe=XLSpreadsheetCell
-                DataItem 'C10' id=C10 classe=XLSpreadsheetCell
-                DataItem 'D10' id=D10 classe=XLSpreadsheetCell
-                DataItem 'E10' id=E10 classe=XLSpreadsheetCell
-                DataItem 'F10' id=F10 classe=XLSpreadsheetCell
-                DataItem 'G10' id=G10 classe=XLSpreadsheetCell
-                DataItem '11' classe=XLGridRowHeader
-                DataItem 'A11' id=A11 classe=XLSpreadsheetCell
-                DataItem 'B11' id=B11 classe=XLSpreadsheetCell
-                DataItem 'C11' id=C11 classe=XLSpreadsheetCell
-                DataItem 'D11' id=D11 classe=XLSpreadsheetCell
-                DataItem 'E11' id=E11 classe=XLSpreadsheetCell
-                DataItem 'F11' id=F11 classe=XLSpreadsheetCell
-                DataItem 'G11' id=G11 classe=XLSpreadsheetCell
-                DataItem '12' classe=XLGridRowHeader
-                DataItem 'A12' id=A12 classe=XLSpreadsheetCell
-                DataItem 'B12' id=B12 classe=XLSpreadsheetCell
-                DataItem 'C12' id=C12 classe=XLSpreadsheetCell
-                DataItem 'D12' id=D12 classe=XLSpreadsheetCell
-                DataItem 'E12' id=E12 classe=XLSpreadsheetCell
-                DataItem 'F12' id=F12 classe=XLSpreadsheetCell
-                DataItem 'G12' id=G12 classe=XLSpreadsheetCell
-                DataItem '13' classe=XLGridRowHeader
-                DataItem 'A13' id=A13 classe=XLSpreadsheetCell
-                DataItem 'B13' id=B13 classe=XLSpreadsheetCell
-                DataItem 'C13' id=C13 classe=XLSpreadsheetCell
-                DataItem 'D13' id=D13 classe=XLSpreadsheetCell
-                DataItem 'E13' id=E13 classe=XLSpreadsheetCell
-                DataItem 'F13' id=F13 classe=XLSpreadsheetCell
-                DataItem 'G13' id=G13 classe=XLSpreadsheetCell
-                DataItem '14' classe=XLGridRowHeader
-                DataItem 'A14' id=A14 classe=XLSpreadsheetCell
-                DataItem 'B14' id=B14 classe=XLSpreadsheetCell
-                DataItem 'C14' id=C14 classe=XLSpreadsheetCell
-                DataItem 'D14' id=D14 classe=XLSpreadsheetCell
-                DataItem 'E14' id=E14 classe=XLSpreadsheetCell
-                DataItem 'F14' id=F14 classe=XLSpreadsheetCell
-                DataItem 'G14' id=G14 classe=XLSpreadsheetCell
-                DataItem '15' classe=XLGridRowHeader
-                DataItem 'A15' id=A15 classe=XLSpreadsheetCell
-                DataItem 'B15' id=B15 classe=XLSpreadsheetCell
-                DataItem 'C15' id=C15 classe=XLSpreadsheetCell
-                DataItem 'D15' id=D15 classe=XLSpreadsheetCell
-                DataItem 'E15' id=E15 classe=XLSpreadsheetCell
-                DataItem 'F15' id=F15 classe=XLSpreadsheetCell
-                DataItem 'G15' id=G15 classe=XLSpreadsheetCell
-                DataItem '16' classe=XLGridRowHeader
-                DataItem 'A16' id=A16 classe=XLSpreadsheetCell
-                DataItem 'B16' id=B16 classe=XLSpreadsheetCell
-                DataItem 'C16' id=C16 classe=XLSpreadsheetCell
-                DataItem 'D16' id=D16 classe=XLSpreadsheetCell
-                DataItem 'E16' id=E16 classe=XLSpreadsheetCell
-                DataItem 'F16' id=F16 classe=XLSpreadsheetCell
-                DataItem 'G16' id=G16 classe=XLSpreadsheetCell
-                DataItem '17' classe=XLGridRowHeader
-                DataItem 'A17' id=A17 classe=XLSpreadsheetCell
-                DataItem 'B17' id=B17 classe=XLSpreadsheetCell
-                DataItem 'C17' id=C17 classe=XLSpreadsheetCell
-                DataItem 'D17' id=D17 classe=XLSpreadsheetCell
-                DataItem 'E17' id=E17 classe=XLSpreadsheetCell
-                DataItem 'F17' id=F17 classe=XLSpreadsheetCell
-                DataItem 'G17' id=G17 classe=XLSpreadsheetCell
-                DataItem '18' classe=XLGridRowHeader
-                DataItem 'A18' id=A18 classe=XLSpreadsheetCell
-                DataItem 'B18' id=B18 classe=XLSpreadsheetCell
-                DataItem 'C18' id=C18 classe=XLSpreadsheetCell
-                DataItem 'D18' id=D18 classe=XLSpreadsheetCell
-                DataItem 'E18' id=E18 classe=XLSpreadsheetCell
-                DataItem 'F18' id=F18 classe=XLSpreadsheetCell
-                DataItem 'G18' id=G18 classe=XLSpreadsheetCell
-                DataItem '19' classe=XLGridRowHeader
-                DataItem 'A19' id=A19 classe=XLSpreadsheetCell
-                DataItem 'B19' id=B19 classe=XLSpreadsheetCell
-                DataItem 'C19' id=C19 classe=XLSpreadsheetCell
-                DataItem 'D19' id=D19 classe=XLSpreadsheetCell
-                DataItem 'E19' id=E19 classe=XLSpreadsheetCell
-                DataItem 'F19' id=F19 classe=XLSpreadsheetCell
-                DataItem 'G19' id=G19 classe=XLSpreadsheetCell
-            Pane 'Sheet COMO PREENCHER' id=COMO PREENCHER
-        TitleBar ''
-          MenuBar 'System' id=MenuBar
-            MenuItem 'System'
-          Button 'Minimize'
-          Button 'Maximize'
-          Button 'Close'
-        MenuBar 'Worksheet Menu Bar'
-          ComboBox 'Ask a Question' valor=''
-12:21:02.152 | FOCO: DataItem 'E2' id=E2 (janela 'lote_ciclopn - Excel - Reserved')
-12:21:06.644 | JANELA NA FRENTE: 'Embedded Thumbnail Generator Window' (classe WindowsForms10.Window.8.app.0.141b42a_r17_ad1, 3 controle(s))
-      Window 'Embedded Thumbnail Generator Window' id=ThumbnailGeneratorForm classe=WindowsForms10.Window.8.app.0.141b42a_r17_ad1
-        Pane '' id=wbEdrawing classe=WindowsForms10.Window.8.app.0.141b42a_r17_ad1
-          Pane '' classe=Shell Embedding
-12:21:06.652 | FOCO: Pane '' id= (janela 'Embedded Thumbnail Generator Window')
-12:21:13.885 | JANELA NA FRENTE: 'Search Editor' (classe TfrmSearchEditor, 22 controle(s))
-      Pane 'Search Editor' classe=TfrmSearchEditor
-        Pane '' id=70644 classe=TMDIFormCaption
-          Pane '' id=136194 classe=TAdvGlowButton
-        Pane 'Help' id=70640 classe=TAdvGlowButton
-        Pane 'Close' id=70638 classe=TAdvGlowButton
-        Pane 'Delete' id=70636 classe=TAdvGlowButton
-        Pane 'Modify' id=70634 classe=TAdvGlowButton
-        Pane 'Add...' id=70632 classe=TAdvGlowButton
-        Pane 'Run' id=70630 classe=TAdvGlowButton
-        Pane 'Group Editor' id=70628 classe=TAdvGlowButton
-        Pane 'Assign to Groups' id=70626 classe=TAdvGlowButton
-        CheckBox 'Default Group' id=70656 classe=SMTCheckBox valor='0'
-        ComboBox '' id=136186 classe=SMTComboBox valor='All queries'
-          Edit '' id=1001 classe=Edit valor='All queries'
-          Button 'Open' id=DropDown
-        Pane '' id=70654 classe=TTDMGrid
-          ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
-            Button 'Column left' id=UpButton
-            Thumb 'Position' id=ScrollbarThumb
-            Button 'Page right' id=DownPageButton
-            Button 'Column right' id=DownButton
-        Pane 'shaderBottom' id=70652 classe=TShader
-12:21:13.897 | FOCO: Pane '' id=70654 (janela 'CATIA V5')
-12:21:37.536 | JANELA NA FRENTE: 'Search by Attribute - All Documents' (classe TfrmSearchDetails, 44 controle(s))
-      Window 'Search by Attribute - All Documents' classe=TfrmSearchDetails
-        Pane '' id=201762 classe=TMDIFormCaption
-          Pane '' id=136262 classe=TAdvGlowButton
-          Pane '' id=136264 classe=TAdvGlowButton
-          Pane '' id=136266 classe=TAdvGlowButton
-        Pane '' id=201756 classe=TPanel
-          Pane 'Help' id=70724 classe=TAdvGlowButton
-          Pane 'Clear' id=70722 classe=TAdvGlowButton
-          Pane 'Attributes...' id=70720 classe=TAdvGlowButton
-          Pane 'Save As' id=70718 classe=TAdvGlowButton
-          Pane 'Run' id=70716 classe=TAdvGlowButton
-          Pane 'Close' id=136246 classe=TAdvGlowButton
-          Pane 'Save' id=136248 classe=TAdvGlowButton
-        Pane '' id=201774 classe=TPanel
-          Pane '' id=201754 classe=TAdvOfficeTabSet
-          Pane '' id=201748 classe=TPanel
-            Pane '' id=201750 classe=TPanel
-              Pane '' id=201752 classe=SMTScrollBox
-                ComboBox '' id=70750 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                ComboBox '' id=70744 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                CheckBox 'Zodiac Intellectual Property' id=70764 classe=SMTCheckBox valor='0'
-                Edit '' id=70762 classe=TNewMaskEdit valor=''
-                ComboBox '' id=70738 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                Edit '' id=70760 classe=TNewMaskEdit valor=''
-                ComboBox '' id=70732 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                Edit '' id=70758 classe=TNewMaskEdit valor=''
-                Edit '' id=70756 classe=TNewMaskEdit valor=''
-          Pane '' id=136236 classe=TPanel
-            CheckBox 'Make search public to all users' id=201786 classe=SMTCheckBox valor='0'
-            CheckBox 'Retrieve only last public revisions' id=136210 classe=SMTCheckBox valor='1'
-            CheckBox 'Match case' id=136224 classe=SMTCheckBox valor='0'
-            Pane '' id=136234 classe=TClassTree
-              Pane '' id=136230 classe=TElTreeView
-                Button 'FNextFocusCatcher' id=136222 classe=TButton
-                Button 'FPrevFocusCatcher' id=136208 classe=TButton
-        Pane 'shaderBottom' id=201776 classe=TShader
-12:21:37.561 | FOCO: Edit '' id=70758 (janela 'Search by Attribute - All Documents')
-12:21:42.525 | CAMPO 'Edit|70758|': '' -> 'H245212-11'
-12:22:21.883 | JANELA NA FRENTE (ja vista): 'CATIA V5'
-12:22:21.893 | FOCO: Pane '' id=135988 (janela 'Replace a Component')
-12:22:25.615 | JANELA NA FRENTE: 'Replace a Component' (classe TfrmOpenDialog, 33 controle(s))
-      Window 'Replace a Component' classe=TfrmOpenDialog
-        Pane '' id=136022 classe=TMDIFormCaption
-          Pane '' id=136140 classe=TAdvGlowButton
-        Pane '' id=135970 classe=TAdvPanel
-          Pane '' id=135960 classe=TAdvPanel
-            Pane 'Show Profile Card' id=136080 classe=TAdvGlowButton
-            Pane 'Options' id=201600 classe=TAdvGlowButton
-            Pane 'Find Object' id=201598 classe=TAdvGlowButton
-            Pane 'Back' id=201596 classe=TAdvGlowButton
-          ComboBox '' id=5772116 classe=TdxImageComboBox valor='  CATIA Drawing'
-            Text ''
-            Button 'Open' id=DropDown
-          CheckBox 'Retrieve only last public revisions' id=529350 classe=SMTCheckBox valor='0'
-        CheckBox 'Use Light Weight Mode' id=529152 classe=SMTCheckBox valor='0'
-        CheckBox 'Preview' id=136128 classe=SMTCheckBox valor='1'
-        Pane 'Preview' id=136004 classe=TGroupBox
-          Pane 'TDMViewer' id=135954 classe=TTDMViewer
-            Pane '' id=136002 classe=TDock97
-            Pane '' id=135996 classe=TDock97
-            Pane '' id=135952 classe=TPanel
-              Pane '' id=2036704 classe=TPanel
-        Pane '' id=136114 classe=TPanel
-          Pane '' id=136116 classe=TElToolBar
-        Pane 'Cancel' id=136076 classe=TAdvGlowButton
-        Pane '' id=135986 classe=SMTGroupBox
-          Pane '' id=135988 classe=TTDMGrid
-            ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
-              Button 'Column left' id=UpButton
-              Thumb 'Position' id=ScrollbarThumb
-              Button 'Page right' id=DownPageButton
-              Button 'Column right' id=DownButton
-        Pane 'Ok' id=136074 classe=TAdvGlowButton
-        Pane 'shaderBottom' id=267154 classe=TShader
-12:22:38.179 | JANELA NA FRENTE: '' (classe WindowsForms10.Window.8.app.0.5c39d4_r45_ad1, 5 controle(s))
-      Window '' id=FrmSplashMovie classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-        Pane '' id=tableLayoutPanel classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-          Text 'Checking file information.' id=lblStatus classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
-          Text 'Copy File' id=lblHeader classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
-          Pane '' id=stAnimation classe=WindowsForms10.SysAnimate32.app.0.5c39d4_r45_ad1
-12:22:38.195 | FOCO: Window '' id=FrmSplashMovie (janela '')
-12:22:43.863 | JANELA NA FRENTE: 'Impacts On Replace' (classe #32770, 18 controle(s))
-      Window 'Impacts On Replace' classe=#32770
-        Button 'OK' id=-1094221088 classe=Button
-        Button 'Cancel' id=-1094223008 classe=Button
-        Pane 'Frame1' id=541 classe=CATDlgFrame [ l_CATDlgMfcFrame ]
-          List '' id=535 classe=SysListView32
-            Header 'Header Control' id=Header classe=SysHeader32
-              HeaderItem 'Type' id=HeaderItem 0
-              HeaderItem 'Name' id=HeaderItem 1
-              HeaderItem 'Source' id=HeaderItem 2
-          Image 'These elements are going to be impacted by the replace command. Do you want to continue ?' id=539 classe=Static
-        Pane 'Frame2' id=538 classe=CATDlgFrame [ l_CATDlgMfcFrame ]
-          Image 'Do you want to replace all the instances of the selected element ?' id=546 classe=Static
-          Button 'Yes' id=547 classe=Button
-          Button 'No' id=548 classe=Button
-        TitleBar ''
-          Button 'Minimize'
-          Button 'Maximize'
-          Button 'Close'
-12:22:43.867 | FOCO: Button 'OK' id=-1094221088 (janela 'Impacts On Replace')
-12:22:52.617 | JANELA NA FRENTE (ja vista): 'CATIA V5'
-12:22:52.625 | FOCO: Pane 'CATWindowsDrawingArea' id=1 (janela 'H245212-501 SJ_CATPRD-000092974 NC SPLINE, SIDEWALL ASSY (ReadOnly) ')
-12:23:00.608 | FOCO: MenuItem 'SmarTeam' id= (janela 'CATIA V5')
-12:23:08.848 | FOCO: Button 'OK' id=1 (janela 'Save')
-12:23:13.385 | JANELA NA FRENTE: 'Save' (classe #32770, 7 controle(s))
-      Window 'Save' classe=#32770
-        Button 'OK' id=1 classe=Button
-        Button 'Cancel' id=2 classe=Button
-        Image '' id=20 classe=Static
-        Text 'The following document(s) have been modified but are in read-only mode: \nH245212-501 SJ_CATPRD-000092974 NC SPLINE, SIDEWALL ASSY\n\nIt is strongly recommended to solve this problem before saving the assembly.\nDo you want to proceed anyway?' id=65535 classe=Static
-        TitleBar ''
-          Button 'Close'
-12:23:21.990 | JANELA NA FRENTE: 'Configuration Manager' (classe TfrmSaveAsDialog, 28 controle(s))
-      Pane 'Configuration Manager' classe=TfrmSaveAsDialog
-        Pane '' id=267186 classe=TMDIFormCaption
-          Pane '' id=267158 classe=TAdvGlowButton
-        Edit '' id=201620 classe=SMTEdit valor='HB_CONFIG-000431 195-E2'
-        Pane '' id=267140 classe=TTreeComboBox
-          Edit '' id=201530 classe=TTreeComboBoxEdit valor='Projects Tree'
-          Pane '' id=267128 classe=TTreeComboBoxButton
-        CheckBox 'Create/Update BOM' id=267190 classe=SMTCheckBox valor='0'
-        CheckBox 'Propagate Security' id=267148 classe=SMTCheckBox valor='0'
-        CheckBox 'Secured By' id=267184 classe=SMTCheckBox valor='0'
-        CheckBox 'Add to Desktop' id=332714 classe=SMTCheckBox valor='0'
-        Edit '' id=267160 classe=SMTEdit valor=''
-        CheckBox 'Link to Project' id=267020 classe=SMTCheckBox valor='1'
-        Pane 'Options...' id=267082 classe=TAdvGlowButton
-        ComboBox '' id=332724 classe=SMTComboBox valor='CATIA Product'
-          Text ''
-          Button 'Open' id=DropDown
-        Pane '' id=332686 classe=TTree
-        Pane 'Help' id=398246 classe=TAdvGlowButton
-        Pane 'Cancel' id=463762 classe=TAdvGlowButton
-        Pane 'Save' id=332558 classe=TAdvGlowButton
-        Pane '' id=463714 classe=TAdvGlowButton
-        Pane 'Select Projects' id=398136 classe=TAdvGlowButton
-        Pane '' id=398268 classe=TAdvGlowButton
-        Pane '' id=1250136 classe=TAdvGlowButton
-        Pane 'Find Parent' id=463660 classe=TAdvGlowButton
-        Pane '' id=398086 classe=TAdvGlowButton
-        Pane 'shaderBottom' id=332594 classe=TShader
-12:23:21.998 | FOCO: Pane '' id=332686 (janela 'CATIA V5')
-12:23:30.637 | JANELA NA FRENTE: 'lote_ciclopn - Excel - Reserved' (classe XLMAIN, 349 controle(s))
-      Window 'lote_ciclopn - Excel - Reserved' classe=XLMAIN
-        Pane 'DropShadowTop' classe=DropShadow
-        Pane '' classe=EXCEL2
-          ToolBar '' classe=MsoCommandBar
-            Pane 'Status Bar' classe=MsoWorkPane
-              Pane '' classe=NUIPane
-                Pane '' classe=NetUIHWNDElement
-                  StatusBar 'Status Bar' classe=NetUInetpane
-                    Text 'Status Message Select destination and press ENTER or choose Paste' classe=NetUISimpleButton
-                    Button 'Normal' classe=NetUIStickyButton
-                    Button 'Page Layout' classe=NetUIStickyButton
-                    Button 'Page Break Preview' classe=NetUIStickyButton
-                    Button 'Zoom Out' classe=NetUIRepeatButton
-                    Slider 'Zoom' classe=NetUISlider
-                      Button 'Zoom Out' classe=NetUIRepeatButton
-                      Thumb 'Position' classe=NetUIThumb
-                      Button 'Zoom In' classe=NetUIRepeatButton
-                    Button 'Zoom In' classe=NetUIRepeatButton
-                    Text 'Zoom 100%' classe=NetUISimpleButton
-                    Thumb 'Size box' classe=NetUIGrippie
-        Pane '' classe=EXCEL2
-          ToolBar '' classe=MsoCommandBar
-            Pane 'Ribbon' classe=MsoWorkPane
-              Pane '' classe=NUIPane
-                Pane '' classe=NetUIHWNDElement
-                  Pane 'Ribbon' classe=NetUInetpane
-                    ToolBar 'Quick Access Toolbar' classe=NetUIElement
-                      Button 'AutoSave' id=AutoSaveSwitch classe=NetUISwitch
-                      Button 'Save' id=FileSave classe=NetUIRibbonButton
-                      SplitButton 'Undo' id=Undo classe=NetUISplitButtonAnchor
-                        Button 'Undo' classe=NetUIRibbonButton
-                        MenuItem 'More Options' id=Undo_Dropdown classe=NetUIRibbonButton
-                      SplitButton 'Redo' id=Redo classe=NetUISplitButtonAnchor
-                        Button 'Redo' classe=NetUIRibbonButton
-                        MenuItem 'More Options' id=Redo_Dropdown classe=NetUIRibbonButton
-                      MenuItem 'Customize Quick Access Toolbar' classe=NetUIAnchor
-                    TitleBar '\u202alote_ciclopn\u202c  -  Reserved  -  Saved to this PC' classe=NetUIOfficeCaption
-                      MenuItem '\u202alote_ciclopn\u202c  -  Reserved  -  Saved to this PC' classe=NetUIAnchor
-                    MenuItem 'Type to search and use the up and down arrow keys to navigate' id=TellMeControlAnchor classe=NetUISearchBoxAnchor
-                      Edit 'Microsoft search' id=TellMeTextBoxAutomationId classe=NetUISearchBoxTextbox valor='Search'
-                    MenuItem 'RENAN MAGALHAES CAMPOS DE ABREU' id=MeControlWidget classe=NetUIAnchor
-                    Button 'Minimize' classe=NetUIAppFrameHelper
-                    Button 'Maximize' classe=NetUIAppFrameHelper
-                    Button 'Close' classe=NetUIAppFrameHelper
-                    Button 'File Tab' id=FileTabButton classe=NetUIRibbonTab
-                    Tab 'Ribbon Tabs' classe=NetUIPanViewer
-                      TabItem 'Home' id=TabHome classe=NetUIRibbonTab
-                      TabItem 'Insert' id=TabInsert classe=NetUIRibbonTab
-                      TabItem 'Draw' id=TabDrawInk classe=NetUIRibbonTab
-                      TabItem 'Page Layout' id=TabPageLayoutExcel classe=NetUIRibbonTab
-                      TabItem 'Formulas' id=TabFormulas classe=NetUIRibbonTab
-                      TabItem 'Data' id=TabData classe=NetUIRibbonTab
-                      TabItem 'Review' id=TabReview classe=NetUIRibbonTab
-                      TabItem 'View' id=TabView classe=NetUIRibbonTab
-                      TabItem 'Automate' id=TabAutomate classe=NetUIRibbonTab
-                      TabItem 'Developer' id=TabDeveloper classe=NetUIRibbonTab
-                      TabItem 'Help' id=HelpTab classe=NetUIRibbonTab
-                      TabItem 'SmarTeam BOM' classe=NetUIRibbonTab
-                      TabItem 'SMARTEAM' classe=NetUIRibbonTab
-                      Button 'Comments' classe=NetUIStickyButton
-                      MenuItem 'Share' classe=NetUIAnchor
-                    Pane 'Lower Ribbon' classe=NetUIPanViewer
-                      Group 'Home' classe=NetUIOrderedGroup
-                        Group 'Clipboard' classe=NetUIChunk
-                          SplitButton 'Paste' classe=NetUISplitButtonAnchor
-                            Button 'Paste' id=Paste classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=PasteMenu_Dropdown classe=NetUIRibbonButton
-                          Button 'Cut' id=Cut classe=NetUIRibbonButton
-                          SplitButton 'Copy' classe=NetUISplitButtonAnchor
-                            Button 'Copy' id=Copy classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=CopySplitButton_Dropdown classe=NetUIRibbonButton
-                          Button 'Format Painter' id=FormatPainter classe=NetUIRibbonButton
-                          Button 'Office Clipboard...' id=ShowClipboard classe=NetUISimpleButton
-                        Group 'Font' classe=NetUIChunk
-                          ComboBox 'Font' id=Font classe=NetUIComboboxAnchor valor='Calibri'
-                            Edit 'Font' classe=NetUITextbox valor='Calibri'
-                            Button 'Open' classe=NetUIStickyButton
-                          ComboBox 'Font Size' id=FontSize classe=NetUIComboboxAnchor valor='11'
-                            Edit 'Font Size' classe=NetUITextbox valor='11'
-                            Button 'Open' classe=NetUIStickyButton
-                          Button 'Increase Font Size' id=FontSizeIncrease classe=NetUIRibbonButton
-                          Button 'Decrease Font Size' id=FontSizeDecrease classe=NetUIRibbonButton
-                          Button 'Bold' id=Bold classe=NetUIRibbonButton
-                          Button 'Italic' id=Italic classe=NetUIRibbonButton
-                          SplitButton 'Underline' classe=NetUISplitButtonAnchor
-                            Button 'Underline' id=Underline classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=UnderlineGallery_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Borders' classe=NetUISplitButtonAnchor
-                            Button 'Bottom Border' id=BorderBottomNoToggle classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=BordersGallery_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Fill Color' id=CellFillColorPicker classe=NetUISplitButtonAnchor
-                            Button 'Fill Color RGB(255, 255, 0)' classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=CellFillColorPicker_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Font Color' id=FontColorPicker classe=NetUISplitButtonAnchor
-                            Button 'Font Color RGB(255, 0, 0)' classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=FontColorPicker_Dropdown classe=NetUIRibbonButton
-                          Button 'Format Cell Font' id=FormatCellsFontDialog classe=NetUISimpleButton
-                        Group 'Alignment' classe=NetUIChunk
-                          Button 'Top Align' id=AlignTopExcel classe=NetUIRibbonButton
-                          Button 'Middle Align' id=AlignMiddleExcel classe=NetUIRibbonButton
-                          Button 'Bottom Align' id=AlignBottomExcel classe=NetUIRibbonButton
-                          MenuItem 'Orientation' id=OrientationMenu classe=NetUIAnchor
-                          Button 'Align Left' id=AlignLeft classe=NetUIRibbonButton
-                          Button 'Center' id=AlignCenter classe=NetUIRibbonButton
-                          Button 'Align Right' id=AlignRight classe=NetUIRibbonButton
-                          Button 'Decrease Indent' id=IndentDecreaseExcel classe=NetUIRibbonButton
-                          Button 'Increase Indent' id=IndentIncreaseExcel classe=NetUIRibbonButton
-                          Button 'Wrap Text' id=WrapText classe=NetUIRibbonButton
-                          SplitButton 'Merge & Center' classe=NetUISplitButtonAnchor
-                            Button 'Merge & Center' id=MergeCenter classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=MergeCenterMenu_Dropdown classe=NetUIRibbonButton
-                          Button 'Format Cell Alignment' id=CellAlignmentOptions classe=NetUISimpleButton
-                        Group 'Number' classe=NetUIChunk
-                          ComboBox 'Number Format' id=NumberFormatGallery classe=NetUIComboboxAnchor valor='General'
-                            Edit 'Number Format' classe=NetUITextbox valor='General'
-                            Button 'Open' classe=NetUIStickyButton
-                          SplitButton 'Accounting Number Format' classe=NetUISplitButtonAnchor
-                            Button 'Accounting Number Format' id=AccountingFormat classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=AccountingFormatMenu_Dropdown classe=NetUIRibbonButton
-                          Button 'Percent Style' id=PercentStyle classe=NetUIRibbonButton
-                          Button 'Comma Style' id=CommaStyle classe=NetUIRibbonButton
-                          Button 'Increase Decimal' id=DecimalsIncrease classe=NetUIRibbonButton
-                          Button 'Decrease Decimal' id=DecimalsDecrease classe=NetUIRibbonButton
-                          Button 'Format Cell Number' id=FormatCellsNumberDialog classe=NetUISimpleButton
-                        Group 'Styles' classe=NetUIChunk
-                          MenuItem 'Conditional Formatting' id=ConditionalFormattingMenu classe=NetUIAnchor
-                          MenuItem 'Format as Table' id=FormatAsTableGallery classe=NetUIAnchor
-                          MenuItem 'Cell Styles' id=CellStylesGallery classe=NetUIAnchor
-                        Group 'Cells' classe=NetUIChunk
-                          SplitButton 'Insert' classe=NetUISplitButtonAnchor
-                            Button 'Insert Cells' id=CellsInsertSmart classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=InsertCellstMenu_Dropdown classe=NetUIRibbonButton
-                          SplitButton 'Delete' classe=NetUISplitButtonAnchor
-                            Button 'Delete Cells...' id=CellsDeleteSmart classe=NetUIRibbonButton
-                            MenuItem 'More Options' id=TableDeleteRowsAndColumnsMenu_Dropdown classe=NetUIRibbonButton
-                          MenuItem 'Format' id=FormatCellsMenu classe=NetUIAnchor
-                        Group 'Editing' classe=NetUIChunk
-                          MenuItem 'Editing' classe=NetUIAnchor
-                        Group 'Sensitivity' classe=NetUIChunk
-                          MenuItem 'Sensitivity' id=ClassifyLabelProtect classe=NetUIAnchor
-                        Group 'Add-ins' classe=NetUIChunk
-                          Button 'Add‑ins' id=OfficeExtensionsShowAddinFlyout classe=NetUIRibbonButton
-                    MenuItem 'Ribbon Display Options' classe=NetUIAnchor
-                    Group '' classe=NetUIElement
-                      Group '' classe=NetUIElement
-                        Button 'Copilot Chat' id=DAB_In_Ribbon_Button_Root classe=NetUIElement
-                          Text 'Copilot' classe=NetUILabel
-        Pane '' classe=EXCEL;
-          ComboBox 'Name Box' id=13 classe=ComboBox valor=''
-            Edit 'Name Box' id=1001 classe=Edit valor=''
-            Button 'Open' id=DropDown
-        Edit 'Formula Bar' id=FormulaBar classe=XLFormulaBarEditor valor='H245212-11'
-        Pane '' classe=XLDESK
-          Pane 'Horizontal' id=3 classe=NUIScrollbar
-            Pane '' classe=NetUIHWNDElement
-              ScrollBar '' classe=NetUIScrollBar
-                Button 'Column left' classe=NetUIRepeatButton
-                Button 'Page left' classe=NetUIRepeatButton
-                Thumb '' classe=NetUIThumb
-                Button 'Page right' classe=NetUIRepeatButton
-                Button 'Column right' classe=NetUIRepeatButton
-          Pane '' id=7 classe=XLCTL
-          Pane 'Vertical' id=2 classe=NUIScrollbar
-            Pane '' classe=NetUIHWNDElement
-              ScrollBar '' classe=NetUIScrollBar
-                Button 'Line up' classe=NetUIRepeatButton
-                Button 'Page up' classe=NetUIRepeatButton
-                Thumb '' classe=NetUIThumb
-                Button 'Page down' classe=NetUIRepeatButton
-                Button 'Line down' classe=NetUIRepeatButton
-          Pane 'lote_ciclopn' id=lote_ciclopn.xlsx classe=ExcelGrid
-            Tab 'lote_ciclopn' id=lote_ciclopn.xlsx classe=ExcelBookTabControl
-              Button 'Scroll Left' id=SheetTab
-              Button 'Scroll Right' id=SheetTab
-              Button 'Add Sheet' id=SheetTab
-              TabItem 'LOTE' id=SheetTab
-              TabItem 'COMO PREENCHER' id=SheetTab
-            Pane 'Sheet LOTE' id=LOTE
-              DataGrid 'Top Pane' id=Grid classe=XLSpreadsheetSplitGrid
-                HeaderItem 'Select All' classe=XLSelectAllHeader
-                DataItem 'A' classe=XLGridColumnHeader
-                DataItem 'B' classe=XLGridColumnHeader
-                DataItem 'C' classe=XLGridColumnHeader
-                DataItem 'D' classe=XLGridColumnHeader
-                DataItem 'E' classe=XLGridColumnHeader
-                DataItem 'F' classe=XLGridColumnHeader
-                DataItem 'G' classe=XLGridColumnHeader
-                DataItem '1' classe=XLGridRowHeader
-                DataItem 'A1' id=A1 classe=XLSpreadsheetCell
-                DataItem 'B1' id=B1 classe=XLSpreadsheetCell
-                DataItem 'C1' id=C1 classe=XLSpreadsheetCell
-                DataItem 'D1' id=D1 classe=XLSpreadsheetCell
-                DataItem 'E1' id=E1 classe=XLSpreadsheetCell
-                DataItem 'F1' id=F1 classe=XLSpreadsheetCell
-                DataItem 'G1' id=G1 classe=XLSpreadsheetCell
-              DataGrid 'Bottom Pane' id=Grid classe=XLSpreadsheetSplitGrid
-                DataItem '2' classe=XLGridRowHeader
-                DataItem 'A2' id=A2 classe=XLSpreadsheetCell
-                DataItem 'B2' id=B2 classe=XLSpreadsheetCell
-                DataItem 'C2' id=C2 classe=XLSpreadsheetCell
-                DataItem 'D2' id=D2 classe=XLSpreadsheetCell
-                DataItem 'E2' id=E2 classe=XLSpreadsheetCell
-                DataItem 'F2' id=F2 classe=XLSpreadsheetCell
-                DataItem 'G2' id=G2 classe=XLSpreadsheetCell
-                DataItem '3' classe=XLGridRowHeader
-                DataItem 'A3' id=A3 classe=XLSpreadsheetCell
-                DataItem 'B3' id=B3 classe=XLSpreadsheetCell
-                DataItem 'C3' id=C3 classe=XLSpreadsheetCell
-                DataItem 'D3' id=D3 classe=XLSpreadsheetCell
-                DataItem 'E3' id=E3 classe=XLSpreadsheetCell
-                DataItem 'F3' id=F3 classe=XLSpreadsheetCell
-                DataItem 'G3' id=G3 classe=XLSpreadsheetCell
-                DataItem '4' classe=XLGridRowHeader
-                DataItem 'A4' id=A4 classe=XLSpreadsheetCell
-                DataItem 'B4' id=B4 classe=XLSpreadsheetCell
-                DataItem 'C4' id=C4 classe=XLSpreadsheetCell
-                DataItem 'D4' id=D4 classe=XLSpreadsheetCell
-                DataItem 'E4' id=E4 classe=XLSpreadsheetCell
-                DataItem 'F4' id=F4 classe=XLSpreadsheetCell
-                DataItem 'G4' id=G4 classe=XLSpreadsheetCell
-                DataItem '5' classe=XLGridRowHeader
-                DataItem 'A5' id=A5 classe=XLSpreadsheetCell
-                DataItem 'B5' id=B5 classe=XLSpreadsheetCell
-                DataItem 'C5' id=C5 classe=XLSpreadsheetCell
-                DataItem 'D5' id=D5 classe=XLSpreadsheetCell
-                DataItem 'E5' id=E5 classe=XLSpreadsheetCell
-                DataItem 'F5' id=F5 classe=XLSpreadsheetCell
-                DataItem 'G5' id=G5 classe=XLSpreadsheetCell
-                DataItem '6' classe=XLGridRowHeader
-                DataItem 'A6' id=A6 classe=XLSpreadsheetCell
-                DataItem 'B6' id=B6 classe=XLSpreadsheetCell
-                DataItem 'C6' id=C6 classe=XLSpreadsheetCell
-                DataItem 'D6' id=D6 classe=XLSpreadsheetCell
-                DataItem 'E6' id=E6 classe=XLSpreadsheetCell
-                DataItem 'F6' id=F6 classe=XLSpreadsheetCell
-                DataItem 'G6' id=G6 classe=XLSpreadsheetCell
-                DataItem '7' classe=XLGridRowHeader
-                DataItem 'A7' id=A7 classe=XLSpreadsheetCell
-                DataItem 'B7' id=B7 classe=XLSpreadsheetCell
-                DataItem 'C7' id=C7 classe=XLSpreadsheetCell
-                DataItem 'D7' id=D7 classe=XLSpreadsheetCell
-                DataItem 'E7' id=E7 classe=XLSpreadsheetCell
-                DataItem 'F7' id=F7 classe=XLSpreadsheetCell
-                DataItem 'G7' id=G7 classe=XLSpreadsheetCell
-                DataItem '8' classe=XLGridRowHeader
-                DataItem 'A8' id=A8 classe=XLSpreadsheetCell
-                DataItem 'B8' id=B8 classe=XLSpreadsheetCell
-                DataItem 'C8' id=C8 classe=XLSpreadsheetCell
-                DataItem 'D8' id=D8 classe=XLSpreadsheetCell
-                DataItem 'E8' id=E8 classe=XLSpreadsheetCell
-                DataItem 'F8' id=F8 classe=XLSpreadsheetCell
-                DataItem 'G8' id=G8 classe=XLSpreadsheetCell
-                DataItem '9' classe=XLGridRowHeader
-                DataItem 'A9' id=A9 classe=XLSpreadsheetCell
-                DataItem 'B9' id=B9 classe=XLSpreadsheetCell
-                DataItem 'C9' id=C9 classe=XLSpreadsheetCell
-                DataItem 'D9' id=D9 classe=XLSpreadsheetCell
-                DataItem 'E9' id=E9 classe=XLSpreadsheetCell
-                DataItem 'F9' id=F9 classe=XLSpreadsheetCell
-                DataItem 'G9' id=G9 classe=XLSpreadsheetCell
-                DataItem '10' classe=XLGridRowHeader
-                DataItem 'A10' id=A10 classe=XLSpreadsheetCell
-                DataItem 'B10' id=B10 classe=XLSpreadsheetCell
-                DataItem 'C10' id=C10 classe=XLSpreadsheetCell
-                DataItem 'D10' id=D10 classe=XLSpreadsheetCell
-                DataItem 'E10' id=E10 classe=XLSpreadsheetCell
-                DataItem 'F10' id=F10 classe=XLSpreadsheetCell
-                DataItem 'G10' id=G10 classe=XLSpreadsheetCell
-                DataItem '11' classe=XLGridRowHeader
-                DataItem 'A11' id=A11 classe=XLSpreadsheetCell
-                DataItem 'B11' id=B11 classe=XLSpreadsheetCell
-                DataItem 'C11' id=C11 classe=XLSpreadsheetCell
-                DataItem 'D11' id=D11 classe=XLSpreadsheetCell
-                DataItem 'E11' id=E11 classe=XLSpreadsheetCell
-                DataItem 'F11' id=F11 classe=XLSpreadsheetCell
-                DataItem 'G11' id=G11 classe=XLSpreadsheetCell
-                DataItem '12' classe=XLGridRowHeader
-                DataItem 'A12' id=A12 classe=XLSpreadsheetCell
-                DataItem 'B12' id=B12 classe=XLSpreadsheetCell
-                DataItem 'C12' id=C12 classe=XLSpreadsheetCell
-                DataItem 'D12' id=D12 classe=XLSpreadsheetCell
-                DataItem 'E12' id=E12 classe=XLSpreadsheetCell
-                DataItem 'F12' id=F12 classe=XLSpreadsheetCell
-                DataItem 'G12' id=G12 classe=XLSpreadsheetCell
-                DataItem '13' classe=XLGridRowHeader
-                DataItem 'A13' id=A13 classe=XLSpreadsheetCell
-                DataItem 'B13' id=B13 classe=XLSpreadsheetCell
-                DataItem 'C13' id=C13 classe=XLSpreadsheetCell
-                DataItem 'D13' id=D13 classe=XLSpreadsheetCell
-                DataItem 'E13' id=E13 classe=XLSpreadsheetCell
-                DataItem 'F13' id=F13 classe=XLSpreadsheetCell
-                DataItem 'G13' id=G13 classe=XLSpreadsheetCell
-                DataItem '14' classe=XLGridRowHeader
-                DataItem 'A14' id=A14 classe=XLSpreadsheetCell
-                DataItem 'B14' id=B14 classe=XLSpreadsheetCell
-                DataItem 'C14' id=C14 classe=XLSpreadsheetCell
-                DataItem 'D14' id=D14 classe=XLSpreadsheetCell
-                DataItem 'E14' id=E14 classe=XLSpreadsheetCell
-                DataItem 'F14' id=F14 classe=XLSpreadsheetCell
-                DataItem 'G14' id=G14 classe=XLSpreadsheetCell
-                DataItem '15' classe=XLGridRowHeader
-                DataItem 'A15' id=A15 classe=XLSpreadsheetCell
-                DataItem 'B15' id=B15 classe=XLSpreadsheetCell
-                DataItem 'C15' id=C15 classe=XLSpreadsheetCell
-                DataItem 'D15' id=D15 classe=XLSpreadsheetCell
-                DataItem 'E15' id=E15 classe=XLSpreadsheetCell
-                DataItem 'F15' id=F15 classe=XLSpreadsheetCell
-                DataItem 'G15' id=G15 classe=XLSpreadsheetCell
-                DataItem '16' classe=XLGridRowHeader
-                DataItem 'A16' id=A16 classe=XLSpreadsheetCell
-                DataItem 'B16' id=B16 classe=XLSpreadsheetCell
-                DataItem 'C16' id=C16 classe=XLSpreadsheetCell
-                DataItem 'D16' id=D16 classe=XLSpreadsheetCell
-                DataItem 'E16' id=E16 classe=XLSpreadsheetCell
-                DataItem 'F16' id=F16 classe=XLSpreadsheetCell
-                DataItem 'G16' id=G16 classe=XLSpreadsheetCell
-                DataItem '17' classe=XLGridRowHeader
-                DataItem 'A17' id=A17 classe=XLSpreadsheetCell
-                DataItem 'B17' id=B17 classe=XLSpreadsheetCell
-                DataItem 'C17' id=C17 classe=XLSpreadsheetCell
-                DataItem 'D17' id=D17 classe=XLSpreadsheetCell
-                DataItem 'E17' id=E17 classe=XLSpreadsheetCell
-                DataItem 'F17' id=F17 classe=XLSpreadsheetCell
-                DataItem 'G17' id=G17 classe=XLSpreadsheetCell
-                DataItem '18' classe=XLGridRowHeader
-                DataItem 'A18' id=A18 classe=XLSpreadsheetCell
-                DataItem 'B18' id=B18 classe=XLSpreadsheetCell
-                DataItem 'C18' id=C18 classe=XLSpreadsheetCell
-                DataItem 'D18' id=D18 classe=XLSpreadsheetCell
-                DataItem 'E18' id=E18 classe=XLSpreadsheetCell
-                DataItem 'F18' id=F18 classe=XLSpreadsheetCell
-                DataItem 'G18' id=G18 classe=XLSpreadsheetCell
-                DataItem '19' classe=XLGridRowHeader
-                DataItem 'A19' id=A19 classe=XLSpreadsheetCell
-                DataItem 'B19' id=B19 classe=XLSpreadsheetCell
-                DataItem 'C19' id=C19 classe=XLSpreadsheetCell
-                DataItem 'D19' id=D19 classe=XLSpreadsheetCell
-                DataItem 'E19' id=E19 classe=XLSpreadsheetCell
-                DataItem 'F19' id=F19 classe=XLSpreadsheetCell
-                DataItem 'G19' id=G19 classe=XLSpreadsheetCell
-            Pane 'Sheet COMO PREENCHER' id=COMO PREENCHER
-        TitleBar ''
-          MenuBar 'System' id=MenuBar
-            MenuItem 'System'
-          Button 'Minimize'
-          Button 'Maximize'
-          Button 'Close'
-        MenuBar 'Worksheet Menu Bar'
-          ComboBox 'Ask a Question' valor=''
-12:23:30.650 | FOCO: DataItem 'E2' id=E2 (janela 'lote_ciclopn - Excel - Reserved')
-12:23:34.294 | JANELA NA FRENTE (ja vista): 'Configuration Manager'
-12:23:34.302 | FOCO: Pane '' id=332686 (janela 'CATIA V5')
-12:23:38.681 | JANELA NA FRENTE: 'SmarTeam' (classe WindowsForms10.Window.8.app.0.5c39d4_r45_ad1, 8 controle(s))
-      Window 'SmarTeam' id=ErrorForm classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-        Pane '' id=pnlMainError classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-          Button '&OK' id=btnOK classe=WindowsForms10.Window.b.app.0.5c39d4_r45_ad1
-          Pane '' id=iconError classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-          Edit '' id=txtLastError classe=WindowsForms10.EDIT.app.0.5c39d4_r45_ad1 valor="Error No: 00042\r\nAttribute 'ECCN Prod Matl' is mandatory for Class 'CATIA Product'. You must enter a value in the Profile Card."
-            ScrollBar 'Vertical' id=NonClientVerticalScrollBar
-              Button 'Line up' id=UpButton
-              Button 'Line down' id=DownButton
-12:23:38.698 | FOCO: Button '&OK' id=btnOK (janela 'SmarTeam')
-12:23:43.148 | JANELA NA FRENTE: 'Profile Card' (classe TfrmObjectAttribute, 65 controle(s))
-      Window 'Profile Card' classe=TfrmObjectAttribute
-        Pane '' id=463770 classe=TMDIFormCaption
-          Pane '' id=463668 classe=TAdvGlowButton
-          Pane '' id=594858 classe=TAdvGlowButton
-          Pane '' id=594874 classe=TAdvGlowButton
-        Pane '' id=725926 classe=TPanel
-          ComboBox '' id=791442 classe=SMTComboBox valor='CATIA Product'
-            Text ''
-            Button 'Open' id=DropDown
-        Pane '' id=725824 classe=TPanel
-          Pane '' id=594724 classe=TAdvOfficePager
-            Pane '' id=463628 classe=TAdvOfficePage
-              Pane '' id=529304 classe=SMTScrollBox
-                Edit '' id=267132 classe=TNewMaskEdit valor='M1'
-                Edit '' id=201496 classe=TNewMaskEdit valor=''
-                ComboBox '' id=332586 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                ComboBox '' id=398258 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                Edit '' id=5837660 classe=SMTMemo valor=''
-                  ScrollBar 'Vertical' id=NonClientVerticalScrollBar
-                    Button 'Line up' id=UpButton
-                    Button 'Line down' id=DownButton
-                CheckBox 'Show in BOM' id=5837652 classe=SMTCheckBox valor='0'
-                Edit '' id=594886 classe=TNewMaskEdit valor=''
-                CheckBox 'Spareable' id=201506 classe=SMTCheckBox valor='0'
-                CheckBox 'Trim and Finish Configurable' id=594884 classe=SMTCheckBox valor='0'
-                CheckBox 'Zodiac Intellectual Property' id=201510 classe=SMTCheckBox valor='0'
-                CheckBox 'Not For New Design' id=594688 classe=SMTCheckBox valor='0'
-                Edit '' id=201664 classe=TNewMaskEdit valor=''
-                Edit '' id=267198 classe=TNewMaskEdit valor='CATIAV5-6R2022'
-                Edit '' id=201538 classe=TNewMaskEdit valor=''
-                Edit '' id=201532 classe=TNewMaskEdit valor='SA'
-                CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=201534 classe=SMTCheckBox valor='0'
-                CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=2102240 classe=SMTCheckBox valor='0'
-                Edit '' id=201488 classe=TNewMaskEdit valor=''
-                Edit '' id=398134 classe=TmultiComboBox valor=''
-                  Pane '' id=332692 classe=TMultiComboButton
-                Edit '' id=201490 classe=TNewMaskEdit valor=''
-                Edit '' id=201540 classe=TNewMaskEdit valor='H245212-501'
-                Edit '' id=201586 classe=TNewMaskEdit valor='SPLINE, SIDEWALL ASSY'
-                Edit '' id=201584 classe=SMTMemo valor='SPLINE, SIDEWALL ASSY'
-                Edit '' id=136146 classe=TNewMaskEdit valor='0.059117671'
-                Edit '' id=136144 classe=TNewMaskEdit valor=''
-                Edit '' id=136142 classe=TNewMaskEdit valor='made'
-                ComboBox '' id=463880 classe=SMTLookupCombo valor='Production Release'
-                  Edit '' id=1001 classe=Edit valor='Production Release'
-                  Button 'Open' id=DropDown
-                Edit '' id=136150 classe=TNewMaskEdit valor='-.000'
-                ComboBox '' id=398256 classe=SMTLookupCombo valor=''
-                  Edit '' id=1001 classe=Edit valor=''
-                  Button 'Open' id=DropDown
-                ScrollBar 'Vertical' id=NonClientVerticalScrollBar
-                  Button 'Line up' id=UpButton
-                  Thumb 'Position' id=ScrollbarThumb
-                  Button 'Page down' id=DownPageButton
-                  Button 'Line down' id=DownButton
-          Pane '' id=660322 classe=TAdvOfficeTabSet
-        Pane '' id=594694 classe=TPanel
-          Pane 'Help' id=1446556 classe=TAdvGlowButton
-          Pane 'OK' id=594876 classe=TAdvGlowButton
-          Pane 'Cancel' id=660268 classe=TAdvGlowButton
-        Pane 'shaderBottom' id=594830 classe=TShader
-12:23:43.162 | FOCO: Edit '' id=201540 (janela 'Profile Card')
-12:23:48.209 | CAMPO 'Edit|201540|': 'H245212-501' -> 'H245212-519'
-12:23:48.237 | FOCO: Edit '' id=1001 (janela 'Profile Card')
-12:23:53.260 | CAMPO 'ComboBox|398258|': '' -> 'EAR99'
-12:23:59.671 | JANELA NA FRENTE (ja vista): 'CATIA V5'
-12:23:59.676 | FOCO: Window 'CATIA V5' id= (janela '')
-12:24:07.029 | FOCO: Pane 'CATWindowsDrawingArea' id=1 (janela 'H245212-519 SJ_CATPRD-000176715 NC.00 SPLINE, SIDEWALL ASSY')
-12:24:16.827 | FOCO: Window 'CATIA V5' id= (janela '')
-12:24:21.167 | JANELA NA FRENTE: 'Check In: CATIA Product' (classe TMDIChildForm, 1 controle(s))
-      Window 'Check In: CATIA Product' classe=TMDIChildForm
-12:24:21.210 | FOCO: Pane '' id=267214 (janela 'Check In: CATIA Product')
-12:24:26.130 | JANELA NA FRENTE: '' (classe WindowsForms10.Window.8.app.0.5c39d4_r45_ad1, 5 controle(s))
-      Window '' id=FrmSplashMovie classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-        Pane '' id=tableLayoutPanel classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
-          Text "The selected 'Check In' operation has already started for object 'SJ_CATPRD-000176715 NC.00'." id=lblStatus classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
-          Text 'Check In' id=lblHeader classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
-          Pane '' id=stAnimation classe=WindowsForms10.SysAnimate32.app.0.5c39d4_r45_ad1
-12:24:26.613 | FOCO: Window '' id=FrmSplashMovie (janela 'Check In: CATIA Product')
-fim 12:24:31
+Robo parou: parada para o usuario: o check-in nao foi feito em 300 s: faca SmarTeam > Life Cycle > Check In e clique o botao do check-in
+
+JANELA 'E1 Tools' classe Qt6120QWindowIcon (NA FRENTE)
+    Custom '' id=QApplication.janela.cabecalho classe=Header valor=''
+    Image '' id=QApplication.janela.cabecalho.selo classe=QLabel valor=''
+    Text 'E1 TOOLS' id=QApplication.janela.cabecalho.marca classe=QLabel valor='E1 TOOLS'
+    Text 'DESIGN ASSURANCE HUB' id=QApplication.janela.cabecalho.marcaSub classe=QLabel valor='DESIGN ASSURANCE HUB'
+    Custom '' id=QApplication.janela.cabecalho.pilulas classe=QFrame valor=''
+    CheckBox 'Design' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='Design'
+    CheckBox 'Check' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='Check'
+    CheckBox 'Envio' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='Envio'
+    CheckBox 'VPM' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='VPM'
+    Text '●  CATIA ativo' id=QApplication.janela.cabecalho.chip classe=QLabel valor='●  CATIA ativo'
+    Text '197-75209-453.CATProduct' id=QApplication.janela.cabecalho.chip classe=QLabel valor='197-75209-453.CATProduct'
+    Button '' id=QApplication.janela.cabecalho.janelaBtn classe=QPushButton valor=''
+    Button '' id=QApplication.janela.cabecalho.janelaBtn classe=QPushButton valor=''
+    Button '' id=QApplication.janela.cabecalho.janelaBtn classe=QPushButton valor=''
+    Button '' id=QApplication.janela.cabecalho.fecharBtn classe=QPushButton valor=''
+    ProgressBar '' id=QApplication.janela.acento classe=QProgressBar valor=''
+    Group '' id=QApplication.janela.QWidget classe=QWidget valor=''
+    Pane '' id=QApplication.janela.QWidget.QStackedWidget classe=QStackedWidget valor=''
+    Custom '' id=QApplication.janela.QWidget.QStackedWidget.painel classe=QFrame valor=''
+    Text 'APLICAR EM SEQUÊNCIA' id=QApplication.janela.QWidget.QStackedWidget.painel.secao classe=QLabel valor='APLICAR EM SEQUÊNCIA'
+    CheckBox 'Sequência de aplicação' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Sequência de aplicação'
+    Text 'FERRAMENTAS' id=QApplication.janela.QWidget.QStackedWidget.painel.secao classe=QLabel valor='FERRAMENTAS'
+    CheckBox 'Update Template' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Update Template'
+    CheckBox 'Symbol Shape Converter' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Symbol Shape Converter'
+    CheckBox 'Fix Flags' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Fix Flags'
+    CheckBox 'Font Size Fix' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Font Size Fix'
+    CheckBox 'Pos and Zone Fix' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Pos and Zone Fix'
+    Custom '' id=QApplication.janela.QWidget.QStackedWidget.painel.nota classe=QFrame valor=''
+    Text 'Cada ferramenta também roda sozinha, fora da sequência.' id=QApplication.janela.QWidget.QStackedWidget.painel.nota.notaTexto classe=QLabel valor='Cada ferramenta também roda sozinha, fora da sequência.'
+    Pane '' id=QApplication.janela.QWidget.QStackedWidget classe=QStackedWidget valor=''
+    Group '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage classe=PosZoneFixPage valor=''
+    Pane '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget classe=QStackedWidget valor=''
+    Group '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget classe=QWidget valor=''
+    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel classe=QFrame valor=''
+    Pane '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget classe=QStackedWidget valor=''
+    Group '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget classe=QWidget valor=''
+    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.iconeGrande classe=QFrame valor=''
+    Image '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.iconeGrande.QLabel classe=QLabel valor=''
+    Text 'Nenhum CATDrawing aberto' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.titulo classe=QLabel valor='Nenhum CATDrawing aberto'
+    Text 'Abra um CATDrawing no CATIA. O HUB percebe sozinho e libera a ferramenta.' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.sub classe=QLabel valor='Abra um CATDrawing no CATIA. O HUB percebe sozinho e libera a ferramenta.'
+    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaOk classe=LinhaSituacao valor=''
+    Image '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaOk.QLabel classe=QLabel valor=''
+    Text 'CATIA ativo' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaOk.linhaTexto classe=QLabel valor='CATIA ativo'
+    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaErro classe=LinhaSituacao valor=''
+    Image '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaErro.QLabel classe=QLabel valor=''
+    Text 'Nenhum CATDrawing ativo' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaErro.linhaTexto classe=QLabel valor='Nenhum CATDrawing ativo'
+    Button 'PROCURAR DE NOVO' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.grande classe=QPushButton valor='PROCURAR DE NOVO'
+    Custom '' id=QApplication.janela.voo classe=Voo valor=''
+JANELA 'Videos - File Explorer' classe CabinetWClass
+JANELA 'Error' classe #32770
+JANELA 'SmarTeam Save' classe #32770
+    Image ' ' id=233 classe=Static valor=''
+    Image 'icon_label' id=231 classe=Static valor='icon_label'
+    Image ' ' id=373 classe=Static valor=''
+    Image 'SMARTEAM Save 1/5 - Saving objects' id=337 classe=Static valor='SMARTEAM Save 1/5 - Saving objects'
+    Image ' ' id=229 classe=Static valor=''
+    Image '    ' id=237 classe=Static valor=''
+    Image '197-75209-453.CATProduct | SJ_CATPRD-000176815' id=307 classe=Static valor='197-75209-453.CATProduct | SJ_CATPRD-000176815'
+    ProgressBar '197-75209-453.CATProduct | SJ_CATPRD-000176815' id=310 classe=msctls_progress32 valor='197-75209-453.CATProduct | SJ_CATPRD-000176815'
+    Image ' ' id=10 classe=Static valor=''
+    Image 'Status :' id=346 classe=Static valor='Status :'
+    Image '9% completed' id=548 classe=Static valor='9% completed'
+    Image 'Estimated time remaining :' id=547 classe=Static valor='Estimated time remaining :'
+    Image '16min 19sec' id=340 classe=Static valor='16min 19sec'
+    Image ' ' id=339 classe=Static valor=''
+    Image '    ' id=507 classe=Static valor=''
+    Image '    ' id=501 classe=Static valor=''
+    TitleBar '' id= classe= valor=''
+    Button 'Close' id= classe= valor='Close'
+JANELA 'CATIA V5 - [197-75209-453 SJ_CATPRD-000176815 NC.00 LAVATORY, L5, LH]' classe CATDlgDocument [ l_CATDlgMfcDocumentMDI ]
+JANELA 'SmartBox ' classe TfrmSmartFlowInbox
+    Pane '' id=5247458 classe=TDock97 valor=''
+    Pane 'SmartBox Toolbar' id=3806228 classe=TToolbar97 valor='SmartBox Toolbar'
+    Pane 'Action' id=1378012 classe=TAdvGlowButton valor='Action'
+    Pane 'View' id=5312598 classe=TAdvGlowButton valor='View'
+    Pane 'Open' id=3412272 classe=TAdvGlowButton valor='Open'
+    Pane '' id=4656844 classe=TMDIFormCaption valor=''
+    Pane '' id=5509342 classe=TAdvGlowButton valor=''
+    Pane '' id=2557656 classe=TAdvGlowButton valor=''
+    Pane '' id=4395742 classe=TAdvGlowButton valor=''
+    Pane '' id=3281260 classe=TAdvOfficeStatusBar valor=''
+    Pane '' id=6297108 classe=TAdvDockPanel valor=''
+    Pane '' id=591318 classe=TAdvToolBar valor=''
+    Pane '' id=1381134 classe=TPanel valor=''
+    Pane '' id=3019906 classe=TPanel valor=''
+    Pane '' id=10817430 classe=TPanel valor=''
+    Pane 'Clear' id=2233536 classe=TAdvGlowButton valor='Clear'
+    Pane 'Apply' id=3346502 classe=TAdvGlowButton valor='Apply'
+    Pane 'Refresh' id=3475614 classe=TAdvGlowButton valor='Refresh'
+    RadioButton 'UnRead' id=2820306 classe=SMTRadioButton valor='UnRead'
+    RadioButton 'Read' id=1968536 classe=SMTRadioButton valor='Read'
+    RadioButton 'ALL' id=3801762 classe=SMTRadioButton valor='ALL'
+    Edit '' id=4066956 classe=TDateEdit valor=''
+    Pane '' id=5377468 classe=TDateButton valor=''
+    Edit '' id=5117532 classe=TDateEdit valor=''
+    Pane '' id=5115586 classe=TDateButton valor=''
+    Edit '' id=2822194 classe=TDateEdit valor=''
+    Pane '' id=9179826 classe=TDateButton valor=''
+    Edit '' id=5049774 classe=TDateEdit valor=''
+    Pane '' id=5248068 classe=TDateButton valor=''
+    Edit '' id=2757206 classe=SMTEdit valor=''
+    ComboBox '' id=2033424 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    ComboBox '' id=2820246 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    ComboBox '' id=2492828 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    ComboBox '' id=5966910 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    Pane '' id=2623706 classe=TPanel valor=''
+    Pane '-' id=4068326 classe=TAdvGlowButton valor='-'
+    Pane '' id=1115630 classe=TTDMGrid valor=''
+    ScrollBar 'Vertical' id=NonClientVerticalScrollBar classe= valor='Vertical'
+    Button 'Line up' id=UpButton classe= valor='Line up'
+    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
+    Button 'Page down' id=DownPageButton classe= valor='Page down'
+    Button 'Line down' id=DownButton classe= valor='Line down'
+    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar classe= valor='Horizontal'
+    Button 'Column left' id=UpButton classe= valor='Column left'
+    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
+    Button 'Page right' id=DownPageButton classe= valor='Page right'
+    Button 'Column right' id=DownButton classe= valor='Column right'
+    Thumb '' id= classe= valor=''
+    Pane '' id=18810942 classe=TPanel valor=''
+    Pane '' id=2494526 classe=TTree valor=''
+JANELA 'ENOVIA SmarTeam - [Projects: ]' classe TSmarTeamMainForm
+    Window 'SmartBox ' id= classe=TfrmSmartFlowInbox valor='SmartBox '
+    Pane '' id=5247458 classe=TDock97 valor=''
+    Pane 'SmartBox Toolbar' id=3806228 classe=TToolbar97 valor='SmartBox Toolbar'
+    Pane 'Action' id=1378012 classe=TAdvGlowButton valor='Action'
+    Pane 'View' id=5312598 classe=TAdvGlowButton valor='View'
+    Pane 'Open' id=3412272 classe=TAdvGlowButton valor='Open'
+    Pane '' id=4656844 classe=TMDIFormCaption valor=''
+    Pane '' id=5509342 classe=TAdvGlowButton valor=''
+    Pane '' id=2557656 classe=TAdvGlowButton valor=''
+    Pane '' id=4395742 classe=TAdvGlowButton valor=''
+    Pane '' id=3281260 classe=TAdvOfficeStatusBar valor=''
+    Pane '' id=6297108 classe=TAdvDockPanel valor=''
+    Pane '' id=591318 classe=TAdvToolBar valor=''
+    Pane '' id=1381134 classe=TPanel valor=''
+    Pane '' id=3019906 classe=TPanel valor=''
+    Pane '' id=10817430 classe=TPanel valor=''
+    Pane 'Clear' id=2233536 classe=TAdvGlowButton valor='Clear'
+    Pane 'Apply' id=3346502 classe=TAdvGlowButton valor='Apply'
+    Pane 'Refresh' id=3475614 classe=TAdvGlowButton valor='Refresh'
+    RadioButton 'UnRead' id=2820306 classe=SMTRadioButton valor='UnRead'
+    RadioButton 'Read' id=1968536 classe=SMTRadioButton valor='Read'
+    RadioButton 'ALL' id=3801762 classe=SMTRadioButton valor='ALL'
+    Edit '' id=4066956 classe=TDateEdit valor=''
+    Pane '' id=5377468 classe=TDateButton valor=''
+    Edit '' id=5117532 classe=TDateEdit valor=''
+    Pane '' id=5115586 classe=TDateButton valor=''
+    Edit '' id=2822194 classe=TDateEdit valor=''
+    Pane '' id=9179826 classe=TDateButton valor=''
+    Edit '' id=5049774 classe=TDateEdit valor=''
+    Pane '' id=5248068 classe=TDateButton valor=''
+    Edit '' id=2757206 classe=SMTEdit valor=''
+    ComboBox '' id=2033424 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    ComboBox '' id=2820246 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    ComboBox '' id=2492828 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    ComboBox '' id=5966910 classe=SMTComboBox valor='All'
+    Text '' id= classe= valor=''
+    Button 'Open' id=DropDown classe= valor='Open'
+    Pane '' id=2623706 classe=TPanel valor=''
+    Pane '-' id=4068326 classe=TAdvGlowButton valor='-'
+    Pane '' id=1115630 classe=TTDMGrid valor=''
+    ScrollBar 'Vertical' id=NonClientVerticalScrollBar classe= valor='Vertical'
+    Button 'Line up' id=UpButton classe= valor='Line up'
+    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
+    Button 'Page down' id=DownPageButton classe= valor='Page down'
+    Button 'Line down' id=DownButton classe= valor='Line down'
+    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar classe= valor='Horizontal'
+    Button 'Column left' id=UpButton classe= valor='Column left'
+    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
+    Button 'Page right' id=DownPageButton classe= valor='Page right'
+    Button 'Column right' id=DownButton classe= valor='Column right'
+    Thumb '' id= classe= valor=''
+    Pane '' id=18810942 classe=TPanel valor=''
+    Pane '' id=2494526 classe=TTree valor=''
+    Pane '' id=1970716 classe=TMDIFormCaption valor=''
+    Pane '' id=2823122 classe=TAdvGlowButton valor=''
+    Pane '' id=2822302 classe=TAdvGlowButton valor=''
+    Pane '' id=1513056 classe=TAdvGlowButton valor=''
+    Pane '' id=3085434 classe=TAdvDockPanel valor=''
+    Pane '' id=4199946 classe=TAdvToolBar valor=''
+    Pane '' id=4722820 classe=TAdvOfficeStatusBar valor=''
+    Pane '' id=331726 classe=TPanel valor=''
+    Pane '' id=331698 classe=TAdvOfficeTabSet valor=''
+    Pane '' id=1118188 classe=TAdvGlowButton valor=''
+    Pane '' id=659432 classe=TAdvGlowButton valor=''
+    Pane '' id=3346984 classe=TAdvToolBarPager valor=''
+    Pane '' id=856076 classe=TAdvGlowButton valor=''
+    Pane '' id=921990 classe=TAdvGlowButton valor=''
+    Pane '' id=987174 classe=TAdvGlowButton valor=''
+    Pane '' id=2036862 classe=TAdvPage valor=''
+    Pane '' id=1512500 classe=TDock97 valor=''
+    Pane 'Smart Flow' id=2364110 classe=TToolbar97 valor='Smart Flow'
+    Pane 'tbarbtnSmartBox_104' id=1839346 classe=TAdvGlowButton valor='tbarbtnSmartBox_104'
+    Pane 'Standard' id=2167010 classe=TToolbar97 valor='Standard'
+    Pane 'tbarbtnSimpleSearch_102' id=3478276 classe=TAdvGlowButton valor='tbarbtnSimpleSearch_102'
+    Pane 'tbarbtnTreeFilter_101' id=2430100 classe=TAdvGlowButton valor='tbarbtnTreeFilter_101'
+    Pane 'tbarbtnFindText_100' id=2428830 classe=TAdvGlowButton valor='tbarbtnFindText_100'
+    Pane 'tbarbtnQBE_99' id=3085680 classe=TAdvGlowButton valor='tbarbtnQBE_99'
+    Pane 'tbarbtnQBA_98' id=2102300 classe=TAdvGlowButton valor='tbarbtnQBA_98'
+    Pane 'tbarbtnFindObject_97' id=3216748 classe=TAdvGlowButton valor='tbarbtnFindObject_97'
+    Pane 'tbarbtnPaste_95' id=1707908 classe=TAdvGlowButton valor='tbarbtnPaste_95'
+    Pane 'tbarbtnCopy_94' id=2166750 classe=TAdvGlowButton valor='tbarbtnCopy_94'
+    Pane 'tbarbtnCut_93' id=2952684 classe=TAdvGlowButton valor='tbarbtnCut_93'
+    Pane 'tbarbtnPrintSetup_91' id=3478032 classe=TAdvGlowButton valor='tbarbtnPrintSetup_91'
+    Pane 'tbarbtnPrint_90' id=2495024 classe=TAdvGlowButton valor='tbarbtnPrint_90'
+    Pane 'Help' id=3344264 classe=TToolbar97 valor='Help'
+    Pane 'tbarbtnHelpContents_88' id=2037174 classe=TAdvGlowButton valor='tbarbtnHelpContents_88'
+    Pane 'Window' id=2495394 classe=TToolbar97 valor='Window'
+    Pane 'tbarbtnCascade_86' id=2954480 classe=TAdvGlowButton valor='tbarbtnCascade_86'
+    Pane 'tbarbtnTileVertically_85' id=6821226 classe=TAdvGlowButton valor='tbarbtnTileVertically_85'
+    Pane 'tbarbtnTileHorizontally_84' id=5706686 classe=TAdvGlowButton valor='tbarbtnTileHorizontally_84'
+    Pane 'mniLookAndFeel_83' id=3674578 classe=TAdvGlowButton valor='mniLookAndFeel_83'
+    Pane 'PGM' id=3544500 classe=TToolbar97 valor='PGM'
+    Pane 'Open in MS-Project' id=2888862 classe=TAdvGlowButton valor='Open in MS-Project'
+    Pane 'tbarbtnMyTasksView_80' id=1971400 classe=TAdvGlowButton valor='tbarbtnMyTasksView_80'
+    Pane 'Actions' id=2495298 classe=TToolbar97 valor='Actions'
+    Pane 'tbarbtnAddAsCopy_78' id=2560804 classe=TAdvGlowButton valor='tbarbtnAddAsCopy_78'
+    Pane 'tbarbtnDeleteLink_77' id=2429560 classe=TAdvGlowButton valor='tbarbtnDeleteLink_77'
+    Pane 'tbarbtndeleteObject_76' id=2361434 classe=TAdvGlowButton valor='tbarbtndeleteObject_76'
+    Pane 'tbarbtnUpdate_75' id=1970360 classe=TAdvGlowButton valor='tbarbtnUpdate_75'
+    Pane 'tbarbtnAdd_74' id=3674616 classe=TAdvGlowButton valor='tbarbtnAdd_74'
+    Pane 'Browser' id=3085142 classe=TToolbar97 valor='Browser'
+    Pane 'mniSubBrowser_24_66' id=2822100 classe=TAdvGlowButton valor='mniSubBrowser_24_66'
+    Pane 'mniSubBrowser_23_65' id=1643460 classe=TAdvGlowButton valor='mniSubBrowser_23_65'
+    Pane 'mniSubBrowser_22_64' id=3937062 classe=TAdvGlowButton valor='mniSubBrowser_22_64'
+    Pane 'mniSubBrowser_21_63' id=1968186 classe=TAdvGlowButton valor='mniSubBrowser_21_63'
+    Pane 'mniSubBrowser_18_62' id=8392582 classe=TAdvGlowButton valor='mniSubBrowser_18_62'
+    Pane 'mniSubBrowser_15_61' id=3936446 classe=TAdvGlowButton valor='mniSubBrowser_15_61'
+    Pane 'mniSubBrowser_13_60' id=4592824 classe=TAdvGlowButton valor='mniSubBrowser_13_60'
+    Pane 'mniSubBrowser_11_59' id=2625534 classe=TAdvGlowButton valor='mniSubBrowser_11_59'
+    Pane 'mniSubBrowser_8_58' id=2495690 classe=TAdvGlowButton valor='mniSubBrowser_8_58'
+    Pane 'mniSubBrowser_7_57' id=1905404 classe=TAdvGlowButton valor='mniSubBrowser_7_57'
+    Pane 'mniSubBrowser_6_56' id=2430028 classe=TAdvGlowButton valor='mniSubBrowser_6_56'
+    Pane 'mniSubBrowser_1_55' id=2758018 classe=TAdvGlowButton valor='mniSubBrowser_1_55'
+    Pane 'mniSubBrowser_0_54' id=3740850 classe=TAdvGlowButton valor='mniSubBrowser_0_54'
+    Pane 'Workspace' id= classe=MDIClient valor='Workspace'
+    Window 'Projects: ' id=65280 classe=THostMDIChild valor='Projects: '
+    Pane 'Projects: ' id=9637800 classe=TMDIChildForm valor='Projects: '
+    Pane '' id=2691244 classe=TPanel valor=''
+    Pane '' id=3806560 classe=TPanel valor=''
+    Pane '' id=5903808 classe=TDock97 valor=''
+    Pane '' id=3150224 classe=TDock97 valor=''
+    Pane '' id=4265202 classe=TDock97 valor=''
+    Pane '' id=2033758 classe=TToolWindow97 valor=''
+    Pane '' id=4723124 classe=TPanel valor=''
+    Pane '' id=2232774 classe=TAdvOfficeTabSet valor=''
+    Pane '' id=3806234 classe=TAdvGlowButton valor=''
+    Pane '' id=3345870 classe=TPanel valor=''
+    Pane '' id=1838610 classe=TAdvOfficePager valor=''
+    Pane '' id=3280432 classe=TPanel valor=''
+    Pane '' id=4134456 classe=TPanel valor=''
+    Pane '' id=660240 classe=SMTScrollBox valor=''
+    Edit '' id=2625966 classe=TNewMaskEdit valor=''
+    Edit '' id=1576296 classe=TNewMaskEdit valor='OEM'
+    Pane '' id=1511628 classe=TPanel valor=''
+    Pane '' id=3018370 classe=TPanel valor=''
+    Pane '' id=3936406 classe=TPanel valor=''
+    Pane '' id=726266 classe=TTree valor=''
+    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar classe= valor='Horizontal'
+    Button 'Column left' id=UpButton classe= valor='Column left'
+    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
+    Button 'Page right' id=DownPageButton classe= valor='Page right'
+    Button 'Column right' id=DownButton classe= valor='Column right'
+JANELA 'Ciclo de PN - lote' classe TkTopLevel
+    Pane '' id= classe=TkChild valor=''
+    Pane '' id= classe=TkChild valor=''
+    Pane '' id= classe=TkChild valor=''
+    ScrollBar '' id= classe=ScrollBar valor=''
+    Button 'Line up' id=UpButton classe= valor='Line up'
+    Button 'Page up' id=UpPageButton classe= valor='Page up'
+    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
+    Button 'Line down' id=DownButton classe= valor='Line down'
+    Pane '' id= classe=TkChild valor=''
+    Image '' id= classe=Static valor=''
+    Button '' id= classe=Button valor=''
+    Button '' id= classe=Button valor=''
+    Pane '' id= classe=TkChild valor=''
+    Button '' id= classe=Button valor=''
+    Button '' id= classe=Button valor=''
+    Button '' id= classe=Button valor=''
+    Pane '' id= classe=TkChild valor=''
+    Button '' id= classe=Button valor=''
+    Button '' id= classe=Button valor=''
+    Button '' id= classe=Button valor=''
+    Pane '' id= classe=TkChild valor=''
+    Image '' id= classe=Static valor=''
+    TitleBar '' id= classe= valor=''
+    MenuBar 'System' id=MenuBar classe= valor='System'
+    MenuItem 'System' id= classe= valor='System'
+    Button 'Minimize' id= classe= valor='Minimize'
+    Button 'Maximize' id= classe= valor='Maximize'
+    Button 'Close' id= classe= valor='Close'
+JANELA 'Activity Center' classe OneDriveReactNativeWin32WindowClass
+JANELA 'AutoVue' classe WindowsForms10.Window.8.app.0.141b42a_r17_ad1
+JANELA 'MELHORIA DO PYTHON - OneNote' classe Framework::CFrame
+JANELA 'Citrix Workspace' classe HwndWrapper[SelfService.exe;main;5d1a54de-4666-418a-8e57-d624cb7d841e]
+JANELA 'Settings' classe Windows.UI.Core.CoreWindow
+JANELA 'Settings' classe ApplicationFrameWindow
+JANELA 'Windows Input Experience' classe Windows.UI.Core.CoreWindow
+JANELA 'Implementation Bot – verificar.py' classe SunAwtFrame
+JANELA 'Email – RENAN MAGALHAES CAMPOS DE ABREU – Outlook' classe Outlook Host
+JANELA 'Copilot' classe Chrome_WidgetWin_1
+JANELA 'eNews Hub - Página Inicial and 1 more page - Work - Microsoft\u200b Edge' classe Chrome_WidgetWin_1
+JANELA 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams' classe TeamsWebView
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
+    Pane 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams' id= classe=Chrome_WidgetWin_1 valor='Chat | SHARKÃO TUTORIAIS | Microsoft Teams'
+    Pane '' id= classe=Intermediate D3D Window valor=''
+    Pane 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams - Web content' id= classe=RootView valor='Chat | SHARKÃO TUTORIAIS | Microsoft Teams - Web content'
+    Pane '' id= classe=NonClientView valor=''
+    Pane '' id= classe=EmbeddedBrowserTabRootView valor=''
+    Pane '' id= classe=NativeFrameView valor=''
+    Pane '' id= classe=ClientView valor=''
+    Document 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams' id=RootWebArea classe= valor='Chat | SHARKÃO TUTORIAIS | Microsoft Teams'
+    Pane '' id= classe=ms-Fabric--isFocusHidden valor=''
+    Group '' id=app classe= valor=''
+    Group '' id= classe=fui-AppLayout ___1qw8lf9 f1ewtqcl f13qh94s f1l02sjl f1immsc2 f6dzj5z f10pi13n fly5x3f f1eay3tv f1uxznzt fm9jat7 f138vucn valor=''
+    Button 'Recolher barra\xa0de aplicativos' id=menur4 classe=fui-Button r1f29ykk ___tcr5430 fwbmr0d f18ktai2 ft85np5 fy9rknc figsok6 fwrc4pm fj0ryk1 f44c6la f1gl81tg ff49k79 fyxfkj9 fg3q0zm f1ewtqcl f10pi13n f1ieci9l f3rmtva f139oj5f f146ro5n fbmy5og fkam630 f1s2aq7o f1fig6q3 f8ldgkw f1ebragv f1dlkfrq f1tqdzup fvnq6it f1u5se5m fc397y7 f1mfizis f6s8nf5 fp9zvwm valor='Recolher barra\xa0de aplicativos'
+    Button 'Voltar' id=menur2a classe=fui-Button r1f29ykk fui-MenuButton ___19wjxoq f3rmtva f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la fbmy5og fkam630 f12awlo f1fig6q3 f8ldgkw valor='Voltar'
+    Button 'Avançar' id= classe=fui-Button r1f29ykk fui-MenuButton ___13n85x4 f3rmtva f1p3nwhy f11589ue f1q5o8ev f1pdflbu f1s2aq7o f1cio4g9 f1s2uweq fr80ssc f1ukrpxl fecsdlb fvgxktp f19vpps7 fv5swzo f9r0db0 fhvnf4x fb6swo4 f1klyf7k f232fm2 f1uhomfy f1g9va8i fwgvudy fj8k9ua fa9u7a5 fw24f3 fpmuzpx fdrzuqr f15x8b5r fphbwmw f1al02dq fy9mucy fom6jww f14ptb23 f9dbb4x f3qs60o fwd1oij f5u9ap2 f1cyfu5x f127ot8j f19etb0b f4f984j f3d22hf fw441p0 fifrq0d f196mwp7 f1l6uprw fnekfq f1m71e0y f1nznrny fq8nxuu ftoixeo f1ao3jkc f168odog f18ktai2 fwbmr0d f44c6la fbmy5og fkam630 f12awlo valor='Avançar'
+    Group '' id= classe= valor=''
+    Group '' id= classe=___16jv2k8 ft85np5 f22iagw f122n59 fly5x3f faabnot valor=''
+    ComboBox 'Pesquisar ou perguntar ao Copilot (Ctrl+E)' id=ms-searchux-input classe=___h4pmer0 fj25m7a faev5xe f3rmtva f1ym3bx4 f1mo0ibp fjoy568 f22iagw fly5x3f f1l02sjl f177v4lu fcoa6sg fwyc1cq fe8842h f1062oeo valor=' '
+    Button 'Configurações e muito mais' id=more-options-header classe=fui-Button r1f29ykk ___yxz4b20 fhovq9v f1p3nwhy f11589ue f1q5o8ev f1pdflbu f1s2aq7o f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum f18ktai2 fwbmr0d f44c6la f10pi13n f1gl81tg fbmy5og fkam630 f12awlo f1tvt47b f1fig6q3 valor='Configurações e muito mais'
+    Button 'Seu\xa0perfil, status Em uma reunião ' id=idna-me-control-avatar-trigger classe=fui-Button r1f29ykk ___1dj2vf7 fhovq9v fghlq4f f1gn591s fb073pr fjscplz fkfq4zb f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum f44lkw9 f1gou5sz fanj13w foeb2x fulf6x3 f1062rbf f1hu3pq6 fq02s40 f19f4twv f1f7bkv5 f1g0x7ka fhxju0i f1qch9an f1cnd47f f5ogflp f1hqa2wf f1f09k3d finvdd3 f14lrs7s f1w5jphr f12clzc2 f13rz2uq fxa983u faaauo3 f14dplew ff4w5z6 f1slf1ze fsap1ud f33ndkz f17t0x8g f194v5ow f1qgg65p fk7jm04 f1hfsmdc valor='Seu\xa0perfil, status Em uma reunião '
+    Image 'Foto do perfil de RENAN MAGALHAES CAMPOS DE ABREU.' id=avatar-r2h classe=fui-Avatar r81b29z ___vhq51n0 f1w9dchk fxldao9 f1tlnv9o f13ar0e0 fid048z fy9rknc valor='Foto do perfil de RENAN MAGALHAES CAMPOS DE ABREU.'
+    Group 'Aplicativos' id= classe=___13dbeep f22iagw f122n59 f5pgtk9 f1vx9l62 f1c21dwh f1ja72i3 valor='Aplicativos'
+    Group 'eNews' id= classe=___77lcry0 f10pi13n valor='eNews'
+    Button 'eNews' id=d2c6f111-ffad-42a0-b65e-ee00425598aa classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='eNews'
+    Image 'To get missing image descriptions, open the context menu.' id= classe= valor='To get missing image descriptions, open the context menu.'
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'EMpower' id= classe=___77lcry0 f10pi13n valor='EMpower'
+    Button 'EMpower' id=44e9ee80-311d-4302-b511-75243d37036d classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='EMpower'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Emergência' id= classe=___77lcry0 f10pi13n valor='Emergência'
+    Button 'Emergência' id=d0b3717b-caf0-4bca-be93-60937277d7b2 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Emergência'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Atividade' id= classe=___77lcry0 f10pi13n valor='Atividade'
+    Button 'Atividade' id=14d6962d-6eeb-4f48-8890-de55454bb136 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Atividade'
+    Group 'Calendário' id= classe=___77lcry0 f10pi13n valor='Calendário'
+    Button 'Calendário' id=ef56c0de-36fc-4ef8-b417-3d82ba9d073c classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Calendário'
+    Group 'Chat' id= classe=___77lcry0 f10pi13n valor='Chat'
+    Button 'Chat' id=3b64df9d-7e97-4d9c-ac5c-2e0a5d8e6f40 classe=fui-Button r1f29ykk ___1t0keys fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f198j0k f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 f1h3a8gf f1nz3ub2 valor='Chat'
+    Group 'Copilot' id= classe=___77lcry0 f10pi13n valor='Copilot'
+    Button 'Copilot' id=b5abf2ae-c16b-4310-8f8a-d3bcdb52f162 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Copilot'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Chamadas' id= classe=___77lcry0 f10pi13n valor='Chamadas'
+    Button 'Chamadas' id=20c3440d-c67e-4420-9f80-0e50c39693df classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Chamadas'
+    Group 'OneDrive' id= classe=___77lcry0 f10pi13n valor='OneDrive'
+    Button 'OneDrive' id=5af6a76b-40fc-4ba1-af29-8f49b08e44fd classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='OneDrive'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'EVA' id= classe=___77lcry0 f10pi13n valor='EVA'
+    Button 'EVA' id=02ad78e4-a1d4-473a-86a3-87ea63c51d57 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='EVA'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Engage' id= classe=___77lcry0 f10pi13n valor='Engage'
+    Button 'Engage' id=db5e5970-212f-477f-a3fc-2227dc7782bf classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Engage'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Viva Insights' id= classe=___77lcry0 f10pi13n valor='Viva Insights'
+    Button 'Viva Insights' id=57e078b5-6c0e-44a1-a83f-45f75b030d4a classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Viva Insights'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Viva Learning' id= classe=___77lcry0 f10pi13n valor='Viva Learning'
+    Button 'Viva Learning' id=2e3a628d-6f54-4100-9e7a-f00bc3621a85 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Viva Learning'
+    Image '' id= classe= valor=''
+    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
+    Group 'Repositório' id= classe=___77lcry0 f10pi13n valor='Repositório'
+    Button 'Repositório' id=ac40aa4a-fef1-4896-aea2-46d1c14dbfd5 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Repositório'
+    Group 'Exibir mais aplicativos' id=menur28 classe=___77lcry0 f10pi13n valor='Exibir mais aplicativos'
+    Button 'Exibir mais aplicativos' id= classe=fui-Button r1f29ykk ___1aoulmn f18ktai2 ftgf7lp f44c6la fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1couhl3 fhovq9v figsok6 f11uhznr f1u8i3ug fvi4nxw fz7cnr3 f1o7qkhw fzpis3h f1q3txrk fj239l f1tx4pjd f1xqy1su fokr779 f5pgtk9 valor='Exibir mais aplicativos'
+    StatusBar '' id=DndLiveRegion-0 classe= valor=''
+    Group '' id= classe=fui-AppLayoutArea ___soea6y0 f1ewtqcl f1immsc2 f6dzj5z f10pi13n f1jkgz4 f1x3wr0m fv3ip44 fibhlys fav8ueh f19l78gq f1asspy ff8gh7k fyb0dc9 f1760aly f1pvy21g fb2y73i ffoc445 f4iuumn f1ceumfd f1xzzuro fmq4len f180iimo f1w2pcvc f19xy3ti f10vmkzp f1bvojbv f1o6stv4 f1gyt73z fwiofl5 f15jae4m f8bvcdq f1dgt99y f1hffz43 f1e8igau f1jowmvm f1ca8b3e fkghzy fq35vth f123qsx7 f5ve29m fl4td7 f12vwdbn f145mhtz fsxv6q3 f1hwi66u f1w3aflr f19sjy7d f19ayll7 fbz5t8k f1xunuz7 fxy6710 f1mxcxub f6s8nf5 f1305ibp f1jtucq0 f1sy8t6p f1xcw3jt valor=''
+    Group '' id= classe=___l67d6j0 f1g8k7os f22iagw f1vx9l62 f1xcgk68 f1p9o1ba f1sil6mw f1s7izlu valor=''
+    Text 'Chat' id= classe=fui-Subtitle2Stronger fui-Text ___1j9m3ce fk6fouc fg38ndl faaz57k flh3ekv fpgzoln f1w7gpdv fz5stix f1a3p1vp f1cmbuwj valor='Chat'
+    ToolBar 'Rail actions' id= classe=fui-Toolbar ___56tqxz0 f22iagw f122n59 f1yqiaad valor='Rail actions'
+    Button 'Mais opções de lista' id=menurese classe=fui-Button r1f29ykk ___1cf351u f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la valor='Mais opções de lista'
+    Button 'Mostrar caixa de texto de filtro' id= classe=fui-Button r1f29ykk ___hidquv0 fhovq9v f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb f9ql6rf f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum f18ktai2 fwbmr0d f44c6la f10pi13n valor='Mostrar caixa de texto de filtro'
+    Button 'Nova mensagem' id= classe=fui-Button r1f29ykk ___ru405w0 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1a8nydr f2bo7k7 f44c6la f1ir9xal valor='Nova mensagem'
+    Button 'Novos itens' id=menuresl classe=fui-Button r1f29ykk ___1laj28s f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1ml7wda f11u7vat f44c6la f64fuq3 valor='Novos itens'
+    Group 'Filtro' id= classe=fui-Primitive ___170bedk f155s2he valor='Filtro'
+    ToolBar 'Opções de filtro' id= classe=___hylkha0 f13cqjtw f22iagw fni485r fjuset5 fv09fmg f1ehq0pi f1vx9l62 fqerorx fy77jfu valor='Opções de filtro'
+    Button 'Não lido' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Não lido'
+    Button 'Canais' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Canais'
+    Button 'Chats' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Chats'
+    Button 'Chats de reunião' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Chats de reunião'
+    Button 'Mais filtros' id= classe=fui-Button r1f29ykk ___r83ez90 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z ft85np5 fod5ikn figsok6 fwrc4pm fazmxh f1jt17bm f10pi13n fn8iata fww94b8 fmxesvd valor='Mais filtros'
+    Tree 'Teams' id= classe=fui-Tree rnv2ez3 ___frqlm60 f1tqdzup fd7kbkh f1xqy1su f5zp4f f1c88k3p f1p9o1ba fl27ibc fx0g9n fhiqtkz valor='Teams'
+    TreeItem 'Copilot' id=menuret5 classe=fui-TreeItem r15xhw3a ___1k0lugy f10bgyvd fy0dxe2 f1d2rq10 valor='Copilot'
+    TreeItem 'Exibições rápidas' id= classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Exibições rápidas'
+    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
+    TreeItem 'Menções' id=menuretc classe=fui-TreeItem r15xhw3a ___fp7qlp0 f1h0rod3 fy0dxe2 f1d2rq10 valor='Menções'
+    TreeItem 'Descobrir' id=menureth classe=fui-TreeItem r15xhw3a ___fp7qlp0 f1h0rod3 fy0dxe2 f1d2rq10 valor='Descobrir'
+    TreeItem 'Rascunhos' id=menuretm classe=fui-TreeItem r15xhw3a ___fp7qlp0 f1h0rod3 fy0dxe2 f1d2rq10 valor='Rascunhos'
+    TreeItem 'Favoritos' id=menuretr classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Favoritos'
+    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
+    TreeItem 'Chat RENAN MAGALHAES CAMPOS DE ABREU (Você)' id=menureu0 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat RENAN MAGALHAES CAMPOS DE ABREU (Você)'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat VALDO MONTEIRO PEREIRA JUNIOR Ao telefone Última mensagem Você: Bom dia! Ok, obrigado! 11/24' id=menureu6 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat VALDO MONTEIRO PEREIRA JUNIOR Ao telefone Última mensagem Você: Bom dia! Ok, obrigado! 11/24'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat OSVALDO ANTONIO DE PAULA Apresentando Última mensagem Você: Osvaldo, boa tarde. Te agradeço imensamente pelo "caminho das pedras"! rs 07/14' id=menureuc classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat OSVALDO ANTONIO DE PAULA Apresentando Última mensagem Você: Osvaldo, boa tarde. Te agradeço imensamente pelo "caminho das pedras"! rs 07/14'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem '🪧 PLACARDS' id=menureui classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='🪧 PLACARDS'
+    Group '' id= classe=___i2zksr0 f1a3p1vp f22iagw f4l2907 f122n59 valor=''
+    Image '🪧' id= classe=fui-Image ___xsybwz0 fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f64fuq3 fjamq6b f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='🪧'
+    TreeItem 'Chats' id=menureun classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Chats'
+    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
+    TreeItem 'Chats em grupo 4+1 Tem mensagens fixadas Última mensagem THIAGO LUIZ DE: kkkkk 3:39 PM' id=menurevk classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chats em grupo 4+1 Tem mensagens fixadas Última mensagem THIAGO LUIZ DE: kkkkk 3:39 PM'
+    Text '' id= classe= valor=''
+    TreeItem 'Chats em grupo SHARKÃO TUTORIAIS Última mensagem LEANDRO DE FARIA: SJ_Process-269282 SJ_Process-269239 3:37 PM' id=menurjs4 classe=fui-TreeItem r15xhw3a ___1vv2ojz f1h0rod3 fy0dxe2 ferormf fltz6oj valor='Chats em grupo SHARKÃO TUTORIAIS Última mensagem LEANDRO DE FARIA: SJ_Process-269282 SJ_Process-269239 3:37 PM'
+    Text '' id= classe= valor=''
+    TreeItem 'Mensagem não lida Chats em grupo IMPLEMENTAÇÃO E2 Última mensagem VITOR ORLANDO: Se já estiver liberado para passar do PE sim 3:32 PM' id=menurf10 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Mensagem não lida Chats em grupo IMPLEMENTAÇÃO E2 Última mensagem VITOR ORLANDO: Se já estiver liberado para passar do PE sim 3:32 PM'
+    Text '' id= classe= valor=''
+    TreeItem 'Mensagem não lida Chats em grupo E1 - Serie Última mensagem BRUNA ALANA MESSIAS: beleza, se não conseguir me avisa por favor 3:22 PM' id=menureve classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Mensagem não lida Chats em grupo E1 - Serie Última mensagem BRUNA ALANA MESSIAS: beleza, se não conseguir me avisa por favor 3:22 PM'
+    Text '' id= classe= valor=''
+    TreeItem 'Chat LUCAS RAFAEL HARA MOTTA Ausência temporária Última mensagem Você: Booa tarde Hara! Tudo certo? \xa0 Cara, me informaram que você tem a licença do Githu… 2:45 PM' id=menurjpt classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LUCAS RAFAEL HARA MOTTA Ausência temporária Última mensagem Você: Booa tarde Hara! Tudo certo? \xa0 Cara, me informaram que você tem a licença do Githu… 2:45 PM'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat RAFAEL HENRIQUE SELICANI Ao telefone Última mensagem Enviou um arquivo 2:06 PM' id=menurf00 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat RAFAEL HENRIQUE SELICANI Ao telefone Última mensagem Enviou um arquivo 2:06 PM'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem "Chat ESPARZA Victor EV - EMBRAER Externo\xa0conhecido Disponível Última mensagem Você: If this file can't run, we can make a call to solve this, no problem\xa0😏 1:39 PM" id=menurf16 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor="Chat ESPARZA Victor EV - EMBRAER Externo\xa0conhecido Disponível Última mensagem Você: If this file can't run, we can make a call to solve this, no problem\xa0😏 1:39 PM"
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'Externo\xa0conhecido' id=trust-indicator:19:632de8a2-796d-43bd-bc67-0f3c1d7c013f_a2811b2e-8575-4cc3-9633-de74293a32f8@unq.gbl.spaces classe=fui-Flex ___y7w1600 ftuwxu6 f17mccla f4l2907 frkrog8 f1mpe4l3 f1205bnn f1wgxgin f1ekcaio f1jlpb2r f1a3p1vp f1c5fvqg f1euv43f valor='Externo\xa0conhecido'
+    Text '' id= classe= valor=''
+    TreeItem 'Chat YGOR ARRUDA INOUYE Ausente Última mensagem Você: eu subo lá 1:37 PM' id=menurf0q classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat YGOR ARRUDA INOUYE Ausente Última mensagem Você: eu subo lá 1:37 PM'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat de reunião Indicador de OTD e ciclo dos WFs - Uso de dados do Smarteam Última mensagem A gravação está pronta 11:35 AM' id=menureus classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião Indicador de OTD e ciclo dos WFs - Uso de dados do Smarteam Última mensagem A gravação está pronta 11:35 AM'
+    Image '' id=avatar-reuv classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chats em grupo ANDERSON FERREIRA DOS, +4 Última mensagem GABRIEL ISIDORE PRATA: Corrigir Honeycomb core PN no SPD 87835. 11:29 AM' id=menurev2 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chats em grupo ANDERSON FERREIRA DOS, +4 Última mensagem GABRIEL ISIDORE PRATA: Corrigir Honeycomb core PN no SPD 87835. 11:29 AM'
+    Text '' id= classe= valor=''
+    TreeItem 'Chat de reunião Churrasco fim de ano GDE (Quintino´s fest 2026) Tem mensagens fixadas Última mensagem DARCI PEREIRA: kkkk Mudo ativado 11:29 AM' id=menurev8 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião Churrasco fim de ano GDE (Quintino´s fest 2026) Tem mensagens fixadas Última mensagem DARCI PEREIRA: kkkk Mudo ativado 11:29 AM'
+    Image '' id=avatar-revb classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chats em grupo E1 - NC (Novas Configurações) Última mensagem LETICIA DE ALMEIDA CARDOSO: feito 11:05 AM' id=menurevq classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chats em grupo E1 - NC (Novas Configurações) Última mensagem LETICIA DE ALMEIDA CARDOSO: feito 11:05 AM'
+    Text '' id= classe= valor=''
+    TreeItem 'Chat NILSON AKIO AOKI Em uma reunião Última mensagem Você: Enviou um arquivo 10:12 AM' id=menurf06 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat NILSON AKIO AOKI Em uma reunião Última mensagem Você: Enviou um arquivo 10:12 AM'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat MICHEL MICHELS Ocupado Última mensagem Você: Bom dia Michel, tudo certo?\xa0 \xa0 A macro é a E1 Tools, eu adicionei essa funcionalid… 9:52 AM' id=menurf0c classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat MICHEL MICHELS Ocupado Última mensagem Você: Bom dia Michel, tudo certo?\xa0 \xa0 A macro é a E1 Tools, eu adicionei essa funcionalid… 9:52 AM'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat LUBRANO Pedro (SAFRAN CABIN) Externo\xa0conhecido Ausente Última mensagem rock star tirou nossa alegria 9:18 AM' id=menurf0i classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LUBRANO Pedro (SAFRAN CABIN) Externo\xa0conhecido Ausente Última mensagem rock star tirou nossa alegria 9:18 AM'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'Externo\xa0conhecido' id=trust-indicator:19:0fb61047-7d69-4244-8353-c2b2d1dc56fc_a2811b2e-8575-4cc3-9633-de74293a32f8@unq.gbl.spaces classe=fui-Flex ___y7w1600 ftuwxu6 f17mccla f4l2907 frkrog8 f1mpe4l3 f1205bnn f1wgxgin f1ekcaio f1jlpb2r f1a3p1vp f1c5fvqg f1euv43f valor='Externo\xa0conhecido'
+    Text '' id= classe= valor=''
+    TreeItem 'Chat de reunião Reunião de Time - VTE/DEC/GDE//PIN Última mensagem NILSON AKIO: Boa tarde\xa0Todos\xa0segue card do evento da área sexta, apontar 4:00 \xa0 [PROJINTCABIN-1… 12/07' id=menurf1e classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião Reunião de Time - VTE/DEC/GDE//PIN Última mensagem NILSON AKIO: Boa tarde\xa0Todos\xa0segue card do evento da área sexta, apontar 4:00 \xa0 [PROJINTCABIN-1… 12/07'
+    Image '' id=avatar-rf1h classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat ERIK BRUNO ALVES Disponível Última mensagem qualquer coisa chama aqui 12/07' id=menurf1k classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat ERIK BRUNO ALVES Disponível Última mensagem qualquer coisa chama aqui 12/07'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat de reunião PoC - Demanda de substiuição de componente obsoleto (processo E2) Última mensagem ANDERSON NASCIMENTO: Galera boa tarde! Só para informar a parte da automação do part 3d está pronta teste… 12/07' id=menurf1q classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião PoC - Demanda de substiuição de componente obsoleto (processo E2) Última mensagem ANDERSON NASCIMENTO: Galera boa tarde! Só para informar a parte da automação do part 3d está pronta teste… 12/07'
+    Image '' id=avatar-rf1t classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat Jira Última mensagem Cartão enviado 12/07' id=menurf20 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat Jira Última mensagem Cartão enviado 12/07'
+    Button ' Bot Disponível' id= classe=fui-StyledText ___4n67wy0 f1mo0ibp fjoy568 ff5ikls f1qumt79 valor=' Bot Disponível'
+    Text '' id= classe= valor=''
+    TreeItem 'Chat LETICIA DE ALMEIDA CARDOSO RIBEIRO Disponível Última mensagem de nada 😉\xa0foi mal a demora rs 12/07' id=menurf27 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LETICIA DE ALMEIDA CARDOSO RIBEIRO Disponível Última mensagem de nada 😉\xa0foi mal a demora rs 12/07'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat BENITO AUGUSTO FERRARA Ao telefone Última mensagem Você: blzz Rascunho 12/07' id=menurf2d classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat BENITO AUGUSTO FERRARA Ao telefone Última mensagem Você: blzz Rascunho 12/07'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat LUIZ ANTONIO PIEDADE JUNIOR Disponível Última mensagem Você: tamo juntoo 12/07' id=menurf2j classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LUIZ ANTONIO PIEDADE JUNIOR Disponível Última mensagem Você: tamo juntoo 12/07'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat de reunião OJT preenchimento Cards JIRA (Time Projeto) Última mensagem ADENILSON DE PAIVA: e para controle individual, tem como criar um dashboard personalizado individual, pa… 12/07' id=menurj38 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião OJT preenchimento Cards JIRA (Time Projeto) Última mensagem ADENILSON DE PAIVA: e para controle individual, tem como criar um dashboard personalizado individual, pa… 12/07'
+    Image '' id=avatar-rj3b classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Chat SILVIO HENRIQUE PINTO Disponível Última mensagem Você: Enviou uma imagem 11/26' id=menuripn classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat SILVIO HENRIQUE PINTO Disponível Última mensagem Você: Enviou uma imagem 11/26'
+    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Text '' id= classe= valor=''
+    TreeItem 'Ver mais' id= classe=fui-TreeItem r15xhw3a ___11osdj8 f1h0rod3 fy0dxe2 fxldao9 f1ysfysz f168d3zp valor='Ver mais'
+    TreeItem 'Equipes e\xa0canais Não lido Tem um menu de contexto' id=menurf2r classe=fui-TreeItem r15xhw3a ___t5gbjj0 f10bgyvd febqm8h fn9nna4 f37esnc valor='Equipes e\xa0canais Não lido Tem um menu de contexto'
+    Group 'Equipes e\xa0canais Não lido Tem um menu de contexto' id=1b5ba8a2-315d-45ce-959a-42b748c01de7~a2811b2e-8575-4cc3-9633-de74293a32f8~TeamsAndChannels classe=fui-TreeItemLayout ryb8khq ___6x51no0 fk6fouc fkhj508 figsok6 f1i3iumi fo100m9 f126qiur f1ysfysz fxldao9 ft85np5 f1a3p1vp f11d4kpn f1bcydk9 fasdc45 f146ro5n f1r3emre f1jp5ecu f9mwxct f1hgzvnp fkam630 f1g7wu07 f1ymv0y2 fxenbkn f1jzjp62 valor='Equipes e\xa0canais Não lido Tem um menu de contexto'
+    TreeItem 'Comunidades' id=menurf30 classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Comunidades'
+    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
+    TreeItem 'Comunidade CdP de Interiores 12/07' id=menurf35 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade CdP de Interiores 12/07'
+    Text '' id= classe= valor=''
+    TreeItem 'Comunidade Interior, Noise & Vibration 12/07' id=menurf3b classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade Interior, Noise & Vibration 12/07'
+    Text '' id= classe= valor=''
+    TreeItem 'Comunidade One Team 12/04' id=menurf3h classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade One Team 12/04'
+    Text '' id= classe= valor=''
+    TreeItem 'Comunidade Security4Us 12/03' id=menurf3n classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade Security4Us 12/03'
+    Text '' id= classe= valor=''
+    TreeItem 'Comunidade AI at Embraer 12/02' id=menurf3t classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade AI at Embraer 12/02'
+    Text '' id= classe= valor=''
+    TreeItem 'Comunidade Tecnologia de Projeto de Produto 12/02' id=menurf43 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade Tecnologia de Projeto de Produto 12/02'
+    Text '' id= classe= valor=''
+    TreeItem 'Comunidade COBE 11/27' id=menurf49 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade COBE 11/27'
+    Text '' id= classe= valor=''
+    TreeItem 'Ver todas as suas comunidades' id= classe=fui-TreeItem r15xhw3a ___1p1uzld f1h0rod3 fy0dxe2 fxldao9 f1ysfysz valor='Ver todas as suas comunidades'
+    StatusBar '' id=DndLiveRegion-30 classe= valor=''
+    ToolBar 'Ir para' id= classe=fui-Toolbar fui-RailJumperToolbar ___1ignpky f13qh94s f122n59 fk8j09s ffczdla f1nbblvp f1yqiaad fg43m5f fl27ibc f1a3p1vp f1aqabr7 f1mtc5sm f1c2z91y valor='Ir para'
+    Separator '' id= classe=fui-RailJumperToolbar__divider ___1gs99i9 fm1owph f147r4k8 f14t3ns0 f1vqeze9 frevy5r f1orqat1 ffbvwxd f1sg8ttx fj4wkfc valor=''
+    Button 'Equipes e\xa0canais Não lido Tem um menu de contexto' id= classe=fui-Button r1f29ykk fui-RailJumperToolbarPrimaryButton ___3myf8f0 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu f19n0e5 fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan fk6fouc fkhj508 flh3ekv f1i3iumi fo7qwa0 f1daddc4 f1daok31 fbhxue7 fbhnoac f10xftxj fqnrpmb f1liudxp f1dgenwb ftqa4ok f2hkw1w fckj29m f1sz3cwz fu5nqqq f13prjl2 f1czftr5 f1nl83rv valor='Equipes e\xa0canais Não lido Tem um menu de contexto'
+    Slider 'Redimensionar esquerda painel' id= classe=___1wp8swp f1l02sjl valor='Redimensionar esquerda painel'
+    Group '' id=chat-header-19:538eff837639453c94803c5bd58d654f@thread.v2 classe= valor=''
+    Button 'Alterar a imagem de perfil do grupo' id= classe=fui-Button r1f29ykk ___1rouuml f1c21dwh fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1gl81tg f10pi13n f1mk8lai f1s184ao fyxfkj9 f1nxs5xn f17bzqcb fwbmr0d fa6x9kn f44lkw9 f19qollc f1wd43v9 f2yyprc fnjan4t valor='Alterar a imagem de perfil do grupo'
+    Text 'SHARKÃO TUTORIAIS' id= classe=fui-StyledText ___13hhnp5 f122n59 fxbgha9 f89nj2a f1vn7cxg f1s184ao fz5stix f1a3p1vp f1cmbuwj f19n0e5 valor='SHARKÃO TUTORIAIS'
+    Button 'Nomear chat em grupo' id= classe=fui-Button r1f29ykk ___kxxtxr0 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1mk8lai fq2vo04 f44c6la f19au66r fjv2561 fjf1xye valor='Nomear chat em grupo'
+    Tab '' id= classe=fui-TabList ___1vid6b2 f22iagw f1063pyq fi64zpg flvyvdh f1wwj2d7 f1q9h2pe f1hzsgrp valor=''
+    TabItem 'Chat' id=com.microsoft.chattabs.chat classe=fui-Tab ___1x954q3 f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1gl81tg f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx f1cadz5z fwhdxxj fintccb ffplhdr fjo17wb f148789c fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f1ksivud f3b9emi f13zj6fq f1mdlcz9 f1476jrx f18q216b f1wf6u82 f1xwit7m f1ksfgwi fo72kxq f1vx7lu8 f1lvlocs fb2fd0s f3zykoq fz5stix f5p0z4x fhwpy7i f6zz20j f1ai4sc1 f1rnm8gg f1x3cmqg fug4aj8 f1q7ujh valor='Chat'
+    TabItem 'Compartilhado' id=com.microsoft.chattabs.files classe=fui-Tab ___1qplj3x f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1a3p1vp f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx fmmjozx fqhzt5g f7l5cgy fpkze5g f1iywnoi f9n45c4 fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f3zykoq fz5stix f5p0z4x f1lvlocs fb2fd0s valor='Compartilhado'
+    TabItem 'Notas' id=com.microsoft.chattabs.chatnotes classe=fui-Tab ___1qplj3x f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1a3p1vp f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx fmmjozx fqhzt5g f7l5cgy fpkze5g f1iywnoi f9n45c4 fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f3zykoq fz5stix f5p0z4x f1lvlocs fb2fd0s valor='Notas'
+    TabItem 'Recapitular' id=com.microsoft.chattabs.recap classe=fui-Tab ___1qplj3x f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1a3p1vp f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx fmmjozx fqhzt5g f7l5cgy fpkze5g f1iywnoi f9n45c4 fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f3zykoq fz5stix f5p0z4x f1lvlocs fb2fd0s valor='Recapitular'
+    TabItem 'Adicionar uma guia' id=addTabButton classe=fui-Button r1f29ykk ___1owdflu f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la f1pit55b f1orqat1 f136mcbi ffbvwxd ftqa4ok f2hkw1w fqrak0z valor='Adicionar uma guia'
+    StatusBar '' id=DndLiveRegion-39 classe= valor=''
+    ToolBar 'Ações de\xa0chat' id= classe=fui-Toolbar ___1dh36qw f22iagw f122n59 fvz760z f127fray fi64zpg valor='Ações de\xa0chat'
+    Button 'Reunir agora' id= classe=fui-Button r1f29ykk ___1icx87x fhovq9v fkfq4zb f11oyicx f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum ff9s3yw f1rispym fifp7yv f1ml7wda f1txa70a f1h01sg5 f1p1ovsp fb40n2d fff0cuw f1onpts6 valor='Reunir agora'
+    Button 'Mais opções de chamada' id=menurjto classe=fui-Button r1f29ykk fui-MenuButton ___1rjogas f1c21dwh fkfq4zb f11oyicx f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq f1asdtw4 favt5ul fgy3rgt fod5ikn fl43uef faaz57k f1b6alqh fjy1crr f1txa70a f1p1ovsp fb40n2d fff0cuw f1nudllo valor='Mais opções de chamada'
+    Button 'Exibir e adicionar participantes, 3\xa0participantes' id= classe=fui-Button r1f29ykk ___1co3nww f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f7nlbp4 fy9rknc flh3ekv f1d2rq10 f107v6xj f2nt4zj fudbr5a valor='Exibir e adicionar participantes, 3\xa0participantes'
+    Separator '' id= classe=fui-Divider ___1vojs62 f22iagw f1lwjmbk f2xjimc f122n59 f1ewtqcl f1vx9l62 fqerorx f10pi13n fk6fouc fy9rknc figsok6 fwrc4pm f17mccla fyl8oag f16vkdww fhsnbul f1gw3sf2 f1ly5f7u f1s3tz6t f1wl9k8s f13zj6fq fkfq4zb f5g06un f13sxdku f1x6bl8t f1n015lb fvod1wy fwslg65 f103fvts flk0e17 f16gbxbe f1yq6w5o f9sc749 fhkwbjy flthirb f13hvwk3 f19onpk6 f1kyqvp9 fesgyo fzynn9s fekrn8e frvgh55 fjw5fx7 f7nlbp4 valor=''
+    Group 'Recursos do\xa0Painel Lateral' id= classe=fui-ToolbarGroup ___1wrlx8u f22iagw f122n59 valor='Recursos do\xa0Painel Lateral'
+    Button 'Abrir Copilot' id= classe=fui-Button r1f29ykk ___1iro9c5 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18p0k4z f1szoe96 f1d2rq10 f18ktai2 ff49k79 valor='Abrir Copilot'
+    Button 'Localizar no chat' id= classe=fui-Button r1f29ykk ___1iro9c5 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18p0k4z f1szoe96 f1d2rq10 f18ktai2 ff49k79 valor='Localizar no chat'
+    Button 'Abrir detalhes do chat' id= classe=fui-Button r1f29ykk ___1iro9c5 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18p0k4z f1szoe96 f1d2rq10 f18ktai2 ff49k79 valor='Abrir detalhes do chat'
+    Button 'Mais opções de chat' id=menurjra classe=fui-Button r1f29ykk ___1cf351u f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la valor='Mais opções de chat'
+    Group '' id=message-pane-layout-a11y classe=fui-Flex vdi-occlusion ___auhvw30 f22iagw f1vx9l62 fly5x3f f1l02sjl fprs0cq f5zp4f f1ko8pzx fo9lwiw fi64zpg f1qkqd15 valor=''
+    Group 'Lista de Mensagens' id= classe=fui-Flex ___xuy9gc0 f22iagw f1vx9l62 fly5x3f f1l02sjl fqerorx f1p9o1ba f18a7y9a f10pi13n fprs0cq f5zp4f f1ko8pzx fo9lwiw valor='Lista de Mensagens'
+    Group '' id=menurf59 classe=fui-Flex ___1m624g9 f22iagw f1vx9l62 f1l02sjl f1a3p1vp f13htf1t valor=''
+    Group '' id= classe=fui-Primitive ___16uq649 f10pi13n f1l02sjl fly5x3f valor=''
+    Text 'DESCAPTURADO por VITOR ORLANDO REBOUCAS' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='DESCAPTURADO por VITOR ORLANDO REBOUCAS'
+    Text 'VITOR ORLANDO REBOUCAS' id= classe= valor='VITOR ORLANDO REBOUCAS'
+    Text 'segunda-feira, novembro 30, 2026 11:35 AM.' id=timestamp-1796049335420 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 11:35 AM.'
+    Text '11/30 11:35 AM' id= classe= valor='11/30 11:35 AM'
+    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'VITOR ORLANDO REBOUCAS DESCAPTURADO 1 Cerejas reação. segunda-feira, novembro 30, 2026 11:35 AM.' id=message-body-1796049335420 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='VITOR ORLANDO REBOUCAS DESCAPTURADO 1 Cerejas reação. segunda-feira, novembro 30, 2026 11:35 AM.'
+    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
+    Group 'DESCAPTURADO' id=content-1796049335420 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='DESCAPTURADO'
+    Text 'DESCAPTURADO' id= classe= valor='DESCAPTURADO'
+    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
+    Button '1 Cerejas reação.' id=menurk4k classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cerejas reação.'
+    Image '🍒' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='🍒'
+    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
+    Text 'SJ_Process-269038 por VITOR ORLANDO REBOUCAS' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269038 por VITOR ORLANDO REBOUCAS'
+    Text 'VITOR ORLANDO REBOUCAS' id= classe= valor='VITOR ORLANDO REBOUCAS'
+    Text 'segunda-feira, novembro 30, 2026 1:24 PM.' id=timestamp-1796055878849 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 1:24 PM.'
+    Text '11/30 1:24 PM' id= classe= valor='11/30 1:24 PM'
+    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'VITOR ORLANDO REBOUCAS SJ_Process-269038 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:24 PM.' id=message-body-1796055878849 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='VITOR ORLANDO REBOUCAS SJ_Process-269038 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:24 PM.'
+    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
+    Group 'SJ_Process-269038' id=content-1796055878849 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='SJ_Process-269038'
+    Text 'SJ_Process-269038' id= classe= valor='SJ_Process-269038'
+    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
+    Button '1 Cacto apaixonado reação.' id=menurk4s classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cacto apaixonado reação.'
+    Image '❤' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='❤'
+    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
+    Text 'SJ_Process-269053 por VITOR ORLANDO REBOUCAS' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269053 por VITOR ORLANDO REBOUCAS'
+    Text 'VITOR ORLANDO REBOUCAS' id= classe= valor='VITOR ORLANDO REBOUCAS'
+    Text 'segunda-feira, novembro 30, 2026 1:42 PM.' id=timestamp-1796056947405 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 1:42 PM.'
+    Text '11/30 1:42 PM' id= classe= valor='11/30 1:42 PM'
+    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'VITOR ORLANDO REBOUCAS SJ_Process-269053 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:42 PM.' id=message-body-1796056947405 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='VITOR ORLANDO REBOUCAS SJ_Process-269053 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:42 PM.'
+    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
+    Group 'SJ_Process-269053' id=content-1796056947405 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='SJ_Process-269053'
+    Text 'SJ_Process-269053' id= classe= valor='SJ_Process-269053'
+    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
+    Button '1 Cacto apaixonado reação.' id=menurk54 classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cacto apaixonado reação.'
+    Image '❤' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='❤'
+    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
+    Text 'SJ_Process-269042 por LEANDRO DE FARIA ABREU' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269042 por LEANDRO DE FARIA ABREU'
+    Text 'LEANDRO DE FARIA ABREU' id= classe= valor='LEANDRO DE FARIA ABREU'
+    Text 'segunda-feira, novembro 30, 2026 1:44 PM.' id=timestamp-1796057073478 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 1:44 PM.'
+    Text '11/30 1:44 PM' id= classe= valor='11/30 1:44 PM'
+    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'LEANDRO DE FARIA ABREU SJ_Process-269042 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:44 PM.' id=message-body-1796057073478 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='LEANDRO DE FARIA ABREU SJ_Process-269042 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:44 PM.'
+    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
+    Group 'SJ_Process-269042' id=content-1796057073478 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='SJ_Process-269042'
+    Text 'SJ_Process-269042' id= classe= valor='SJ_Process-269042'
+    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
+    Button '1 Cacto apaixonado reação.' id=menurk5c classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cacto apaixonado reação.'
+    Image '❤' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='❤'
+    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
+    Text 'SJ_Process-269160 por LEANDRO DE FARIA ABREU' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269160 por LEANDRO DE FARIA ABREU'
+    Text 'LEANDRO DE FARIA ABREU' id= classe= valor='LEANDRO DE FARIA ABREU'
+    Text 'segunda-feira, novembro 30, 2026 2:35 PM.' id=timestamp-1796060102794 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 2:35 PM.'
+    Text '11/30 2:35 PM' id= classe= valor='11/30 2:35 PM'
+    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
+    Group 'LEANDRO DE FARIA ABREU SJ_Process-269160 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 2:35 PM.' id=message-body-1796060102794 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='LEANDRO DE FARIA ABREU SJ_Process-269160 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 2:35 PM.'
+JANELA 'Program Manager' classe Progman
