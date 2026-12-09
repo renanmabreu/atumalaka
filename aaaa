@@ -1,276 +1,96 @@
-16:10:18 | INFO  | INICIO | comando: --raiz C:\CicloPN lote C:/Users/RENABREU/Desktop/lote_ciclopnAAA.xlsx --real
-16:10:19 | WARNING | LOTE | C:\Users\RENABREU\Desktop\lote_ciclopnAAA.xlsx esta aberta (Excel?): resultado gravado em C:\Users\RENABREU\Desktop\lote_ciclopnAAA_resultado.xlsx
-16:10:23 | INFO  | CICLO | inicio | reidentificacao H061295-623 -> H061295-625
-16:10:23 | INFO  | CICLO | 3D Liberado encontrado: H061295-623 rev NC (3D, Liberado, ID 410693470)
-16:10:23 | INFO  | CICLO | so o 3D: o desenho nao e tocado nesta execucao
-16:10:23 | INFO  | CICLO | AVISO: 1 montagem(ns) usam H061295-623 e NAO estao na CRF; nao serao alteradas (a CRF manda): H061295-523 rev NC
-16:10:23 | INFO  | CICLO | componente H061295-23 sera trocado por H061295-25 rev NC.00 (--trocar)
-16:10:26 | INFO  | CICLO | H061295-623: H061295-23 sera trocado por H061295-25 rev NC.00 pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-16:10:26 | INFO  | CICLO | H061295-623 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
-16:10:26 | INFO  | CICLO | Profile Card | Part Number: H061295-625
-16:10:26 | INFO  | CICLO | Profile Card | Description: PANEL DOOR ASSY, L5, LH
-16:10:26 | INFO  | CICLO | Profile Card | Nomenclature: PANEL DOOR ASSY, L5, LH
-16:10:26 | INFO  | CICLO | Profile Card | Drawing Code: PL
-16:10:26 | INFO  | CICLO | Profile Card | Project Code: H06
-16:10:26 | INFO  | CICLO | Profile Card | PAC: M1
-16:10:26 | INFO  | CICLO | Profile Card | ECCN: EAR99
-16:10:26 | INFO  | CICLO | Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
-16:10:26 | INFO  | CICLO | PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
-16:10:26 | INFO  | CICLO | SUCESSO - reidentificacao H061295-623 -> H061295-625 | AVISO: 1 montagem(ns) fora da CRF usam o PN antigo e nao foram alteradas
-16:10:26 | INFO  | ROBO | menu SmarTeam > Save As...
-16:10:42 | INFO  | ROBO | Configuration Manager antes do Save: 27 controle(s)
-16:10:42 | INFO  | ROBO |     Pane '' id=71780 classe=TMDIFormCaption valor='' (416, 228)-(1119, 252)
-16:10:42 | INFO  | ROBO |     Pane '' id=137344 classe=TAdvGlowButton valor='' (1097, 232)-(1113, 248)
-16:10:42 | INFO  | ROBO |     Edit '' id=71806 classe=SMTEdit valor='HB_CONFIG-000431 195-E2' (506, 260)-(805, 281)
-16:10:42 | INFO  | ROBO |     Pane '' id=71772 classe=TTreeComboBox valor='' (506, 260)-(825, 281)
-16:10:42 | INFO  | ROBO |     Edit '' id=71804 classe=TTreeComboBoxEdit valor='Projects Tree' (506, 260)-(804, 281)
-16:10:42 | INFO  | ROBO |     Pane '' id=71774 classe=TTreeComboBoxButton valor='' (804, 260)-(825, 281)
-16:10:42 | INFO  | ROBO |     CheckBox 'Create/Update BOM' id=71802 classe=SMTCheckBox valor='Create/Update BOM' (817, 625)-(1065, 642)
-16:10:42 | INFO  | ROBO |     CheckBox 'Propagate Security' id=71800 classe=SMTCheckBox valor='Propagate Security' (668, 650)-(998, 667)
-16:10:42 | INFO  | ROBO |     CheckBox 'Secured By' id=71798 classe=SMTCheckBox valor='Secured By' (668, 625)-(809, 642)
-16:10:42 | INFO  | ROBO |     CheckBox 'Add to Desktop' id=71794 classe=SMTCheckBox valor='Add to Desktop' (422, 625)-(609, 642)
-16:10:42 | INFO  | ROBO |     Edit '' id=71792 classe=SMTEdit valor='H061295-625' (558, 548)-(1017, 569)
-16:10:42 | INFO  | ROBO |     CheckBox 'Link to Project' id=71790 classe=SMTCheckBox valor='Link to Project' (422, 650)-(609, 667)
-16:10:42 | INFO  | ROBO |     Pane 'Options...' id=71768 classe=TAdvGlowButton valor='Options...' (1025, 370)-(1110, 395)
-16:10:42 | INFO  | ROBO |     ComboBox '' id=137318 classe=SMTComboBox valor='CATIA Product' (558, 574)-(1017, 595)
-16:10:42 | INFO  | ROBO |     Text '' id= classe= valor='' (4, 4)-(549, 23)
-16:10:42 | INFO  | ROBO |     Button 'Open' id=DropDown classe= valor='Open' (1001, 575)-(1016, 594)
-16:10:42 | INFO  | ROBO |     Pane '' id=137322 classe=TTree valor='' (424, 290)-(1017, 540)
-16:10:42 | INFO  | ROBO |     Pane 'Help' id=71766 classe=TAdvGlowButton valor='Help' (1025, 401)-(1110, 426)
-16:10:42 | INFO  | ROBO |     Pane 'Cancel' id=71764 classe=TAdvGlowButton valor='Cancel' (1025, 339)-(1110, 364)
-16:10:42 | INFO  | ROBO |     Pane 'Save' id=268264 classe=TAdvGlowButton valor='Save' (1025, 308)-(1110, 333)
-16:10:42 | INFO  | ROBO |     Pane '' id=202734 classe=TAdvGlowButton valor='' (1084, 260)-(1107, 283)
-16:10:42 | INFO  | ROBO |     Pane 'Select Projects' id=202736 classe=TAdvGlowButton valor='Select Projects' (804, 260)-(837, 283)
-16:10:42 | INFO  | ROBO |     Pane '' id=202730 classe=TAdvGlowButton valor='' (931, 260)-(954, 282)
-16:10:42 | INFO  | ROBO |     Pane '' id=268268 classe=TAdvGlowButton valor='' (907, 260)-(930, 282)
-16:10:42 | INFO  | ROBO |     Pane 'Find Parent' id=268262 classe=TAdvGlowButton valor='Find Parent' (966, 260)-(1087, 283)
-16:10:42 | INFO  | ROBO |     Pane '' id=399442 classe=TAdvGlowButton valor='' (842, 260)-(865, 282)
-16:10:42 | INFO  | ROBO |     Pane 'shaderBottom' id=137320 classe=TShader valor='shaderBottom' (416, 674)-(1119, 684)
-16:10:42 | INFO  | ROBO | janela 'Configuration Manager': File Name = H061295-625, clicando Save
-16:10:48 | INFO  | ROBO | caixa 'Error' antes do Profile Card: This part number already exists: H061295-623 (normal, o PN afetado) | clicando OK
-16:10:48 | INFO  | ROBO | clique pelo Windows: botao em (149, 754)-(209, 783) na tela
-16:11:06 | INFO  | ROBO | Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
-16:11:08 | INFO  | ROBO | Project Code vazio: preenchido com H06
-16:11:09 | INFO  | ROBO | Drawing Code: PL (planilha)
-16:11:12 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-16:11:12 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-16:11:15 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-16:11:15 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-16:11:15 | INFO  | ROBO | Profile Card conferido: drawing=PL, eccn1=EAR99, eccn2=EAR99, pn=H061295-625, projeto=H06; clicando OK
-16:11:17 | INFO  | ROBO | clique pelo Windows: botao em (-361, 1174)-(-280, 1197) na tela
-16:12:48 | INFO  | ROBO | depois do Save As: arvore do liberado igual a de antes
-16:12:49 | INFO  | CATIA | parametros da raiz pelo conjunto Parameters (RootParameterSet)
-16:12:49 | INFO  | CICLO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H061295-625.CATProduct)
-16:12:49 | INFO  | CICLO | Part Number no CATIA: H061295-625
-16:12:49 | INFO  | CICLO | parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99
-16:12:49 | INFO  | CICLO | parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99
-16:12:49 | INFO  | CICLO | parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-16:12:49 | INFO  | ROBO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H061295-625.CATProduct); Part Number no CATIA: H061295-625; parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99; parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99; parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-16:12:49 | INFO  | ROBO | troca 1/1: H061295-23 -> H061295-25 pelo SmarTeam (Replace Component, como voce faz)
-16:12:52 | INFO  | ROBO | janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
-16:13:02 | INFO  | ROBO | janela Browse: clicando SmarTeam (procurar no banco)
-16:13:02 | INFO  | ROBO | clique pelo Windows: botao em (-1626, 430)-(-1588, 468) na tela
-16:13:11 | INFO  | ROBO | Replace a Component: Find Object
-16:13:12 | INFO  | ROBO | clique pelo Windows: botao em (-847, 349)-(-823, 373) na tela
-16:13:13 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-16:13:14 | INFO  | ROBO | busca aberta: 'Search by Attribute - All CATIA Documents' (procuro 'All Documents')
-16:13:15 | INFO  | ROBO | clique pelo Windows: botao em (1074, 1041)-(1168, 1070) na tela
-16:13:20 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-16:13:21 | INFO  | ROBO | busca aberta: 'Search by Attribute - All CATIA Documents' (procuro 'All Documents')
-16:13:22 | INFO  | ROBO | clique pelo Windows: botao em (1074, 1041)-(1168, 1070) na tela
-16:13:26 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-16:13:33 | INFO  | ROBO | busca aberta: 'Search by Attribute - Reporting Tools - Smarteam' (procuro 'All Documents')
-16:13:35 | INFO  | ROBO | clique pelo Windows: botao em (1074, 1041)-(1168, 1070) na tela
-16:13:38 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-16:13:39 | INFO  | ROBO | busca aberta: 'Search by Attribute - Parts Lists' (procuro 'All Documents')
-16:13:41 | INFO  | ROBO | clique pelo Windows: botao em (1074, 1041)-(1168, 1070) na tela
-16:13:45 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-16:13:46 | INFO  | ROBO | busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
-16:13:46 | INFO  | ROBO | memoria: linha da busca ALL DOCUMENTS = 3 (C:\CicloPN\robo_memoria.json)
-16:13:47 | INFO  | ROBO | Search by Attribute: Part Number = H061295-25, clicando Run
-16:13:48 | INFO  | ROBO | clique pelo Windows: botao em (973, 1041)-(1067, 1070) na tela
-16:14:00 | INFO  | ROBO | Replace a Component: Class name CATIA Part, 1 documento CATIA Part H061295-25 no banco, linha selecionada; clicando Ok
-16:14:00 | INFO  | ROBO | clique pelo Windows: botao em (-689, 745)-(-614, 770) na tela
-16:14:09 | INFO  | ROBO | Impacts On Replace: OK (todas as instancias, como voce faz)
-16:14:09 | INFO  | ROBO | clique pelo Windows: botao em (-943, 550)-(-872, 574) na tela
-16:14:30 | INFO  | ROBO | troca conferida no CATIA: PANEL, DOOR, L5, LH  [1.1] agora H061295-25, posicao mantida (diferenca 0.000000)
-16:14:33 | INFO  | ROBO | menu SmarTeam > Life Cycle > Check In
-16:14:48 | INFO  | ROBO | janela 'Check In: CATIA Product': clicando OK (pelo Windows)
-16:14:48 | INFO  | ROBO | clique pelo Windows: botao em (-1709, 150)-(-1680, 175) na tela
-16:15:13 | INFO  | ROBO | depois do check-in: arvore do liberado igual a de antes
-16:15:13 | INFO  | LOTE | nivel 1: H061295-623 -> H061295-625 | trocas: H061295-23 -> H061295-25 (linha 2) | OK | H061295-625 rev NC.00 no SmarTeam (ID 1209319048, Checked-in); componentes conferidos: CDSP5906-08-750 rev D, H061295-25 rev NC.00 | aviso: 1 montagem(ns) fora do lote usam H061295-623 | Drawing Code PL (planilha; o afetado tem PL)
-16:15:14 | INFO  | CICLO | inicio | reidentificacao H061295-523 -> H061295-525
-16:15:14 | INFO  | CICLO | 3D Liberado encontrado: H061295-523 rev NC (3D, Liberado, ID 410693472)
-16:15:14 | INFO  | CICLO | so o 3D: o desenho nao e tocado nesta execucao
-16:15:14 | INFO  | CICLO | AVISO: 2 montagem(ns) usam H061295-523 e NAO estao na CRF; nao serao alteradas (a CRF manda): H061039-535 rev NC, H061039-539 rev NC
-16:15:14 | INFO  | CICLO | componente H061295-623 sera trocado por H061295-625 rev NC.00 (--trocar)
-16:15:18 | INFO  | CICLO | H061295-523: H061295-623 sera trocado por H061295-625 rev NC.00 pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-16:15:18 | INFO  | CICLO | H061295-523 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
-16:15:18 | INFO  | CICLO | Profile Card | Part Number: H061295-525
-16:15:18 | INFO  | CICLO | Profile Card | Description: PANEL DOOR ASSY, L5, LH
-16:15:18 | INFO  | CICLO | Profile Card | Nomenclature: PANEL DOOR ASSY, L5, LH
-16:15:18 | INFO  | CICLO | Profile Card | Drawing Code: SA
-16:15:18 | INFO  | CICLO | Profile Card | Project Code: H06
-16:15:18 | INFO  | CICLO | Profile Card | PAC: M1
-16:15:18 | INFO  | CICLO | Profile Card | ECCN: EAR99
-16:15:18 | INFO  | CICLO | Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
-16:15:18 | INFO  | CICLO | PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
-16:15:18 | INFO  | CICLO | SUCESSO - reidentificacao H061295-523 -> H061295-525 | AVISO: 2 montagem(ns) fora da CRF usam o PN antigo e nao foram alteradas
-16:15:18 | INFO  | ROBO | menu SmarTeam > Save As...
-16:15:28 | INFO  | ROBO | Configuration Manager antes do Save: 27 controle(s)
-16:15:28 | INFO  | ROBO |     Pane '' id=203030 classe=TMDIFormCaption valor='' (416, 228)-(1119, 252)
-16:15:28 | INFO  | ROBO |     Pane '' id=858208 classe=TAdvGlowButton valor='' (1097, 232)-(1113, 248)
-16:15:28 | INFO  | ROBO |     Edit '' id=399516 classe=SMTEdit valor='HB_CONFIG-000431 195-E2' (506, 260)-(805, 281)
-16:15:28 | INFO  | ROBO |     Pane '' id=595840 classe=TTreeComboBox valor='' (506, 260)-(825, 281)
-16:15:28 | INFO  | ROBO |     Edit '' id=595754 classe=TTreeComboBoxEdit valor='Projects Tree' (506, 260)-(804, 281)
-16:15:28 | INFO  | ROBO |     Pane '' id=595842 classe=TTreeComboBoxButton valor='' (804, 260)-(825, 281)
-16:15:28 | INFO  | ROBO |     CheckBox 'Create/Update BOM' id=334106 classe=SMTCheckBox valor='Create/Update BOM' (817, 625)-(1065, 642)
-16:15:28 | INFO  | ROBO |     CheckBox 'Propagate Security' id=792688 classe=SMTCheckBox valor='Propagate Security' (668, 650)-(998, 667)
-16:15:28 | INFO  | ROBO |     CheckBox 'Secured By' id=727316 classe=SMTCheckBox valor='Secured By' (668, 625)-(809, 642)
-16:15:28 | INFO  | ROBO |     CheckBox 'Add to Desktop' id=727098 classe=SMTCheckBox valor='Add to Desktop' (422, 625)-(609, 642)
-16:15:28 | INFO  | ROBO |     Edit '' id=661668 classe=SMTEdit valor='H061295-525' (558, 548)-(1017, 569)
-16:15:28 | INFO  | ROBO |     CheckBox 'Link to Project' id=530602 classe=SMTCheckBox valor='Link to Project' (422, 650)-(609, 667)
-16:15:28 | INFO  | ROBO |     Pane 'Options...' id=923608 classe=TAdvGlowButton valor='Options...' (1025, 370)-(1110, 395)
-16:15:28 | INFO  | ROBO |     ComboBox '' id=1054844 classe=SMTComboBox valor='CATIA Product' (558, 574)-(1017, 595)
-16:15:28 | INFO  | ROBO |     Text '' id= classe= valor='' (4, 4)-(549, 23)
-16:15:28 | INFO  | ROBO |     Button 'Open' id=DropDown classe= valor='Open' (1001, 575)-(1016, 594)
-16:15:28 | INFO  | ROBO |     Pane '' id=399578 classe=TTree valor='' (424, 290)-(1017, 540)
-16:15:28 | INFO  | ROBO |     Pane 'Help' id=726992 classe=TAdvGlowButton valor='Help' (1025, 401)-(1110, 426)
-16:15:28 | INFO  | ROBO |     Pane 'Cancel' id=333874 classe=TAdvGlowButton valor='Cancel' (1025, 339)-(1110, 364)
-16:15:28 | INFO  | ROBO |     Pane 'Save' id=792460 classe=TAdvGlowButton valor='Save' (1025, 308)-(1110, 333)
-16:15:28 | INFO  | ROBO |     Pane '' id=661414 classe=TAdvGlowButton valor='' (1084, 260)-(1107, 283)
-16:15:28 | INFO  | ROBO |     Pane 'Select Projects' id=333872 classe=TAdvGlowButton valor='Select Projects' (804, 260)-(837, 283)
-16:15:28 | INFO  | ROBO |     Pane '' id=726984 classe=TAdvGlowButton valor='' (931, 260)-(954, 282)
-16:15:28 | INFO  | ROBO |     Pane '' id=726832 classe=TAdvGlowButton valor='' (907, 260)-(930, 282)
-16:15:28 | INFO  | ROBO |     Pane 'Find Parent' id=333830 classe=TAdvGlowButton valor='Find Parent' (966, 260)-(1087, 283)
-16:15:28 | INFO  | ROBO |     Pane '' id=3018604 classe=TAdvGlowButton valor='' (842, 260)-(865, 282)
-16:15:28 | INFO  | ROBO |     Pane 'shaderBottom' id=727160 classe=TShader valor='shaderBottom' (416, 674)-(1119, 684)
-16:15:28 | INFO  | ROBO | janela 'Configuration Manager': File Name = H061295-525, clicando Save
-16:15:36 | INFO  | ROBO | caixa 'Error' antes do Profile Card: This part number already exists: H061295-523 (normal, o PN afetado) | clicando OK
-16:15:36 | INFO  | ROBO | clique pelo Windows: botao em (149, 754)-(209, 783) na tela
-16:15:48 | INFO  | ROBO | Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
-16:15:51 | INFO  | ROBO | Project Code vazio: preenchido com H06
-16:15:51 | INFO  | ROBO | Drawing Code: SA (planilha)
-16:15:54 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-16:15:54 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-16:15:58 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-16:15:58 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-16:15:58 | INFO  | ROBO | Profile Card conferido: drawing=SA, eccn1=EAR99, eccn2=EAR99, pn=H061295-525, projeto=H06; clicando OK
-16:15:59 | INFO  | ROBO | clique pelo Windows: botao em (-361, 1174)-(-280, 1197) na tela
-16:17:32 | INFO  | ROBO | depois do Save As: arvore do liberado igual a de antes
-16:17:35 | INFO  | CATIA | parametros da raiz pelo conjunto Parameters (RootParameterSet)
-16:17:35 | INFO  | CICLO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H061295-525.CATProduct)
-16:17:35 | INFO  | CICLO | Part Number no CATIA: H061295-525
-16:17:35 | INFO  | CICLO | parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99
-16:17:35 | INFO  | CICLO | parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99
-16:17:35 | INFO  | CICLO | parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-16:17:35 | INFO  | ROBO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H061295-525.CATProduct); Part Number no CATIA: H061295-525; parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99; parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99; parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-16:17:35 | INFO  | ROBO | troca 1/1: H061295-623 -> H061295-625 pelo SmarTeam (Replace Component, como voce faz)
-16:17:44 | INFO  | ROBO | janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
-16:17:54 | INFO  | ROBO | janela Browse: clicando SmarTeam (procurar no banco)
-16:17:54 | INFO  | ROBO | clique pelo Windows: botao em (-1626, 430)-(-1588, 468) na tela
-16:18:04 | INFO  | ROBO | Replace a Component: Find Object
-16:18:04 | INFO  | ROBO | clique pelo Windows: botao em (-847, 349)-(-823, 373) na tela
-16:18:18 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-16:18:24 | INFO  | ROBO | busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
-16:18:24 | INFO  | ROBO | Search Editor: 'All Documents' direto na linha 4 (lembrada)
-16:18:26 | INFO  | ROBO | Search by Attribute: Part Number = H061295-625, clicando Run
-16:18:27 | INFO  | ROBO | clique pelo Windows: botao em (973, 1041)-(1067, 1070) na tela
-16:18:33 | INFO  | ROBO | Replace a Component: Class name CATIA Product, 1 documento CATIA Product H061295-625 no banco, linha selecionada; clicando Ok
-16:18:33 | INFO  | ROBO | clique pelo Windows: botao em (-689, 745)-(-614, 770) na tela
-16:18:43 | INFO  | ROBO | relatorio do SmarTeam no Copy File da troca: 27 controle(s)
-16:18:43 | INFO  | ROBO |     Pane '' id=923818 classe=TMDIFormCaption valor='' (601, 279)-(1317, 309)
-16:18:43 | INFO  | ROBO |     Pane '' id=530624 classe=TAdvGlowButton valor='' (1268, 284)-(1288, 304)
-16:18:43 | INFO  | ROBO |     Pane '' id=923682 classe=TAdvGlowButton valor='' (1245, 284)-(1265, 304)
-16:18:43 | INFO  | ROBO |     Pane '' id=792842 classe=TAdvGlowButton valor='' (1290, 284)-(1310, 304)
-16:18:43 | INFO  | ROBO |     Pane '' id=596276 classe=TAdvDockPanel valor='' (601, 309)-(1317, 344)
-16:18:43 | INFO  | ROBO |     Pane '' id=1120314 classe=TAdvToolBar valor='' (605, 310)-(1314, 343)
-16:18:43 | INFO  | ROBO |     Pane '' id=923520 classe=TPanel valor='' (601, 858)-(1317, 909)
-16:18:43 | INFO  | ROBO |     Pane '' id=661786 classe=TPanel valor='' (1091, 859)-(1316, 908)
-16:18:43 | INFO  | ROBO |     Pane 'Continue' id=399526 classe=TAdvGlowButton valor='Continue' (1105, 868)-(1199, 899)
-16:18:43 | INFO  | ROBO |     Pane 'Cancel' id=1054666 classe=TAdvGlowButton valor='Cancel' (1211, 868)-(1305, 899)
-16:18:43 | INFO  | ROBO |     Pane '' id=530586 classe=TPanel valor='' (603, 859)-(857, 908)
-16:18:43 | INFO  | ROBO |     Pane '<<Show Tree' id=530592 classe=TAdvGlowButton valor='<<Show Tree' (615, 868)-(746, 899)
-16:18:43 | INFO  | ROBO |     Pane '' id=1120148 classe=TPanel valor='' (601, 344)-(1317, 858)
-16:18:43 | INFO  | ROBO |     Pane 'Details' id=530564 classe=TGroupBox valor='Details' (606, 573)-(1312, 853)
-16:18:43 | INFO  | ROBO |     Pane '' id=465064 classe=TPanel valor='' (609, 591)-(1310, 704)
-16:18:43 | INFO  | ROBO |     Pane '' id=530570 classe=TScrollBox valor='' (609, 591)-(1170, 704)
-16:18:43 | INFO  | ROBO |     Pane '' id=727092 classe=TPanel valor='' (1170, 591)-(1310, 704)
-16:18:43 | INFO  | ROBO |     Pane 'View Object' id=268582 classe=TAdvGlowButton valor='View Object' (1184, 604)-(1300, 635)
-16:18:43 | INFO  | ROBO |     Pane '' id=727134 classe=TPanel valor='' (609, 704)-(1310, 850)
-16:18:43 | INFO  | ROBO |     Edit '' id=399644 classe=TMemo valor='' (614, 709)-(1305, 845)
-16:18:43 | INFO  | ROBO |     List '' id=7149352 classe=TSmListView valor='' (606, 349)-(1312, 573)
-16:18:43 | INFO  | ROBO |     Header 'Header Control' id=Header classe=SysHeader32 valor='Header Control' (609, 351)-(1310, 381)
-16:18:43 | INFO  | ROBO |     HeaderItem 'Type' id=HeaderItem 0 classe= valor='Type' (609, 351)-(659, 381)
-16:18:43 | INFO  | ROBO |     HeaderItem 'Source' id=HeaderItem 1 classe= valor='Source' (659, 351)-(747, 381)
-16:18:43 | INFO  | ROBO |     HeaderItem 'Description' id=HeaderItem 2 classe= valor='Description' (746, 351)-(1310, 381)
-16:18:43 | INFO  | ROBO |     ListItem '' id= classe= valor='' (609, 381)-(1310, 402)
-16:18:43 | INFO  | ROBO |     Pane 'shaderBottom' id=1054834 classe=TShader valor='shaderBottom' (601, 909)-(1317, 922)
-16:18:43 | INFO  | ROBO | relatorio do SmarTeam no Copy File da troca: (texto da lista nao lido) | clicando Continue (como voce faz)
-16:18:44 | INFO  | ROBO | clique pelo Windows: botao em (1105, 868)-(1199, 899) na tela
-16:18:49 | INFO  | ROBO | Impacts On Replace: OK (todas as instancias, como voce faz)
-16:18:50 | INFO  | ROBO | clique pelo Windows: botao em (-943, 550)-(-872, 574) na tela
-16:19:14 | INFO  | ROBO | troca conferida no CATIA: PANEL DOOR ASSY  [1.1] agora H061295-625, posicao mantida (diferenca 0.000000)
-16:19:16 | INFO  | ROBO | menu SmarTeam > Life Cycle > Check In
-16:19:31 | INFO  | ROBO | janela 'Check In: CATIA Product': clicando OK (pelo Windows)
-16:19:31 | INFO  | ROBO | clique pelo Windows: botao em (-1709, 150)-(-1680, 175) na tela
-16:20:01 | INFO  | ROBO | depois do check-in: arvore do liberado igual a de antes
-16:20:01 | INFO  | LOTE | nivel 2: H061295-523 -> H061295-525 | trocas: H061295-623 -> H061295-625 (linha 4) | OK | H061295-525 rev NC.00 no SmarTeam (ID 1209319049, Checked-in); componentes conferidos: H061103-21 rev NC, H061295-625 rev NC.00, H081272-501 rev A, H081279-501 rev NC | avisos do SmarTeam na gravacao: relatorio no Copy File da troca: (texto da lista nao lido) | aviso: 2 montagem(ns) fora do lote usam H061295-523 | Drawing Code SA (planilha; o afetado tem SA)
-16:20:01 | INFO  | CICLO | inicio | reidentificacao H061039-539 -> H061039-541
-16:20:01 | INFO  | CICLO | 3D Liberado encontrado: H061039-539 rev NC (3D, Liberado, ID 413046449)
-16:20:01 | INFO  | CICLO | so o 3D: o desenho nao e tocado nesta execucao
-16:20:01 | INFO  | CICLO | AVISO: 1 montagem(ns) usam H061039-539 e NAO estao na CRF; nao serao alteradas (a CRF manda): H064006-519 rev NC
-16:20:01 | INFO  | CICLO | componente H061295-523 sera trocado por H061295-525 rev NC.00 (--trocar)
-16:20:14 | INFO  | CICLO | H061039-539: H061295-523 sera trocado por H061295-525 rev NC.00 pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-16:20:14 | INFO  | CICLO | H061039-539 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
-16:20:15 | INFO  | CICLO | Profile Card | Part Number: H061039-541
-16:20:15 | INFO  | CICLO | Profile Card | Description: DOOR ASSY PANEL, L5, LH
-16:20:15 | INFO  | CICLO | Profile Card | Nomenclature: DOOR ASSY PANEL, L5, LH
-16:20:15 | INFO  | CICLO | Profile Card | Drawing Code: DA
-16:20:15 | INFO  | CICLO | Profile Card | Project Code: H06
-16:20:15 | INFO  | CICLO | Profile Card | PAC: M1
-16:20:15 | INFO  | CICLO | Profile Card | ECCN: EAR99
-16:20:15 | INFO  | CICLO | Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
-16:20:15 | INFO  | CICLO | PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
-16:20:15 | INFO  | CICLO | SUCESSO - reidentificacao H061039-539 -> H061039-541 | AVISO: 1 montagem(ns) fora da CRF usam o PN antigo e nao foram alteradas
-16:20:15 | INFO  | ROBO | menu SmarTeam > Save As...
-16:20:30 | INFO  | ROBO | Configuration Manager antes do Save: 27 controle(s)
-16:20:30 | INFO  | ROBO |     Pane '' id=1382564 classe=TMDIFormCaption valor='' (416, 228)-(1119, 252)
-16:20:30 | INFO  | ROBO |     Pane '' id=596174 classe=TAdvGlowButton valor='' (1097, 232)-(1113, 248)
-16:20:30 | INFO  | ROBO |     Edit '' id=1251604 classe=SMTEdit valor='HB_CONFIG-000431 195-E2' (506, 260)-(805, 281)
-16:20:30 | INFO  | ROBO |     Pane '' id=923910 classe=TTreeComboBox valor='' (506, 260)-(825, 281)
-16:20:30 | INFO  | ROBO |     Edit '' id=923864 classe=TTreeComboBoxEdit valor='Projects Tree' (506, 260)-(804, 281)
-16:20:30 | INFO  | ROBO |     Pane '' id=727296 classe=TTreeComboBoxButton valor='' (804, 260)-(825, 281)
-16:20:30 | INFO  | ROBO |     CheckBox 'Create/Update BOM' id=661782 classe=SMTCheckBox valor='Create/Update BOM' (817, 625)-(1065, 642)
-16:20:30 | INFO  | ROBO |     CheckBox 'Propagate Security' id=858342 classe=SMTCheckBox valor='Propagate Security' (668, 650)-(998, 667)
-16:20:30 | INFO  | ROBO |     CheckBox 'Secured By' id=989404 classe=SMTCheckBox valor='Secured By' (668, 625)-(809, 642)
-16:20:30 | INFO  | ROBO |     CheckBox 'Add to Desktop' id=6297778 classe=SMTCheckBox valor='Add to Desktop' (422, 625)-(609, 642)
-16:20:30 | INFO  | ROBO |     Edit '' id=1054986 classe=SMTEdit valor='H061039-541' (558, 548)-(1017, 569)
-16:20:30 | INFO  | ROBO |     CheckBox 'Link to Project' id=1185962 classe=SMTCheckBox valor='Link to Project' (422, 650)-(609, 667)
-16:20:30 | INFO  | ROBO |     Pane 'Options...' id=596248 classe=TAdvGlowButton valor='Options...' (1025, 370)-(1110, 395)
-16:20:30 | INFO  | ROBO |     ComboBox '' id=923912 classe=SMTComboBox valor='CATIA Product' (558, 574)-(1017, 595)
-16:20:30 | INFO  | ROBO |     Text '' id= classe= valor='' (4, 4)-(549, 23)
-16:20:30 | INFO  | ROBO |     Button 'Open' id=DropDown classe= valor='Open' (1001, 575)-(1016, 594)
-16:20:30 | INFO  | ROBO |     Pane '' id=1054944 classe=TTree valor='' (424, 290)-(1017, 540)
-16:20:30 | INFO  | ROBO |     Pane 'Help' id=1120404 classe=TAdvGlowButton valor='Help' (1025, 401)-(1110, 426)
-16:20:30 | INFO  | ROBO |     Pane 'Cancel' id=726948 classe=TAdvGlowButton valor='Cancel' (1025, 339)-(1110, 364)
-16:20:30 | INFO  | ROBO |     Pane 'Save' id=1054542 classe=TAdvGlowButton valor='Save' (1025, 308)-(1110, 333)
-16:20:30 | INFO  | ROBO |     Pane '' id=530404 classe=TAdvGlowButton valor='' (1084, 260)-(1107, 283)
-16:20:30 | INFO  | ROBO |     Pane 'Select Projects' id=1971868 classe=TAdvGlowButton valor='Select Projects' (804, 260)-(837, 283)
-16:20:30 | INFO  | ROBO |     Pane '' id=858014 classe=TAdvGlowButton valor='' (931, 260)-(954, 282)
-16:20:30 | INFO  | ROBO |     Pane '' id=726938 classe=TAdvGlowButton valor='' (907, 260)-(930, 282)
-16:20:30 | INFO  | ROBO |     Pane 'Find Parent' id=1185582 classe=TAdvGlowButton valor='Find Parent' (966, 260)-(1087, 283)
-16:20:30 | INFO  | ROBO |     Pane '' id=792804 classe=TAdvGlowButton valor='' (842, 260)-(865, 282)
-16:20:30 | INFO  | ROBO |     Pane 'shaderBottom' id=792714 classe=TShader valor='shaderBottom' (416, 674)-(1119, 684)
-16:20:30 | INFO  | ROBO | janela 'Configuration Manager': File Name = H061039-541, clicando Save
-16:20:39 | INFO  | ROBO | caixa 'Error' antes do Profile Card: This part number already exists: H061039-539 (normal, o PN afetado) | clicando OK
-16:20:39 | INFO  | ROBO | clique pelo Windows: botao em (149, 754)-(209, 783) na tela
-16:20:53 | INFO  | ROBO | Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
-16:20:55 | INFO  | ROBO | Project Code vazio: preenchido com H06
-16:20:56 | INFO  | ROBO | Drawing Code: SA (planilha)
-16:20:59 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-16:20:59 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-16:21:02 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-16:21:02 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-16:21:02 | INFO  | ROBO | Profile Card conferido: drawing=SA, eccn1=EAR99, eccn2=EAR99, pn=H061039-541, projeto=H06; clicando OK
-16:21:03 | INFO  | ROBO | clique pelo Windows: botao em (-361, 1174)-(-280, 1197) na tela
+Robo parou: o SmarTeam interrompeu a gravacao (check-in): 'Error during Save operation'. Nao cliquei, a janela ficou aberta para voce. A gravacao nao terminou: confira no SmarTeam o que foi criado
+
+JANELA 'SmarTeam Save Interrupted' classe #32770 (NA FRENTE)
+    Button 'OK' id=2 classe=Button valor='OK'
+    Image '' id=20 classe=Static valor=''
+    Text 'Error during Save operation' id=65535 classe=Static valor='Error during Save operation'
+    TitleBar '' id= classe= valor=''
+    Button 'Close' id= classe= valor='Close'
+JANELA 'SmarTeam Save' classe #32770
+    Image ' ' id=519 classe=Static valor=''
+    Image 'icon_label' id=155 classe=Static valor='icon_label'
+    Image ' ' id=152 classe=Static valor=''
+    Image 'SMARTEAM Save 4/5 - Updating links' id=336 classe=Static valor='SMARTEAM Save 4/5 - Updating links'
+    Image ' ' id=151 classe=Static valor=''
+    Image '    ' id=150 classe=Static valor=''
+    Image 'H321159-515.CATProduct | SJ_CATPRD-000176824' id=153 classe=Static valor='H321159-515.CATProduct | SJ_CATPRD-000176824'
+    ProgressBar 'H321159-515.CATProduct | SJ_CATPRD-000176824' id=518 classe=msctls_progress32 valor='H321159-515.CATProduct | SJ_CATPRD-000176824'
+    Image ' ' id=334 classe=Static valor=''
+    Image 'Status :' id=531 classe=Static valor='Status :'
+    Image '100% completed' id=278 classe=Static valor='100% completed'
+    Image 'Estimated time remaining :' id=277 classe=Static valor='Estimated time remaining :'
+    Image '0sec' id=281 classe=Static valor='0sec'
+    Image ' ' id=279 classe=Static valor=''
+    Image '    ' id=179 classe=Static valor=''
+    Image '    ' id=276 classe=Static valor=''
+    TitleBar '' id= classe= valor=''
+    Button 'Close' id= classe= valor='Close'
+JANELA 'CATIA V5 - [H321159-515 SJ_CATPRD-000176824 NC.00 HANDLE COVER ASSY]' classe CATDlgDocument [ l_CATDlgMfcDocumentMDI ]
+JANELA 'ENOVIA SmarTeam - [Document]' classe TSmarTeamMainForm
+    Pane '' id=69050 classe=TAdvDockPanel valor=''
+    Pane '' id=134588 classe=TAdvToolBar valor=''
+    Pane '' id=69048 classe=TAdvOfficeStatusBar valor=''
+    Pane '' id=69024 classe=TPanel valor=''
+    Pane '' id=69026 classe=TAdvOfficeTabSet valor=''
+    Pane '' id=661108 classe=TAdvGlowButton valor=''
+    Pane '' id=530488 classe=TAdvGlowButton valor=''
+    Pane '' id=69030 classe=TAdvGlowButton valor=''
+    Pane '' id=69028 classe=TAdvGlowButton valor=''
+    Pane '' id=69042 classe=TAdvToolBarPager valor=''
+    Pane '' id=790644 classe=TAdvGlowButton valor=''
+    Pane '' id=397190 classe=TAdvGlowButton valor=''
+    Pane '' id=987212 classe=TAdvGlowButton valor=''
+    Pane '' id=69044 classe=TAdvPage valor=''
+    Pane '' id=69046 classe=TDock97 valor=''
+    Pane 'Smart Flow' id=134718 classe=TToolbar97 valor='Smart Flow'
+    Pane 'tbarbtnSmartBox_104' id=134720 classe=TAdvGlowButton valor='tbarbtnSmartBox_104'
+    Pane 'Standard' id=134694 classe=TToolbar97 valor='Standard'
+    Pane 'tbarbtnSimpleSearch_102' id=134696 classe=TAdvGlowButton valor='tbarbtnSimpleSearch_102'
+    Pane 'tbarbtnTreeFilter_101' id=134698 classe=TAdvGlowButton valor='tbarbtnTreeFilter_101'
+    Pane 'tbarbtnFindText_100' id=134700 classe=TAdvGlowButton valor='tbarbtnFindText_100'
+    Pane 'tbarbtnQBE_99' id=134702 classe=TAdvGlowButton valor='tbarbtnQBE_99'
+    Pane 'tbarbtnQBA_98' id=134704 classe=TAdvGlowButton valor='tbarbtnQBA_98'
+    Pane 'tbarbtnFindObject_97' id=134706 classe=TAdvGlowButton valor='tbarbtnFindObject_97'
+    Pane 'tbarbtnPaste_95' id=134708 classe=TAdvGlowButton valor='tbarbtnPaste_95'
+    Pane 'tbarbtnCopy_94' id=134710 classe=TAdvGlowButton valor='tbarbtnCopy_94'
+    Pane 'tbarbtnCut_93' id=134712 classe=TAdvGlowButton valor='tbarbtnCut_93'
+    Pane 'tbarbtnPrintSetup_91' id=134714 classe=TAdvGlowButton valor='tbarbtnPrintSetup_91'
+    Pane 'tbarbtnPrint_90' id=134716 classe=TAdvGlowButton valor='tbarbtnPrint_90'
+    Pane 'Help' id=134690 classe=TToolbar97 valor='Help'
+    Pane 'tbarbtnHelpContents_88' id=134692 classe=TAdvGlowButton valor='tbarbtnHelpContents_88'
+    Pane 'Window' id=200216 classe=TToolbar97 valor='Window'
+    Pane 'tbarbtnCascade_86' id=134682 classe=TAdvGlowButton valor='tbarbtnCascade_86'
+    Pane 'tbarbtnTileVertically_85' id=134684 classe=TAdvGlowButton valor='tbarbtnTileVertically_85'
+    Pane 'tbarbtnTileHorizontally_84' id=134686 classe=TAdvGlowButton valor='tbarbtnTileHorizontally_84'
+    Pane 'mniLookAndFeel_83' id=134688 classe=TAdvGlowButton valor='mniLookAndFeel_83'
+    Pane 'PGM' id=134674 classe=TToolbar97 valor='PGM'
+    Pane 'Open in MS-Project' id=134676 classe=TAdvGlowButton valor='Open in MS-Project'
+    Pane 'tbarbtnMyTasksView_80' id=134678 classe=TAdvGlowButton valor='tbarbtnMyTasksView_80'
+    Pane 'Actions' id=462316 classe=TToolbar97 valor='Actions'
+    Pane 'tbarbtnAddAsCopy_78' id=200208 classe=TAdvGlowButton valor='tbarbtnAddAsCopy_78'
+    Pane 'tbarbtnDeleteLink_77' id=200206 classe=TAdvGlowButton valor='tbarbtnDeleteLink_77'
+    Pane 'tbarbtndeleteObject_76' id=200204 classe=TAdvGlowButton valor='tbarbtndeleteObject_76'
+    Pane 'tbarbtnUpdate_75' id=200202 classe=TAdvGlowButton valor='tbarbtnUpdate_75'
+    Pane 'tbarbtnAdd_74' id=200200 classe=TAdvGlowButton valor='tbarbtnAdd_74'
+    Pane 'Browser' id=200174 classe=TToolbar97 valor='Browser'
+    Pane 'mniSubBrowser_24_66' id=134640 classe=TAdvGlowButton valor='mniSubBrowser_24_66'
+    Pane 'mniSubBrowser_23_65' id=134642 classe=TAdvGlowButton valor='mniSubBrowser_23_65'
+    Pane 'mniSubBrowser_22_64' id=134644 classe=TAdvGlowButton valor='mniSubBrowser_22_64'
+    Pane 'mniSubBrowser_21_63' id=134646 classe=TAdvGlowButton valor='mniSubBrowser_21_63'
+    Pane 'mniSubBrowser_18_62' id=134648 classe=TAdvGlowButton valor='mniSubBrowser_18_62'
+    Pane 'mniSubBrowser_15_61' id=134650 classe=TAdvGlowButton valor='mniSubBrowser_15_61'
+    Pane 'mniSubBrowser_13_60' id=134652 classe=TAdvGlowButton valor='mniSubBrowser_13_60'
+    Pane 'mniSubBrowser_11_59' id=134654 classe=TAdvGlowButton valor='mniSubBrowser_11_59'
+    Pane 'mniSubBrowser_8_58' id=134656 classe=TAdvGlowButton valor='mniSubBrowser_8_58'
+    Pane 'mniSubBrowser_7_57' id=134658 classe=TAdvGlowButton valor='mniSubBrowser_7_57'
+    Pane 'mniSubBrowser_6_56' id=200166 classe=TAdvGlowButton valor='mniSubBrowser_6_56'
+    Pane 'mniSubBrowser_1_55' id=134660 classe=TAdvGlowButton valor='mniSubBrowser_1_55'
+    Pane 'mniSubBrowser_0_54' id=134662 classe=TAdvGlowButton valor='mniSubBrowser_0_54'
+    TitleBar '' id= classe= valor=''
+    MenuBar 'System' id=MenuBar classe= valor='System'
+    MenuItem 'System' id= classe= valor='System'
+    Button 'Restore' id= classe= valor='Restore'
+    Button 'Maximize' id= classe= valor='Maximize'
+    Button 'Close' id= classe= valor='Close'
+
+17 janela(s) de outros programas nao listada(s)
