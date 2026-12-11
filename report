@@ -1,623 +1,197 @@
-Robo parou: parada para o usuario: o check-in nao foi feito em 300 s: faca SmarTeam > Life Cycle > Check In e clique o botao do check-in
+Rodando: -m ciclopn --raiz C:\CicloPN lote C:/Users/RENABREU/Desktop/lote_ciclopn.xlsx --real
+14:31:55 | INFO  | INICIO | comando: --raiz C:\CicloPN lote C:/Users/RENABREU/Desktop/lote_ciclopn.xlsx --real
+Lote: 2 montagem(ns) em C:\Users\RENABREU\Desktop\lote_ciclopn.xlsx (aba LOTE)
+--- NIVEL 1 ---
+[1/2] nivel 1: H321113-512 -> H321159-515 | trocas: H321113-1 -> H321113-3, H321179-3-CFG1 -> H321179-5-CFG1 (linhas 2, 3)
+14:31:59 | INFO  | CICLO | inicio | reidentificacao H321113-512 -> H321159-515
+14:31:59 | INFO  | CICLO | 3D Liberado encontrado: H321113-512 rev NC (3D, Liberado, ID 410505384)
+14:31:59 | INFO  | CICLO | so o 3D: o desenho nao e tocado nesta execucao
+14:31:59 | INFO  | CICLO | AVISO: 2 montagem(ns) usam H321113-512 e NAO estao na CRF; nao serao alteradas (a CRF manda): H321202-109 rev NC, H323202-109 rev NC
+14:31:59 | INFO  | CICLO | componente H321113-1 sera trocado por H321113-3 rev NC (--trocar)
+14:31:59 | INFO  | CICLO | componente H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC (--trocar)
+14:31:59 | WARNING | CICLO | FALTA VOCE: no SmarTeam, abra H321113-512 rev NC como voce faz a mao: botao direito > File Operation > Open For > read-only. Eu espero ate 15 min e sigo sozinho quando ela estiver na frente no CATIA (nao mexa em nada dela)
+14:31:59 | INFO  | CICLO | espiao da abertura ligado: C:\CicloPN\espiao_abertura.txt
+14:32:43 | INFO  | CICLO | H321113-512 aberta pelo SmarTeam em 44 s: C:\Users\RENABREU\SmarTeam\Work\H321113-512.CATProduct, somente leitura; titulo no CATIA: H321113-512 SJ_CATPRD-000130748 NC HANDLE COVER ASSY (ReadOnly) 
+14:32:44 | INFO  | CICLO | sessao do CATIA: 5 documento(s) carregado(s) fora da arvore de H321113-512 (nenhum modificado)
+14:32:44 | INFO  | CICLO | fora da arvore de H321113-512: C:\Program Files\Dassault Systemes\B32\win_b64\startup\CATStructureDesignSample.CATPart; C:\Program Files\Dassault Systemes\B32\win_b64\resources\graphic\CATStructureDesignSample.CATfct; C:\Program Files\Dassault Systemes\B32\win_b64\startup\CATStrFunctionalDesignSample.CATfct; C:\Program Files\Dassault Systemes\B32\win_b64\resources\graphic\CATStrFunctionalDesignSample.CATfct; C:\Users\RENABREU\SmarTeam\Work\MS21318-13.CATPart
+14:32:44 | INFO  | CICLO | H321113-512: H321113-1 sera trocado por H321113-3 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
+14:32:44 | INFO  | CICLO | H321113-512: H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
+14:32:44 | INFO  | CICLO | H321113-512 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
+14:32:44 | INFO  | CICLO | Profile Card | Part Number: H321159-515
+14:32:44 | INFO  | CICLO | Profile Card | Description: HANDLE COVER ASSY
+14:32:44 | INFO  | CICLO | Profile Card | Nomenclature: HANDLE COVER ASSY
+14:32:44 | INFO  | CICLO | Profile Card | Drawing Code: SA
+14:32:44 | INFO  | CICLO | Profile Card | Project Code: H32
+14:32:44 | INFO  | CICLO | Profile Card | PAC: M1
+14:32:44 | INFO  | CICLO | Profile Card | ECCN: EAR99
+14:32:44 | INFO  | CICLO | Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
+14:32:44 | INFO  | CICLO | PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
+14:32:44 | INFO  | CICLO | SUCESSO - reidentificacao H321113-512 -> H321159-515 | AVISO: 2 montagem(ns) fora da CRF usam o PN antigo e nao foram alteradas
+    3D Liberado encontrado: H321113-512 rev NC (3D, Liberado, ID 410505384)
+    so o 3D: o desenho nao e tocado nesta execucao
+    AVISO: 2 montagem(ns) usam H321113-512 e NAO estao na CRF; nao serao alteradas (a CRF manda): H321202-109 rev NC, H323202-109 rev NC
+    componente H321113-1 sera trocado por H321113-3 rev NC (--trocar)
+    componente H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC (--trocar)
+    H321113-512 aberta pelo SmarTeam em 44 s: C:\Users\RENABREU\SmarTeam\Work\H321113-512.CATProduct, somente leitura; titulo no CATIA: H321113-512 SJ_CATPRD-000130748 NC HANDLE COVER ASSY (ReadOnly) 
+    sessao do CATIA: 5 documento(s) carregado(s) fora da arvore de H321113-512 (nenhum modificado)
+    H321113-512: H321113-1 sera trocado por H321113-3 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
+    H321113-512: H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
+    H321113-512 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
+    Profile Card | Part Number: H321159-515
+    Profile Card | Description: HANDLE COVER ASSY
+    Profile Card | Nomenclature: HANDLE COVER ASSY
+    Profile Card | Drawing Code: SA
+    Profile Card | Project Code: H32
+    Profile Card | PAC: M1
+    Profile Card | ECCN: EAR99
+    Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
+    PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
+14:32:44 | INFO  | ROBO | menu SmarTeam > Save As...
+  robo: menu SmarTeam > Save As...
+14:32:49 | INFO  | ROBO | aviso do CATIA no Save As: 6 controle(s)
+14:32:49 | INFO  | ROBO |     Button 'OK' id=1 classe=Button valor='OK' (-936, 708)-(-861, 731)
+14:32:49 | INFO  | ROBO |     Button 'Cancel' id=2 classe=Button valor='Cancel' (-852, 708)-(-777, 731)
+14:32:49 | INFO  | ROBO |     Image '' id=20 classe=Static valor='' (-1136, 468)-(-1104, 500)
+14:32:49 | INFO  | ROBO |     Text 'Some links or properties of the following read only document(s) are modified:\nH321113-1 SJ_CATPRT-000100262 A HANDLE COVER\nH321179-3-CFG1 SJ_CATPRT-000132623 NC HANDLE COVER BUMPER\nCDSP1501-3-CFG8 SJ_STDCATPART-000052459 C \nH321183-5 SJ_CATPRT-000126927 NC HINGE HALF, HANDLE COVER\nH321183-7 SJ_CATPRT-000126936 NC HINGE HALF\nMS21318-13 STDCATPART-000000580 NC \nH321185-5 SJ_CATPRT-000126938 NC PLATE, HINGE\nMS20426AD3-6A STDCATPART-000000502 NC \n\nthere will be no risk/impact of going on with the save operation,(but potential Check out on the fly later) .\nDo you want to continue?' id=65535 classe=Static valor='Some links or properties of the following read only document(s) are modified:\nH321113-1 SJ_CATPRT-000100262 A HANDLE COVER\nH321179-3-CFG1 SJ_CATPRT-000132623 NC HANDLE COVER BUMPER\nCDSP1501-3-CFG8 SJ_STDCATPART-000052459 C \nH321183-5 SJ_CATPRT-000126927 NC HINGE HALF, HANDLE COVER\nH321183-7 SJ_CATPRT-000126936 NC HINGE HALF\nMS21318-13 STDCATPART-000000580 NC \nH321185-5 SJ_CATPRT-000126938 NC PLATE, HINGE\nMS20426AD3-6A STDCATPART-000000502 NC \n\nthere will be no risk/impact of going on with the save operation,(but potential Check out on the fly later) .\nDo you want to continue?' (-1095, 468)-(-792, 678)
+14:32:49 | INFO  | ROBO |     TitleBar '' id= classe= valor='' (-1157, 417)-(-762, 445)
+14:32:49 | INFO  | ROBO |     Button 'Close' id= classe= valor='Close' (-795, 415)-(-761, 445)
+14:32:49 | INFO  | ROBO | aviso do CATIA no Save As (documento somente leitura modificado): OK, como voce faz; a arvore do liberado e conferida depois do Save As
+  robo: aviso do CATIA no Save As (documento somente leitura modificado): OK, como voce faz; a arvore do liberado e conferida depois do Save As
+14:32:52 | INFO  | ROBO | tempo: menu Save As 5.6 s; Configuration Manager visto 2.7 s depois do menu (procura rapida)
+14:32:54 | INFO  | ROBO | Configuration Manager antes do Save: 27 controle(s)
+14:32:54 | INFO  | ROBO |     Pane '' id=136360 classe=TMDIFormCaption valor='' (416, 228)-(1119, 252)
+14:32:54 | INFO  | ROBO |     Pane '' id=528322 classe=TAdvGlowButton valor='' (1097, 232)-(1113, 248)
+14:32:54 | INFO  | ROBO |     Edit '' id=1052536 classe=SMTEdit valor='HB_CONFIG-000431 195-E2' (506, 260)-(805, 281)
+14:32:54 | INFO  | ROBO |     Pane '' id=136366 classe=TTreeComboBox valor='' (506, 260)-(825, 281)
+14:32:54 | INFO  | ROBO |     Edit '' id=136374 classe=TTreeComboBoxEdit valor='Projects Tree' (506, 260)-(804, 281)
+14:32:54 | INFO  | ROBO |     Pane '' id=332842 classe=TTreeComboBoxButton valor='' (804, 260)-(825, 281)
+14:32:54 | INFO  | ROBO |     CheckBox 'Create/Update BOM' id=136372 classe=SMTCheckBox valor='Create/Update BOM' (817, 625)-(1065, 642)
+14:32:54 | INFO  | ROBO |     CheckBox 'Propagate Security' id=593518 classe=SMTCheckBox valor='Propagate Security' (668, 650)-(998, 667)
+14:32:54 | INFO  | ROBO |     CheckBox 'Secured By' id=267336 classe=SMTCheckBox valor='Secured By' (668, 625)-(809, 642)
+14:32:54 | INFO  | ROBO |     CheckBox 'Add to Desktop' id=136358 classe=SMTCheckBox valor='Add to Desktop' (422, 625)-(609, 642)
+14:32:54 | INFO  | ROBO |     Edit '' id=136356 classe=SMTEdit valor='H321159-515' (558, 548)-(1017, 569)
+14:32:54 | INFO  | ROBO |     CheckBox 'Link to Project' id=463536 classe=SMTCheckBox valor='Link to Project' (422, 650)-(609, 667)
+14:32:54 | INFO  | ROBO |     Pane 'Options...' id=528338 classe=TAdvGlowButton valor='Options...' (1025, 370)-(1110, 395)
+14:32:54 | INFO  | ROBO |     ComboBox '' id=201898 classe=SMTComboBox valor='CATIA Product' (558, 574)-(1017, 595)
+14:32:54 | INFO  | ROBO |     Text '' id= classe= valor='' (4, 4)-(549, 23)
+14:32:54 | INFO  | ROBO |     Button 'Open' id=DropDown classe= valor='Open' (1001, 575)-(1016, 594)
+14:32:54 | INFO  | ROBO |     Pane '' id=398384 classe=TTree valor='' (424, 290)-(1017, 540)
+14:32:54 | INFO  | ROBO |     Pane 'Help' id=593804 classe=TAdvGlowButton valor='Help' (1025, 401)-(1110, 426)
+14:32:54 | INFO  | ROBO |     Pane 'Cancel' id=593806 classe=TAdvGlowButton valor='Cancel' (1025, 339)-(1110, 364)
+14:32:54 | INFO  | ROBO |     Pane 'Save' id=528362 classe=TAdvGlowButton valor='Save' (1025, 308)-(1110, 333)
+14:32:54 | INFO  | ROBO |     Pane '' id=659432 classe=TAdvGlowButton valor='' (1084, 260)-(1107, 283)
+14:32:54 | INFO  | ROBO |     Pane 'Select Projects' id=856234 classe=TAdvGlowButton valor='Select Projects' (804, 260)-(837, 283)
+14:32:54 | INFO  | ROBO |     Pane '' id=921490 classe=TAdvGlowButton valor='' (931, 260)-(954, 282)
+14:32:54 | INFO  | ROBO |     Pane '' id=201884 classe=TAdvGlowButton valor='' (907, 260)-(930, 282)
+14:32:54 | INFO  | ROBO |     Pane 'Find Parent' id=201886 classe=TAdvGlowButton valor='Find Parent' (966, 260)-(1087, 283)
+14:32:54 | INFO  | ROBO |     Pane '' id=856224 classe=TAdvGlowButton valor='' (842, 260)-(865, 282)
+14:32:54 | INFO  | ROBO |     Pane 'shaderBottom' id=529038 classe=TShader valor='shaderBottom' (416, 674)-(1119, 684)
+14:32:54 | INFO  | ROBO | tempo: controles do Configuration Manager lidos para o log em 0.2 s
+14:32:54 | INFO  | ROBO | janela 'Configuration Manager': File Name = H321159-515, clicando Save
+  robo: janela 'Configuration Manager': File Name = H321159-515, clicando Save
+14:32:55 | INFO  | ROBO | tempo: Save As (menu ate clicar Save) 11.5 s
+14:32:58 | INFO  | ROBO | caixa 'Error' antes do Profile Card: This part number already exists: H321113-512 (normal, o PN afetado) | clicando OK
+  robo: caixa 'Error' antes do Profile Card: This part number already exists: H321113-512 (normal, o PN afetado) | clicando OK
+14:32:58 | INFO  | ROBO | clique pelo Windows: botao em (149, 754)-(209, 783) na tela
+14:33:04 | INFO  | ROBO | tempo: Profile Card visto 8.7 s depois do Save (2 volta(s); olhada mais lenta da janela de erro 3.8 s) (procura rapida)
+14:33:04 | INFO  | ROBO | tempo: Save ate o Profile Card 8.7 s
+14:33:04 | INFO  | ROBO | Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
+  robo: Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
+14:33:06 | INFO  | ROBO | tempo: ficha lida 1.1 s e PN escrito 1.9 s depois de o robo ver a ficha
+14:33:07 | INFO  | ROBO | Project Code: H32 (vazio na ficha: primeiras letras do PN novo)
+  robo: Project Code: H32 (vazio na ficha: primeiras letras do PN novo)
+14:33:07 | INFO  | ROBO | Drawing Code: SA (planilha)
+  robo: Drawing Code: SA (planilha)
+14:33:10 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
+14:33:10 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
+  robo: lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
+14:33:13 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
+14:33:13 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
+  robo: lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
+14:33:13 | INFO  | ROBO | Profile Card conferido: drawing=SA, eccn1=EAR99, eccn2=EAR99, pn=H321159-515, projeto=H32; clicando OK
+  robo: Profile Card conferido: drawing=SA, eccn1=EAR99, eccn2=EAR99, pn=H321159-515, projeto=H32; clicando OK
+14:33:15 | INFO  | ROBO | clique pelo Windows: botao em (-361, 1174)-(-280, 1197) na tela
+14:33:19 | INFO  | ROBO | tempo: Profile Card (preencher e OK) 14.8 s
+14:34:29 | INFO  | ROBO | tempo: gravacao do Save As 70.3 s em 6 volta(s); janela SmarTeam Save NAO vista (titulo exato)
+14:34:29 | INFO  | ROBO | tempo: gravacao do Save As 70.3 s
+14:34:38 | INFO  | ROBO | tempo: espera de erro depois da gravacao 9.0 s
+14:34:41 | INFO  | ROBO | depois do Save As: arvore do liberado igual a de antes
+  robo: depois do Save As: arvore do liberado igual a de antes
+14:34:41 | INFO  | ROBO | tempo: vigia depois do Save As 2.6 s
+14:34:45 | INFO  | CATIA | parametros da raiz pelo conjunto Parameters (RootParameterSet)
+14:34:45 | INFO  | CICLO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H321159-515.CATProduct)
+14:34:45 | INFO  | CICLO | posicao de 8 peca(s) da montagem guardada (a do liberado)
+14:34:45 | INFO  | CICLO | Update do CATIA conferido logo depois do Save As: nenhuma peca saiu do lugar
+14:34:45 | INFO  | CICLO | Part Number no CATIA: H321159-515
+14:34:45 | INFO  | CICLO | parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99
+14:34:45 | INFO  | CICLO | parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99
+14:34:45 | INFO  | CICLO | parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
+14:34:45 | INFO  | ROBO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H321159-515.CATProduct); posicao de 8 peca(s) da montagem guardada (a do liberado); Update do CATIA conferido logo depois do Save As: nenhuma peca saiu do lugar; Part Number no CATIA: H321159-515; parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99; parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99; parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
+  robo: documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H321159-515.CATProduct); posicao de 8 peca(s) da montagem guardada (a do liberado); Update do CATIA conferido logo depois do Save As: nenhuma peca saiu do lugar; Part Number no CATIA: H321159-515; parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99; parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99; parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
+14:34:45 | INFO  | ROBO | tempo: PN e ECCN no CATIA 4.4 s
+14:34:45 | INFO  | ROBO | troca 1/2: H321113-1 -> H321113-3 pelo SmarTeam (Replace Component, como voce faz)
+  robo: troca 1/2: H321113-1 -> H321113-3 pelo SmarTeam (Replace Component, como voce faz)
+14:34:57 | INFO  | ROBO | janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
+  robo: janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
+14:35:07 | INFO  | ROBO | janela Browse: clicando SmarTeam (procurar no banco)
+  robo: janela Browse: clicando SmarTeam (procurar no banco)
+14:35:08 | INFO  | ROBO | clique pelo Windows: botao em (-1626, 430)-(-1588, 468) na tela
+14:35:18 | INFO  | ROBO | Replace a Component: Find Object
+  robo: Replace a Component: Find Object
+14:35:18 | INFO  | ROBO | clique pelo Windows: botao em (-847, 349)-(-823, 373) na tela
+14:35:25 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
+14:35:30 | INFO  | ROBO | busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
+  robo: busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
+14:35:30 | INFO  | ROBO | Search Editor: 'All Documents' direto na linha 4 (lembrada)
+  robo: Search Editor: 'All Documents' direto na linha 4 (lembrada)
+14:35:31 | INFO  | ROBO | Search by Attribute: Part Number = H321113-3, clicando Run
+  robo: Search by Attribute: Part Number = H321113-3, clicando Run
+14:35:32 | INFO  | ROBO | clique pelo Windows: botao em (909, 1024)-(1003, 1053) na tela
+14:35:35 | INFO  | ROBO | nao escolho a linha sozinho: o Class name da janela nao e CATIA Part (listas lidas: 'CATIA Drawing')
+  robo: nao escolho a linha sozinho: o Class name da janela nao e CATIA Part (listas lidas: 'CATIA Drawing')
+14:35:35 | INFO  | ROBO | FALTA VOCE: na janela Replace a Component clique na linha CATIA Part H321113-3 e em Ok. Eu sigo sozinho (espero ate 300 s).
+  robo: FALTA VOCE: na janela Replace a Component clique na linha CATIA Part H321113-3 e em Ok. Eu sigo sozinho (espero ate 300 s).
+14:35:55 | INFO  | ROBO | Impacts On Replace: OK (todas as instancias, como voce faz)
+  robo: Impacts On Replace: OK (todas as instancias, como voce faz)
+14:35:55 | INFO  | ROBO | clique pelo Windows: botao em (-943, 550)-(-872, 574) na tela
+14:36:19 | INFO  | ROBO | troca conferida no CATIA: HANDLE COVER  [1.1] agora H321113-3, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
+  robo: troca conferida no CATIA: HANDLE COVER  [1.1] agora H321113-3, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
+14:36:19 | INFO  | ROBO | troca 2/2: H321179-3-CFG1 -> H321179-5-CFG1 pelo SmarTeam (Replace Component, como voce faz)
+  robo: troca 2/2: H321179-3-CFG1 -> H321179-5-CFG1 pelo SmarTeam (Replace Component, como voce faz)
+14:36:26 | INFO  | ROBO | janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
+  robo: janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
+14:36:35 | INFO  | ROBO | janela Browse: clicando SmarTeam (procurar no banco)
+  robo: janela Browse: clicando SmarTeam (procurar no banco)
+14:36:35 | INFO  | ROBO | clique pelo Windows: botao em (-1626, 430)-(-1588, 468) na tela
+14:36:43 | INFO  | ROBO | Replace a Component: Find Object
+  robo: Replace a Component: Find Object
+14:36:44 | INFO  | ROBO | clique pelo Windows: botao em (-847, 349)-(-823, 373) na tela
+14:36:51 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
+14:36:52 | INFO  | ROBO | busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
+  robo: busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
+14:36:52 | INFO  | ROBO | Search Editor: 'All Documents' direto na linha 4 (lembrada)
+  robo: Search Editor: 'All Documents' direto na linha 4 (lembrada)
+14:36:53 | INFO  | ROBO | Search by Attribute: Part Number = H321179-5-CFG1, clicando Run
+  robo: Search by Attribute: Part Number = H321179-5-CFG1, clicando Run
+14:36:54 | INFO  | ROBO | clique pelo Windows: botao em (909, 1024)-(1003, 1053) na tela
+14:37:01 | INFO  | ROBO | Replace a Component: Class name CATIA Part, 1 documento CATIA Part H321179-5-CFG1 no banco, linha selecionada; clicando Ok
+  robo: Replace a Component: Class name CATIA Part, 1 documento CATIA Part H321179-5-CFG1 no banco, linha selecionada; clicando Ok
+14:37:01 | INFO  | ROBO | clique pelo Windows: botao em (-689, 745)-(-614, 770) na tela
+14:37:09 | INFO  | ROBO | Impacts On Replace: OK (todas as instancias, como voce faz)
+  robo: Impacts On Replace: OK (todas as instancias, como voce faz)
+14:37:09 | INFO  | ROBO | clique pelo Windows: botao em (-943, 550)-(-872, 574) na tela
+14:37:32 | INFO  | ROBO | troca conferida no CATIA: HANDLE COVER BUMPER  [1.1] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); HANDLE COVER BUMPER  [1.2] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
+  robo: troca conferida no CATIA: HANDLE COVER BUMPER  [1.1] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); HANDLE COVER BUMPER  [1.2] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
+14:37:32 | INFO  | ROBO | tempo: troca(s) de componente 166.7 s
+14:37:33 | INFO  | CICLO | posicao antes do check-in: 8 peca(s) no lugar
+14:37:33 | INFO  | ROBO | posicao antes do check-in: 8 peca(s) no lugar
+  robo: posicao antes do check-in: 8 peca(s) no lugar
+14:37:33 | INFO  | ROBO | tempo: posicao das pecas antes do check-in 1.1 s
+14:37:36 | INFO  | ROBO | menu SmarTeam > Life Cycle > Check In
+  robo: menu SmarTeam > Life Cycle > Check In
+14:37:57 | INFO  | ROBO | o check-in comecou gravando no SmarTeam (janela SmarTeam Save); espero a gravacao terminar e a janela do Check In abrir
+  robo: o check-in comecou gravando no SmarTeam (janela SmarTeam Save); espero a gravacao terminar e a janela do Check In abrir
+14:38:02 | INFO  | ROBO | SmarTeam gravando (janela SmarTeam Save); esperando terminar
+  robo: SmarTeam gravando (janela SmarTeam Save); esperando terminar
+PARADO por voce. A montagem que estava rodando pode ter ficado pela metade: confira a tela do CATIA/SmarTeam. O que ja terminou esta gravado na planilha.
 
-JANELA 'E1 Tools' classe Qt6120QWindowIcon (NA FRENTE)
-    Custom '' id=QApplication.janela.cabecalho classe=Header valor=''
-    Image '' id=QApplication.janela.cabecalho.selo classe=QLabel valor=''
-    Text 'E1 TOOLS' id=QApplication.janela.cabecalho.marca classe=QLabel valor='E1 TOOLS'
-    Text 'DESIGN ASSURANCE HUB' id=QApplication.janela.cabecalho.marcaSub classe=QLabel valor='DESIGN ASSURANCE HUB'
-    Custom '' id=QApplication.janela.cabecalho.pilulas classe=QFrame valor=''
-    CheckBox 'Design' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='Design'
-    CheckBox 'Check' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='Check'
-    CheckBox 'Envio' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='Envio'
-    CheckBox 'VPM' id=QApplication.janela.cabecalho.pilulas.pilula classe=QPushButton valor='VPM'
-    Text '●  CATIA ativo' id=QApplication.janela.cabecalho.chip classe=QLabel valor='●  CATIA ativo'
-    Text '197-75209-453.CATProduct' id=QApplication.janela.cabecalho.chip classe=QLabel valor='197-75209-453.CATProduct'
-    Button '' id=QApplication.janela.cabecalho.janelaBtn classe=QPushButton valor=''
-    Button '' id=QApplication.janela.cabecalho.janelaBtn classe=QPushButton valor=''
-    Button '' id=QApplication.janela.cabecalho.janelaBtn classe=QPushButton valor=''
-    Button '' id=QApplication.janela.cabecalho.fecharBtn classe=QPushButton valor=''
-    ProgressBar '' id=QApplication.janela.acento classe=QProgressBar valor=''
-    Group '' id=QApplication.janela.QWidget classe=QWidget valor=''
-    Pane '' id=QApplication.janela.QWidget.QStackedWidget classe=QStackedWidget valor=''
-    Custom '' id=QApplication.janela.QWidget.QStackedWidget.painel classe=QFrame valor=''
-    Text 'APLICAR EM SEQUÊNCIA' id=QApplication.janela.QWidget.QStackedWidget.painel.secao classe=QLabel valor='APLICAR EM SEQUÊNCIA'
-    CheckBox 'Sequência de aplicação' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Sequência de aplicação'
-    Text 'FERRAMENTAS' id=QApplication.janela.QWidget.QStackedWidget.painel.secao classe=QLabel valor='FERRAMENTAS'
-    CheckBox 'Update Template' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Update Template'
-    CheckBox 'Symbol Shape Converter' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Symbol Shape Converter'
-    CheckBox 'Fix Flags' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Fix Flags'
-    CheckBox 'Font Size Fix' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Font Size Fix'
-    CheckBox 'Pos and Zone Fix' id=QApplication.janela.QWidget.QStackedWidget.painel.trilho classe=QPushButton valor='Pos and Zone Fix'
-    Custom '' id=QApplication.janela.QWidget.QStackedWidget.painel.nota classe=QFrame valor=''
-    Text 'Cada ferramenta também roda sozinha, fora da sequência.' id=QApplication.janela.QWidget.QStackedWidget.painel.nota.notaTexto classe=QLabel valor='Cada ferramenta também roda sozinha, fora da sequência.'
-    Pane '' id=QApplication.janela.QWidget.QStackedWidget classe=QStackedWidget valor=''
-    Group '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage classe=PosZoneFixPage valor=''
-    Pane '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget classe=QStackedWidget valor=''
-    Group '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget classe=QWidget valor=''
-    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel classe=QFrame valor=''
-    Pane '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget classe=QStackedWidget valor=''
-    Group '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget classe=QWidget valor=''
-    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.iconeGrande classe=QFrame valor=''
-    Image '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.iconeGrande.QLabel classe=QLabel valor=''
-    Text 'Nenhum CATDrawing aberto' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.titulo classe=QLabel valor='Nenhum CATDrawing aberto'
-    Text 'Abra um CATDrawing no CATIA. O HUB percebe sozinho e libera a ferramenta.' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.sub classe=QLabel valor='Abra um CATDrawing no CATIA. O HUB percebe sozinho e libera a ferramenta.'
-    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaOk classe=LinhaSituacao valor=''
-    Image '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaOk.QLabel classe=QLabel valor=''
-    Text 'CATIA ativo' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaOk.linhaTexto classe=QLabel valor='CATIA ativo'
-    Custom '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaErro classe=LinhaSituacao valor=''
-    Image '' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaErro.QLabel classe=QLabel valor=''
-    Text 'Nenhum CATDrawing ativo' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.linhaErro.linhaTexto classe=QLabel valor='Nenhum CATDrawing ativo'
-    Button 'PROCURAR DE NOVO' id=QApplication.janela.QWidget.QStackedWidget.PosZoneFixPage.QStackedWidget.QWidget.painel.QStackedWidget.QWidget.grande classe=QPushButton valor='PROCURAR DE NOVO'
-    Custom '' id=QApplication.janela.voo classe=Voo valor=''
-JANELA 'Videos - File Explorer' classe CabinetWClass
-JANELA 'Error' classe #32770
-JANELA 'SmarTeam Save' classe #32770
-    Image ' ' id=233 classe=Static valor=''
-    Image 'icon_label' id=231 classe=Static valor='icon_label'
-    Image ' ' id=373 classe=Static valor=''
-    Image 'SMARTEAM Save 1/5 - Saving objects' id=337 classe=Static valor='SMARTEAM Save 1/5 - Saving objects'
-    Image ' ' id=229 classe=Static valor=''
-    Image '    ' id=237 classe=Static valor=''
-    Image '197-75209-453.CATProduct | SJ_CATPRD-000176815' id=307 classe=Static valor='197-75209-453.CATProduct | SJ_CATPRD-000176815'
-    ProgressBar '197-75209-453.CATProduct | SJ_CATPRD-000176815' id=310 classe=msctls_progress32 valor='197-75209-453.CATProduct | SJ_CATPRD-000176815'
-    Image ' ' id=10 classe=Static valor=''
-    Image 'Status :' id=346 classe=Static valor='Status :'
-    Image '9% completed' id=548 classe=Static valor='9% completed'
-    Image 'Estimated time remaining :' id=547 classe=Static valor='Estimated time remaining :'
-    Image '16min 19sec' id=340 classe=Static valor='16min 19sec'
-    Image ' ' id=339 classe=Static valor=''
-    Image '    ' id=507 classe=Static valor=''
-    Image '    ' id=501 classe=Static valor=''
-    TitleBar '' id= classe= valor=''
-    Button 'Close' id= classe= valor='Close'
-JANELA 'CATIA V5 - [197-75209-453 SJ_CATPRD-000176815 NC.00 LAVATORY, L5, LH]' classe CATDlgDocument [ l_CATDlgMfcDocumentMDI ]
-JANELA 'SmartBox ' classe TfrmSmartFlowInbox
-    Pane '' id=5247458 classe=TDock97 valor=''
-    Pane 'SmartBox Toolbar' id=3806228 classe=TToolbar97 valor='SmartBox Toolbar'
-    Pane 'Action' id=1378012 classe=TAdvGlowButton valor='Action'
-    Pane 'View' id=5312598 classe=TAdvGlowButton valor='View'
-    Pane 'Open' id=3412272 classe=TAdvGlowButton valor='Open'
-    Pane '' id=4656844 classe=TMDIFormCaption valor=''
-    Pane '' id=5509342 classe=TAdvGlowButton valor=''
-    Pane '' id=2557656 classe=TAdvGlowButton valor=''
-    Pane '' id=4395742 classe=TAdvGlowButton valor=''
-    Pane '' id=3281260 classe=TAdvOfficeStatusBar valor=''
-    Pane '' id=6297108 classe=TAdvDockPanel valor=''
-    Pane '' id=591318 classe=TAdvToolBar valor=''
-    Pane '' id=1381134 classe=TPanel valor=''
-    Pane '' id=3019906 classe=TPanel valor=''
-    Pane '' id=10817430 classe=TPanel valor=''
-    Pane 'Clear' id=2233536 classe=TAdvGlowButton valor='Clear'
-    Pane 'Apply' id=3346502 classe=TAdvGlowButton valor='Apply'
-    Pane 'Refresh' id=3475614 classe=TAdvGlowButton valor='Refresh'
-    RadioButton 'UnRead' id=2820306 classe=SMTRadioButton valor='UnRead'
-    RadioButton 'Read' id=1968536 classe=SMTRadioButton valor='Read'
-    RadioButton 'ALL' id=3801762 classe=SMTRadioButton valor='ALL'
-    Edit '' id=4066956 classe=TDateEdit valor=''
-    Pane '' id=5377468 classe=TDateButton valor=''
-    Edit '' id=5117532 classe=TDateEdit valor=''
-    Pane '' id=5115586 classe=TDateButton valor=''
-    Edit '' id=2822194 classe=TDateEdit valor=''
-    Pane '' id=9179826 classe=TDateButton valor=''
-    Edit '' id=5049774 classe=TDateEdit valor=''
-    Pane '' id=5248068 classe=TDateButton valor=''
-    Edit '' id=2757206 classe=SMTEdit valor=''
-    ComboBox '' id=2033424 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    ComboBox '' id=2820246 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    ComboBox '' id=2492828 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    ComboBox '' id=5966910 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    Pane '' id=2623706 classe=TPanel valor=''
-    Pane '-' id=4068326 classe=TAdvGlowButton valor='-'
-    Pane '' id=1115630 classe=TTDMGrid valor=''
-    ScrollBar 'Vertical' id=NonClientVerticalScrollBar classe= valor='Vertical'
-    Button 'Line up' id=UpButton classe= valor='Line up'
-    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
-    Button 'Page down' id=DownPageButton classe= valor='Page down'
-    Button 'Line down' id=DownButton classe= valor='Line down'
-    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar classe= valor='Horizontal'
-    Button 'Column left' id=UpButton classe= valor='Column left'
-    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
-    Button 'Page right' id=DownPageButton classe= valor='Page right'
-    Button 'Column right' id=DownButton classe= valor='Column right'
-    Thumb '' id= classe= valor=''
-    Pane '' id=18810942 classe=TPanel valor=''
-    Pane '' id=2494526 classe=TTree valor=''
-JANELA 'ENOVIA SmarTeam - [Projects: ]' classe TSmarTeamMainForm
-    Window 'SmartBox ' id= classe=TfrmSmartFlowInbox valor='SmartBox '
-    Pane '' id=5247458 classe=TDock97 valor=''
-    Pane 'SmartBox Toolbar' id=3806228 classe=TToolbar97 valor='SmartBox Toolbar'
-    Pane 'Action' id=1378012 classe=TAdvGlowButton valor='Action'
-    Pane 'View' id=5312598 classe=TAdvGlowButton valor='View'
-    Pane 'Open' id=3412272 classe=TAdvGlowButton valor='Open'
-    Pane '' id=4656844 classe=TMDIFormCaption valor=''
-    Pane '' id=5509342 classe=TAdvGlowButton valor=''
-    Pane '' id=2557656 classe=TAdvGlowButton valor=''
-    Pane '' id=4395742 classe=TAdvGlowButton valor=''
-    Pane '' id=3281260 classe=TAdvOfficeStatusBar valor=''
-    Pane '' id=6297108 classe=TAdvDockPanel valor=''
-    Pane '' id=591318 classe=TAdvToolBar valor=''
-    Pane '' id=1381134 classe=TPanel valor=''
-    Pane '' id=3019906 classe=TPanel valor=''
-    Pane '' id=10817430 classe=TPanel valor=''
-    Pane 'Clear' id=2233536 classe=TAdvGlowButton valor='Clear'
-    Pane 'Apply' id=3346502 classe=TAdvGlowButton valor='Apply'
-    Pane 'Refresh' id=3475614 classe=TAdvGlowButton valor='Refresh'
-    RadioButton 'UnRead' id=2820306 classe=SMTRadioButton valor='UnRead'
-    RadioButton 'Read' id=1968536 classe=SMTRadioButton valor='Read'
-    RadioButton 'ALL' id=3801762 classe=SMTRadioButton valor='ALL'
-    Edit '' id=4066956 classe=TDateEdit valor=''
-    Pane '' id=5377468 classe=TDateButton valor=''
-    Edit '' id=5117532 classe=TDateEdit valor=''
-    Pane '' id=5115586 classe=TDateButton valor=''
-    Edit '' id=2822194 classe=TDateEdit valor=''
-    Pane '' id=9179826 classe=TDateButton valor=''
-    Edit '' id=5049774 classe=TDateEdit valor=''
-    Pane '' id=5248068 classe=TDateButton valor=''
-    Edit '' id=2757206 classe=SMTEdit valor=''
-    ComboBox '' id=2033424 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    ComboBox '' id=2820246 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    ComboBox '' id=2492828 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    ComboBox '' id=5966910 classe=SMTComboBox valor='All'
-    Text '' id= classe= valor=''
-    Button 'Open' id=DropDown classe= valor='Open'
-    Pane '' id=2623706 classe=TPanel valor=''
-    Pane '-' id=4068326 classe=TAdvGlowButton valor='-'
-    Pane '' id=1115630 classe=TTDMGrid valor=''
-    ScrollBar 'Vertical' id=NonClientVerticalScrollBar classe= valor='Vertical'
-    Button 'Line up' id=UpButton classe= valor='Line up'
-    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
-    Button 'Page down' id=DownPageButton classe= valor='Page down'
-    Button 'Line down' id=DownButton classe= valor='Line down'
-    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar classe= valor='Horizontal'
-    Button 'Column left' id=UpButton classe= valor='Column left'
-    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
-    Button 'Page right' id=DownPageButton classe= valor='Page right'
-    Button 'Column right' id=DownButton classe= valor='Column right'
-    Thumb '' id= classe= valor=''
-    Pane '' id=18810942 classe=TPanel valor=''
-    Pane '' id=2494526 classe=TTree valor=''
-    Pane '' id=1970716 classe=TMDIFormCaption valor=''
-    Pane '' id=2823122 classe=TAdvGlowButton valor=''
-    Pane '' id=2822302 classe=TAdvGlowButton valor=''
-    Pane '' id=1513056 classe=TAdvGlowButton valor=''
-    Pane '' id=3085434 classe=TAdvDockPanel valor=''
-    Pane '' id=4199946 classe=TAdvToolBar valor=''
-    Pane '' id=4722820 classe=TAdvOfficeStatusBar valor=''
-    Pane '' id=331726 classe=TPanel valor=''
-    Pane '' id=331698 classe=TAdvOfficeTabSet valor=''
-    Pane '' id=1118188 classe=TAdvGlowButton valor=''
-    Pane '' id=659432 classe=TAdvGlowButton valor=''
-    Pane '' id=3346984 classe=TAdvToolBarPager valor=''
-    Pane '' id=856076 classe=TAdvGlowButton valor=''
-    Pane '' id=921990 classe=TAdvGlowButton valor=''
-    Pane '' id=987174 classe=TAdvGlowButton valor=''
-    Pane '' id=2036862 classe=TAdvPage valor=''
-    Pane '' id=1512500 classe=TDock97 valor=''
-    Pane 'Smart Flow' id=2364110 classe=TToolbar97 valor='Smart Flow'
-    Pane 'tbarbtnSmartBox_104' id=1839346 classe=TAdvGlowButton valor='tbarbtnSmartBox_104'
-    Pane 'Standard' id=2167010 classe=TToolbar97 valor='Standard'
-    Pane 'tbarbtnSimpleSearch_102' id=3478276 classe=TAdvGlowButton valor='tbarbtnSimpleSearch_102'
-    Pane 'tbarbtnTreeFilter_101' id=2430100 classe=TAdvGlowButton valor='tbarbtnTreeFilter_101'
-    Pane 'tbarbtnFindText_100' id=2428830 classe=TAdvGlowButton valor='tbarbtnFindText_100'
-    Pane 'tbarbtnQBE_99' id=3085680 classe=TAdvGlowButton valor='tbarbtnQBE_99'
-    Pane 'tbarbtnQBA_98' id=2102300 classe=TAdvGlowButton valor='tbarbtnQBA_98'
-    Pane 'tbarbtnFindObject_97' id=3216748 classe=TAdvGlowButton valor='tbarbtnFindObject_97'
-    Pane 'tbarbtnPaste_95' id=1707908 classe=TAdvGlowButton valor='tbarbtnPaste_95'
-    Pane 'tbarbtnCopy_94' id=2166750 classe=TAdvGlowButton valor='tbarbtnCopy_94'
-    Pane 'tbarbtnCut_93' id=2952684 classe=TAdvGlowButton valor='tbarbtnCut_93'
-    Pane 'tbarbtnPrintSetup_91' id=3478032 classe=TAdvGlowButton valor='tbarbtnPrintSetup_91'
-    Pane 'tbarbtnPrint_90' id=2495024 classe=TAdvGlowButton valor='tbarbtnPrint_90'
-    Pane 'Help' id=3344264 classe=TToolbar97 valor='Help'
-    Pane 'tbarbtnHelpContents_88' id=2037174 classe=TAdvGlowButton valor='tbarbtnHelpContents_88'
-    Pane 'Window' id=2495394 classe=TToolbar97 valor='Window'
-    Pane 'tbarbtnCascade_86' id=2954480 classe=TAdvGlowButton valor='tbarbtnCascade_86'
-    Pane 'tbarbtnTileVertically_85' id=6821226 classe=TAdvGlowButton valor='tbarbtnTileVertically_85'
-    Pane 'tbarbtnTileHorizontally_84' id=5706686 classe=TAdvGlowButton valor='tbarbtnTileHorizontally_84'
-    Pane 'mniLookAndFeel_83' id=3674578 classe=TAdvGlowButton valor='mniLookAndFeel_83'
-    Pane 'PGM' id=3544500 classe=TToolbar97 valor='PGM'
-    Pane 'Open in MS-Project' id=2888862 classe=TAdvGlowButton valor='Open in MS-Project'
-    Pane 'tbarbtnMyTasksView_80' id=1971400 classe=TAdvGlowButton valor='tbarbtnMyTasksView_80'
-    Pane 'Actions' id=2495298 classe=TToolbar97 valor='Actions'
-    Pane 'tbarbtnAddAsCopy_78' id=2560804 classe=TAdvGlowButton valor='tbarbtnAddAsCopy_78'
-    Pane 'tbarbtnDeleteLink_77' id=2429560 classe=TAdvGlowButton valor='tbarbtnDeleteLink_77'
-    Pane 'tbarbtndeleteObject_76' id=2361434 classe=TAdvGlowButton valor='tbarbtndeleteObject_76'
-    Pane 'tbarbtnUpdate_75' id=1970360 classe=TAdvGlowButton valor='tbarbtnUpdate_75'
-    Pane 'tbarbtnAdd_74' id=3674616 classe=TAdvGlowButton valor='tbarbtnAdd_74'
-    Pane 'Browser' id=3085142 classe=TToolbar97 valor='Browser'
-    Pane 'mniSubBrowser_24_66' id=2822100 classe=TAdvGlowButton valor='mniSubBrowser_24_66'
-    Pane 'mniSubBrowser_23_65' id=1643460 classe=TAdvGlowButton valor='mniSubBrowser_23_65'
-    Pane 'mniSubBrowser_22_64' id=3937062 classe=TAdvGlowButton valor='mniSubBrowser_22_64'
-    Pane 'mniSubBrowser_21_63' id=1968186 classe=TAdvGlowButton valor='mniSubBrowser_21_63'
-    Pane 'mniSubBrowser_18_62' id=8392582 classe=TAdvGlowButton valor='mniSubBrowser_18_62'
-    Pane 'mniSubBrowser_15_61' id=3936446 classe=TAdvGlowButton valor='mniSubBrowser_15_61'
-    Pane 'mniSubBrowser_13_60' id=4592824 classe=TAdvGlowButton valor='mniSubBrowser_13_60'
-    Pane 'mniSubBrowser_11_59' id=2625534 classe=TAdvGlowButton valor='mniSubBrowser_11_59'
-    Pane 'mniSubBrowser_8_58' id=2495690 classe=TAdvGlowButton valor='mniSubBrowser_8_58'
-    Pane 'mniSubBrowser_7_57' id=1905404 classe=TAdvGlowButton valor='mniSubBrowser_7_57'
-    Pane 'mniSubBrowser_6_56' id=2430028 classe=TAdvGlowButton valor='mniSubBrowser_6_56'
-    Pane 'mniSubBrowser_1_55' id=2758018 classe=TAdvGlowButton valor='mniSubBrowser_1_55'
-    Pane 'mniSubBrowser_0_54' id=3740850 classe=TAdvGlowButton valor='mniSubBrowser_0_54'
-    Pane 'Workspace' id= classe=MDIClient valor='Workspace'
-    Window 'Projects: ' id=65280 classe=THostMDIChild valor='Projects: '
-    Pane 'Projects: ' id=9637800 classe=TMDIChildForm valor='Projects: '
-    Pane '' id=2691244 classe=TPanel valor=''
-    Pane '' id=3806560 classe=TPanel valor=''
-    Pane '' id=5903808 classe=TDock97 valor=''
-    Pane '' id=3150224 classe=TDock97 valor=''
-    Pane '' id=4265202 classe=TDock97 valor=''
-    Pane '' id=2033758 classe=TToolWindow97 valor=''
-    Pane '' id=4723124 classe=TPanel valor=''
-    Pane '' id=2232774 classe=TAdvOfficeTabSet valor=''
-    Pane '' id=3806234 classe=TAdvGlowButton valor=''
-    Pane '' id=3345870 classe=TPanel valor=''
-    Pane '' id=1838610 classe=TAdvOfficePager valor=''
-    Pane '' id=3280432 classe=TPanel valor=''
-    Pane '' id=4134456 classe=TPanel valor=''
-    Pane '' id=660240 classe=SMTScrollBox valor=''
-    Edit '' id=2625966 classe=TNewMaskEdit valor=''
-    Edit '' id=1576296 classe=TNewMaskEdit valor='OEM'
-    Pane '' id=1511628 classe=TPanel valor=''
-    Pane '' id=3018370 classe=TPanel valor=''
-    Pane '' id=3936406 classe=TPanel valor=''
-    Pane '' id=726266 classe=TTree valor=''
-    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar classe= valor='Horizontal'
-    Button 'Column left' id=UpButton classe= valor='Column left'
-    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
-    Button 'Page right' id=DownPageButton classe= valor='Page right'
-    Button 'Column right' id=DownButton classe= valor='Column right'
-JANELA 'Ciclo de PN - lote' classe TkTopLevel
-    Pane '' id= classe=TkChild valor=''
-    Pane '' id= classe=TkChild valor=''
-    Pane '' id= classe=TkChild valor=''
-    ScrollBar '' id= classe=ScrollBar valor=''
-    Button 'Line up' id=UpButton classe= valor='Line up'
-    Button 'Page up' id=UpPageButton classe= valor='Page up'
-    Thumb 'Position' id=ScrollbarThumb classe= valor='Position'
-    Button 'Line down' id=DownButton classe= valor='Line down'
-    Pane '' id= classe=TkChild valor=''
-    Image '' id= classe=Static valor=''
-    Button '' id= classe=Button valor=''
-    Button '' id= classe=Button valor=''
-    Pane '' id= classe=TkChild valor=''
-    Button '' id= classe=Button valor=''
-    Button '' id= classe=Button valor=''
-    Button '' id= classe=Button valor=''
-    Pane '' id= classe=TkChild valor=''
-    Button '' id= classe=Button valor=''
-    Button '' id= classe=Button valor=''
-    Button '' id= classe=Button valor=''
-    Pane '' id= classe=TkChild valor=''
-    Image '' id= classe=Static valor=''
-    TitleBar '' id= classe= valor=''
-    MenuBar 'System' id=MenuBar classe= valor='System'
-    MenuItem 'System' id= classe= valor='System'
-    Button 'Minimize' id= classe= valor='Minimize'
-    Button 'Maximize' id= classe= valor='Maximize'
-    Button 'Close' id= classe= valor='Close'
-JANELA 'Activity Center' classe OneDriveReactNativeWin32WindowClass
-JANELA 'AutoVue' classe WindowsForms10.Window.8.app.0.141b42a_r17_ad1
-JANELA 'MELHORIA DO PYTHON - OneNote' classe Framework::CFrame
-JANELA 'Citrix Workspace' classe HwndWrapper[SelfService.exe;main;5d1a54de-4666-418a-8e57-d624cb7d841e]
-JANELA 'Settings' classe Windows.UI.Core.CoreWindow
-JANELA 'Settings' classe ApplicationFrameWindow
-JANELA 'Windows Input Experience' classe Windows.UI.Core.CoreWindow
-JANELA 'Implementation Bot – verificar.py' classe SunAwtFrame
-JANELA 'Email – RENAN MAGALHAES CAMPOS DE ABREU – Outlook' classe Outlook Host
-JANELA 'Copilot' classe Chrome_WidgetWin_1
-JANELA 'eNews Hub - Página Inicial and 1 more page - Work - Microsoft\u200b Edge' classe Chrome_WidgetWin_1
-JANELA 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams' classe TeamsWebView
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane '' id= classe=Chrome_WidgetWin_0 valor=''
-    Pane 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams' id= classe=Chrome_WidgetWin_1 valor='Chat | SHARKÃO TUTORIAIS | Microsoft Teams'
-    Pane '' id= classe=Intermediate D3D Window valor=''
-    Pane 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams - Web content' id= classe=RootView valor='Chat | SHARKÃO TUTORIAIS | Microsoft Teams - Web content'
-    Pane '' id= classe=NonClientView valor=''
-    Pane '' id= classe=EmbeddedBrowserTabRootView valor=''
-    Pane '' id= classe=NativeFrameView valor=''
-    Pane '' id= classe=ClientView valor=''
-    Document 'Chat | SHARKÃO TUTORIAIS | Microsoft Teams' id=RootWebArea classe= valor='Chat | SHARKÃO TUTORIAIS | Microsoft Teams'
-    Pane '' id= classe=ms-Fabric--isFocusHidden valor=''
-    Group '' id=app classe= valor=''
-    Group '' id= classe=fui-AppLayout ___1qw8lf9 f1ewtqcl f13qh94s f1l02sjl f1immsc2 f6dzj5z f10pi13n fly5x3f f1eay3tv f1uxznzt fm9jat7 f138vucn valor=''
-    Button 'Recolher barra\xa0de aplicativos' id=menur4 classe=fui-Button r1f29ykk ___tcr5430 fwbmr0d f18ktai2 ft85np5 fy9rknc figsok6 fwrc4pm fj0ryk1 f44c6la f1gl81tg ff49k79 fyxfkj9 fg3q0zm f1ewtqcl f10pi13n f1ieci9l f3rmtva f139oj5f f146ro5n fbmy5og fkam630 f1s2aq7o f1fig6q3 f8ldgkw f1ebragv f1dlkfrq f1tqdzup fvnq6it f1u5se5m fc397y7 f1mfizis f6s8nf5 fp9zvwm valor='Recolher barra\xa0de aplicativos'
-    Button 'Voltar' id=menur2a classe=fui-Button r1f29ykk fui-MenuButton ___19wjxoq f3rmtva f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la fbmy5og fkam630 f12awlo f1fig6q3 f8ldgkw valor='Voltar'
-    Button 'Avançar' id= classe=fui-Button r1f29ykk fui-MenuButton ___13n85x4 f3rmtva f1p3nwhy f11589ue f1q5o8ev f1pdflbu f1s2aq7o f1cio4g9 f1s2uweq fr80ssc f1ukrpxl fecsdlb fvgxktp f19vpps7 fv5swzo f9r0db0 fhvnf4x fb6swo4 f1klyf7k f232fm2 f1uhomfy f1g9va8i fwgvudy fj8k9ua fa9u7a5 fw24f3 fpmuzpx fdrzuqr f15x8b5r fphbwmw f1al02dq fy9mucy fom6jww f14ptb23 f9dbb4x f3qs60o fwd1oij f5u9ap2 f1cyfu5x f127ot8j f19etb0b f4f984j f3d22hf fw441p0 fifrq0d f196mwp7 f1l6uprw fnekfq f1m71e0y f1nznrny fq8nxuu ftoixeo f1ao3jkc f168odog f18ktai2 fwbmr0d f44c6la fbmy5og fkam630 f12awlo valor='Avançar'
-    Group '' id= classe= valor=''
-    Group '' id= classe=___16jv2k8 ft85np5 f22iagw f122n59 fly5x3f faabnot valor=''
-    ComboBox 'Pesquisar ou perguntar ao Copilot (Ctrl+E)' id=ms-searchux-input classe=___h4pmer0 fj25m7a faev5xe f3rmtva f1ym3bx4 f1mo0ibp fjoy568 f22iagw fly5x3f f1l02sjl f177v4lu fcoa6sg fwyc1cq fe8842h f1062oeo valor=' '
-    Button 'Configurações e muito mais' id=more-options-header classe=fui-Button r1f29ykk ___yxz4b20 fhovq9v f1p3nwhy f11589ue f1q5o8ev f1pdflbu f1s2aq7o f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum f18ktai2 fwbmr0d f44c6la f10pi13n f1gl81tg fbmy5og fkam630 f12awlo f1tvt47b f1fig6q3 valor='Configurações e muito mais'
-    Button 'Seu\xa0perfil, status Em uma reunião ' id=idna-me-control-avatar-trigger classe=fui-Button r1f29ykk ___1dj2vf7 fhovq9v fghlq4f f1gn591s fb073pr fjscplz fkfq4zb f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum f44lkw9 f1gou5sz fanj13w foeb2x fulf6x3 f1062rbf f1hu3pq6 fq02s40 f19f4twv f1f7bkv5 f1g0x7ka fhxju0i f1qch9an f1cnd47f f5ogflp f1hqa2wf f1f09k3d finvdd3 f14lrs7s f1w5jphr f12clzc2 f13rz2uq fxa983u faaauo3 f14dplew ff4w5z6 f1slf1ze fsap1ud f33ndkz f17t0x8g f194v5ow f1qgg65p fk7jm04 f1hfsmdc valor='Seu\xa0perfil, status Em uma reunião '
-    Image 'Foto do perfil de RENAN MAGALHAES CAMPOS DE ABREU.' id=avatar-r2h classe=fui-Avatar r81b29z ___vhq51n0 f1w9dchk fxldao9 f1tlnv9o f13ar0e0 fid048z fy9rknc valor='Foto do perfil de RENAN MAGALHAES CAMPOS DE ABREU.'
-    Group 'Aplicativos' id= classe=___13dbeep f22iagw f122n59 f5pgtk9 f1vx9l62 f1c21dwh f1ja72i3 valor='Aplicativos'
-    Group 'eNews' id= classe=___77lcry0 f10pi13n valor='eNews'
-    Button 'eNews' id=d2c6f111-ffad-42a0-b65e-ee00425598aa classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='eNews'
-    Image 'To get missing image descriptions, open the context menu.' id= classe= valor='To get missing image descriptions, open the context menu.'
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'EMpower' id= classe=___77lcry0 f10pi13n valor='EMpower'
-    Button 'EMpower' id=44e9ee80-311d-4302-b511-75243d37036d classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='EMpower'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Emergência' id= classe=___77lcry0 f10pi13n valor='Emergência'
-    Button 'Emergência' id=d0b3717b-caf0-4bca-be93-60937277d7b2 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Emergência'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Atividade' id= classe=___77lcry0 f10pi13n valor='Atividade'
-    Button 'Atividade' id=14d6962d-6eeb-4f48-8890-de55454bb136 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Atividade'
-    Group 'Calendário' id= classe=___77lcry0 f10pi13n valor='Calendário'
-    Button 'Calendário' id=ef56c0de-36fc-4ef8-b417-3d82ba9d073c classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Calendário'
-    Group 'Chat' id= classe=___77lcry0 f10pi13n valor='Chat'
-    Button 'Chat' id=3b64df9d-7e97-4d9c-ac5c-2e0a5d8e6f40 classe=fui-Button r1f29ykk ___1t0keys fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f198j0k f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 f1h3a8gf f1nz3ub2 valor='Chat'
-    Group 'Copilot' id= classe=___77lcry0 f10pi13n valor='Copilot'
-    Button 'Copilot' id=b5abf2ae-c16b-4310-8f8a-d3bcdb52f162 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Copilot'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Chamadas' id= classe=___77lcry0 f10pi13n valor='Chamadas'
-    Button 'Chamadas' id=20c3440d-c67e-4420-9f80-0e50c39693df classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Chamadas'
-    Group 'OneDrive' id= classe=___77lcry0 f10pi13n valor='OneDrive'
-    Button 'OneDrive' id=5af6a76b-40fc-4ba1-af29-8f49b08e44fd classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='OneDrive'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'EVA' id= classe=___77lcry0 f10pi13n valor='EVA'
-    Button 'EVA' id=02ad78e4-a1d4-473a-86a3-87ea63c51d57 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='EVA'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Engage' id= classe=___77lcry0 f10pi13n valor='Engage'
-    Button 'Engage' id=db5e5970-212f-477f-a3fc-2227dc7782bf classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Engage'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Viva Insights' id= classe=___77lcry0 f10pi13n valor='Viva Insights'
-    Button 'Viva Insights' id=57e078b5-6c0e-44a1-a83f-45f75b030d4a classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Viva Insights'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Viva Learning' id= classe=___77lcry0 f10pi13n valor='Viva Learning'
-    Button 'Viva Learning' id=2e3a628d-6f54-4100-9e7a-f00bc3621a85 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Viva Learning'
-    Image '' id= classe= valor=''
-    Image '' id= classe=___8azyop0 frevy5r f1j7mq28 valor=''
-    Group 'Repositório' id= classe=___77lcry0 f10pi13n valor='Repositório'
-    Button 'Repositório' id=ac40aa4a-fef1-4896-aea2-46d1c14dbfd5 classe=fui-Button r1f29ykk ___pkkk370 fu97m5z ftgf7lp f1m4tk7k fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1hu3pq6 f19f4twv figsok6 f1c21dwh f1xqy1su f1sdsnyy fn2hkdq ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f1mywlt f1njr18z fiwyskv f1o5h46z f146ro5n f176k92y fj239l f1tx4pjd f1q3txrk f1s2uweq fr80ssc f1ukrpxl fecsdlb f1wzlk2i f14qtj1e f89q0t6 feepzgm f1srymw7 flx3s7b frkp0ho f1o7qkhw ffo4vs f1gm94m1 fdgk4ew fstat9y f5pgtk9 fokr779 valor='Repositório'
-    Group 'Exibir mais aplicativos' id=menur28 classe=___77lcry0 f10pi13n valor='Exibir mais aplicativos'
-    Button 'Exibir mais aplicativos' id= classe=fui-Button r1f29ykk ___1aoulmn f18ktai2 ftgf7lp f44c6la fre7gi1 f1358rze fqdk4by f1rvrf73 f1ft4266 f3swjwz f1couhl3 fhovq9v figsok6 f11uhznr f1u8i3ug fvi4nxw fz7cnr3 f1o7qkhw fzpis3h f1q3txrk fj239l f1tx4pjd f1xqy1su fokr779 f5pgtk9 valor='Exibir mais aplicativos'
-    StatusBar '' id=DndLiveRegion-0 classe= valor=''
-    Group '' id= classe=fui-AppLayoutArea ___soea6y0 f1ewtqcl f1immsc2 f6dzj5z f10pi13n f1jkgz4 f1x3wr0m fv3ip44 fibhlys fav8ueh f19l78gq f1asspy ff8gh7k fyb0dc9 f1760aly f1pvy21g fb2y73i ffoc445 f4iuumn f1ceumfd f1xzzuro fmq4len f180iimo f1w2pcvc f19xy3ti f10vmkzp f1bvojbv f1o6stv4 f1gyt73z fwiofl5 f15jae4m f8bvcdq f1dgt99y f1hffz43 f1e8igau f1jowmvm f1ca8b3e fkghzy fq35vth f123qsx7 f5ve29m fl4td7 f12vwdbn f145mhtz fsxv6q3 f1hwi66u f1w3aflr f19sjy7d f19ayll7 fbz5t8k f1xunuz7 fxy6710 f1mxcxub f6s8nf5 f1305ibp f1jtucq0 f1sy8t6p f1xcw3jt valor=''
-    Group '' id= classe=___l67d6j0 f1g8k7os f22iagw f1vx9l62 f1xcgk68 f1p9o1ba f1sil6mw f1s7izlu valor=''
-    Text 'Chat' id= classe=fui-Subtitle2Stronger fui-Text ___1j9m3ce fk6fouc fg38ndl faaz57k flh3ekv fpgzoln f1w7gpdv fz5stix f1a3p1vp f1cmbuwj valor='Chat'
-    ToolBar 'Rail actions' id= classe=fui-Toolbar ___56tqxz0 f22iagw f122n59 f1yqiaad valor='Rail actions'
-    Button 'Mais opções de lista' id=menurese classe=fui-Button r1f29ykk ___1cf351u f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la valor='Mais opções de lista'
-    Button 'Mostrar caixa de texto de filtro' id= classe=fui-Button r1f29ykk ___hidquv0 fhovq9v f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb f9ql6rf f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum f18ktai2 fwbmr0d f44c6la f10pi13n valor='Mostrar caixa de texto de filtro'
-    Button 'Nova mensagem' id= classe=fui-Button r1f29ykk ___ru405w0 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1a8nydr f2bo7k7 f44c6la f1ir9xal valor='Nova mensagem'
-    Button 'Novos itens' id=menuresl classe=fui-Button r1f29ykk ___1laj28s f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1ml7wda f11u7vat f44c6la f64fuq3 valor='Novos itens'
-    Group 'Filtro' id= classe=fui-Primitive ___170bedk f155s2he valor='Filtro'
-    ToolBar 'Opções de filtro' id= classe=___hylkha0 f13cqjtw f22iagw fni485r fjuset5 fv09fmg f1ehq0pi f1vx9l62 fqerorx fy77jfu valor='Opções de filtro'
-    Button 'Não lido' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Não lido'
-    Button 'Canais' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Canais'
-    Button 'Chats' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Chats'
-    Button 'Chats de reunião' id= classe=fui-Button r1f29ykk fui-ToggleButton ___gbcxon0 f44lkw9 f1062rbf f1xksiho fk6fouc fy9rknc figsok6 fwrc4pm f1c21dwh fkfq4zb f1h648pw f3p8bqa fvcxoqz f1ub3y4t f1xlaoq0 f1m52nbi fsv2rcd fotfbck f11v6sdu f9yn8i4 f1uwu36w f1ajwf28 fa1j8nx frnwi6n fn8iata f1egtk6x f1yjm1ar f5b47ha f1kwiid1 f1m32ouk f9is2mg fuo27ei f1klsrtr f1j4ot47 f11jkn3 f1fa7rqs valor='Chats de reunião'
-    Button 'Mais filtros' id= classe=fui-Button r1f29ykk ___r83ez90 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z ft85np5 fod5ikn figsok6 fwrc4pm fazmxh f1jt17bm f10pi13n fn8iata fww94b8 fmxesvd valor='Mais filtros'
-    Tree 'Teams' id= classe=fui-Tree rnv2ez3 ___frqlm60 f1tqdzup fd7kbkh f1xqy1su f5zp4f f1c88k3p f1p9o1ba fl27ibc fx0g9n fhiqtkz valor='Teams'
-    TreeItem 'Copilot' id=menuret5 classe=fui-TreeItem r15xhw3a ___1k0lugy f10bgyvd fy0dxe2 f1d2rq10 valor='Copilot'
-    TreeItem 'Exibições rápidas' id= classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Exibições rápidas'
-    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
-    TreeItem 'Menções' id=menuretc classe=fui-TreeItem r15xhw3a ___fp7qlp0 f1h0rod3 fy0dxe2 f1d2rq10 valor='Menções'
-    TreeItem 'Descobrir' id=menureth classe=fui-TreeItem r15xhw3a ___fp7qlp0 f1h0rod3 fy0dxe2 f1d2rq10 valor='Descobrir'
-    TreeItem 'Rascunhos' id=menuretm classe=fui-TreeItem r15xhw3a ___fp7qlp0 f1h0rod3 fy0dxe2 f1d2rq10 valor='Rascunhos'
-    TreeItem 'Favoritos' id=menuretr classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Favoritos'
-    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
-    TreeItem 'Chat RENAN MAGALHAES CAMPOS DE ABREU (Você)' id=menureu0 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat RENAN MAGALHAES CAMPOS DE ABREU (Você)'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat VALDO MONTEIRO PEREIRA JUNIOR Ao telefone Última mensagem Você: Bom dia! Ok, obrigado! 11/24' id=menureu6 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat VALDO MONTEIRO PEREIRA JUNIOR Ao telefone Última mensagem Você: Bom dia! Ok, obrigado! 11/24'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat OSVALDO ANTONIO DE PAULA Apresentando Última mensagem Você: Osvaldo, boa tarde. Te agradeço imensamente pelo "caminho das pedras"! rs 07/14' id=menureuc classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat OSVALDO ANTONIO DE PAULA Apresentando Última mensagem Você: Osvaldo, boa tarde. Te agradeço imensamente pelo "caminho das pedras"! rs 07/14'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem '🪧 PLACARDS' id=menureui classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='🪧 PLACARDS'
-    Group '' id= classe=___i2zksr0 f1a3p1vp f22iagw f4l2907 f122n59 valor=''
-    Image '🪧' id= classe=fui-Image ___xsybwz0 fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f64fuq3 fjamq6b f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='🪧'
-    TreeItem 'Chats' id=menureun classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Chats'
-    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
-    TreeItem 'Chats em grupo 4+1 Tem mensagens fixadas Última mensagem THIAGO LUIZ DE: kkkkk 3:39 PM' id=menurevk classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chats em grupo 4+1 Tem mensagens fixadas Última mensagem THIAGO LUIZ DE: kkkkk 3:39 PM'
-    Text '' id= classe= valor=''
-    TreeItem 'Chats em grupo SHARKÃO TUTORIAIS Última mensagem LEANDRO DE FARIA: SJ_Process-269282 SJ_Process-269239 3:37 PM' id=menurjs4 classe=fui-TreeItem r15xhw3a ___1vv2ojz f1h0rod3 fy0dxe2 ferormf fltz6oj valor='Chats em grupo SHARKÃO TUTORIAIS Última mensagem LEANDRO DE FARIA: SJ_Process-269282 SJ_Process-269239 3:37 PM'
-    Text '' id= classe= valor=''
-    TreeItem 'Mensagem não lida Chats em grupo IMPLEMENTAÇÃO E2 Última mensagem VITOR ORLANDO: Se já estiver liberado para passar do PE sim 3:32 PM' id=menurf10 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Mensagem não lida Chats em grupo IMPLEMENTAÇÃO E2 Última mensagem VITOR ORLANDO: Se já estiver liberado para passar do PE sim 3:32 PM'
-    Text '' id= classe= valor=''
-    TreeItem 'Mensagem não lida Chats em grupo E1 - Serie Última mensagem BRUNA ALANA MESSIAS: beleza, se não conseguir me avisa por favor 3:22 PM' id=menureve classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Mensagem não lida Chats em grupo E1 - Serie Última mensagem BRUNA ALANA MESSIAS: beleza, se não conseguir me avisa por favor 3:22 PM'
-    Text '' id= classe= valor=''
-    TreeItem 'Chat LUCAS RAFAEL HARA MOTTA Ausência temporária Última mensagem Você: Booa tarde Hara! Tudo certo? \xa0 Cara, me informaram que você tem a licença do Githu… 2:45 PM' id=menurjpt classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LUCAS RAFAEL HARA MOTTA Ausência temporária Última mensagem Você: Booa tarde Hara! Tudo certo? \xa0 Cara, me informaram que você tem a licença do Githu… 2:45 PM'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat RAFAEL HENRIQUE SELICANI Ao telefone Última mensagem Enviou um arquivo 2:06 PM' id=menurf00 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat RAFAEL HENRIQUE SELICANI Ao telefone Última mensagem Enviou um arquivo 2:06 PM'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem "Chat ESPARZA Victor EV - EMBRAER Externo\xa0conhecido Disponível Última mensagem Você: If this file can't run, we can make a call to solve this, no problem\xa0😏 1:39 PM" id=menurf16 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor="Chat ESPARZA Victor EV - EMBRAER Externo\xa0conhecido Disponível Última mensagem Você: If this file can't run, we can make a call to solve this, no problem\xa0😏 1:39 PM"
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'Externo\xa0conhecido' id=trust-indicator:19:632de8a2-796d-43bd-bc67-0f3c1d7c013f_a2811b2e-8575-4cc3-9633-de74293a32f8@unq.gbl.spaces classe=fui-Flex ___y7w1600 ftuwxu6 f17mccla f4l2907 frkrog8 f1mpe4l3 f1205bnn f1wgxgin f1ekcaio f1jlpb2r f1a3p1vp f1c5fvqg f1euv43f valor='Externo\xa0conhecido'
-    Text '' id= classe= valor=''
-    TreeItem 'Chat YGOR ARRUDA INOUYE Ausente Última mensagem Você: eu subo lá 1:37 PM' id=menurf0q classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat YGOR ARRUDA INOUYE Ausente Última mensagem Você: eu subo lá 1:37 PM'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat de reunião Indicador de OTD e ciclo dos WFs - Uso de dados do Smarteam Última mensagem A gravação está pronta 11:35 AM' id=menureus classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião Indicador de OTD e ciclo dos WFs - Uso de dados do Smarteam Última mensagem A gravação está pronta 11:35 AM'
-    Image '' id=avatar-reuv classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chats em grupo ANDERSON FERREIRA DOS, +4 Última mensagem GABRIEL ISIDORE PRATA: Corrigir Honeycomb core PN no SPD 87835. 11:29 AM' id=menurev2 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chats em grupo ANDERSON FERREIRA DOS, +4 Última mensagem GABRIEL ISIDORE PRATA: Corrigir Honeycomb core PN no SPD 87835. 11:29 AM'
-    Text '' id= classe= valor=''
-    TreeItem 'Chat de reunião Churrasco fim de ano GDE (Quintino´s fest 2026) Tem mensagens fixadas Última mensagem DARCI PEREIRA: kkkk Mudo ativado 11:29 AM' id=menurev8 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião Churrasco fim de ano GDE (Quintino´s fest 2026) Tem mensagens fixadas Última mensagem DARCI PEREIRA: kkkk Mudo ativado 11:29 AM'
-    Image '' id=avatar-revb classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chats em grupo E1 - NC (Novas Configurações) Última mensagem LETICIA DE ALMEIDA CARDOSO: feito 11:05 AM' id=menurevq classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chats em grupo E1 - NC (Novas Configurações) Última mensagem LETICIA DE ALMEIDA CARDOSO: feito 11:05 AM'
-    Text '' id= classe= valor=''
-    TreeItem 'Chat NILSON AKIO AOKI Em uma reunião Última mensagem Você: Enviou um arquivo 10:12 AM' id=menurf06 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat NILSON AKIO AOKI Em uma reunião Última mensagem Você: Enviou um arquivo 10:12 AM'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat MICHEL MICHELS Ocupado Última mensagem Você: Bom dia Michel, tudo certo?\xa0 \xa0 A macro é a E1 Tools, eu adicionei essa funcionalid… 9:52 AM' id=menurf0c classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat MICHEL MICHELS Ocupado Última mensagem Você: Bom dia Michel, tudo certo?\xa0 \xa0 A macro é a E1 Tools, eu adicionei essa funcionalid… 9:52 AM'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat LUBRANO Pedro (SAFRAN CABIN) Externo\xa0conhecido Ausente Última mensagem rock star tirou nossa alegria 9:18 AM' id=menurf0i classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LUBRANO Pedro (SAFRAN CABIN) Externo\xa0conhecido Ausente Última mensagem rock star tirou nossa alegria 9:18 AM'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'Externo\xa0conhecido' id=trust-indicator:19:0fb61047-7d69-4244-8353-c2b2d1dc56fc_a2811b2e-8575-4cc3-9633-de74293a32f8@unq.gbl.spaces classe=fui-Flex ___y7w1600 ftuwxu6 f17mccla f4l2907 frkrog8 f1mpe4l3 f1205bnn f1wgxgin f1ekcaio f1jlpb2r f1a3p1vp f1c5fvqg f1euv43f valor='Externo\xa0conhecido'
-    Text '' id= classe= valor=''
-    TreeItem 'Chat de reunião Reunião de Time - VTE/DEC/GDE//PIN Última mensagem NILSON AKIO: Boa tarde\xa0Todos\xa0segue card do evento da área sexta, apontar 4:00 \xa0 [PROJINTCABIN-1… 12/07' id=menurf1e classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião Reunião de Time - VTE/DEC/GDE//PIN Última mensagem NILSON AKIO: Boa tarde\xa0Todos\xa0segue card do evento da área sexta, apontar 4:00 \xa0 [PROJINTCABIN-1… 12/07'
-    Image '' id=avatar-rf1h classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat ERIK BRUNO ALVES Disponível Última mensagem qualquer coisa chama aqui 12/07' id=menurf1k classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat ERIK BRUNO ALVES Disponível Última mensagem qualquer coisa chama aqui 12/07'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat de reunião PoC - Demanda de substiuição de componente obsoleto (processo E2) Última mensagem ANDERSON NASCIMENTO: Galera boa tarde! Só para informar a parte da automação do part 3d está pronta teste… 12/07' id=menurf1q classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião PoC - Demanda de substiuição de componente obsoleto (processo E2) Última mensagem ANDERSON NASCIMENTO: Galera boa tarde! Só para informar a parte da automação do part 3d está pronta teste… 12/07'
-    Image '' id=avatar-rf1t classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat Jira Última mensagem Cartão enviado 12/07' id=menurf20 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat Jira Última mensagem Cartão enviado 12/07'
-    Button ' Bot Disponível' id= classe=fui-StyledText ___4n67wy0 f1mo0ibp fjoy568 ff5ikls f1qumt79 valor=' Bot Disponível'
-    Text '' id= classe= valor=''
-    TreeItem 'Chat LETICIA DE ALMEIDA CARDOSO RIBEIRO Disponível Última mensagem de nada 😉\xa0foi mal a demora rs 12/07' id=menurf27 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LETICIA DE ALMEIDA CARDOSO RIBEIRO Disponível Última mensagem de nada 😉\xa0foi mal a demora rs 12/07'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat BENITO AUGUSTO FERRARA Ao telefone Última mensagem Você: blzz Rascunho 12/07' id=menurf2d classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat BENITO AUGUSTO FERRARA Ao telefone Última mensagem Você: blzz Rascunho 12/07'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat LUIZ ANTONIO PIEDADE JUNIOR Disponível Última mensagem Você: tamo juntoo 12/07' id=menurf2j classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat LUIZ ANTONIO PIEDADE JUNIOR Disponível Última mensagem Você: tamo juntoo 12/07'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat de reunião OJT preenchimento Cards JIRA (Time Projeto) Última mensagem ADENILSON DE PAIVA: e para controle individual, tem como criar um dashboard personalizado individual, pa… 12/07' id=menurj38 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat de reunião OJT preenchimento Cards JIRA (Time Projeto) Última mensagem ADENILSON DE PAIVA: e para controle individual, tem como criar um dashboard personalizado individual, pa… 12/07'
-    Image '' id=avatar-rj3b classe=fui-Avatar r81b29z ___9ewlnv0 fpdz1er f8ljn23 valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Chat SILVIO HENRIQUE PINTO Disponível Última mensagem Você: Enviou uma imagem 11/26' id=menuripn classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Chat SILVIO HENRIQUE PINTO Disponível Última mensagem Você: Enviou uma imagem 11/26'
-    Group '' id= classe=___87nhvx0 fau6ura f3052tw lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Text '' id= classe= valor=''
-    TreeItem 'Ver mais' id= classe=fui-TreeItem r15xhw3a ___11osdj8 f1h0rod3 fy0dxe2 fxldao9 f1ysfysz f168d3zp valor='Ver mais'
-    TreeItem 'Equipes e\xa0canais Não lido Tem um menu de contexto' id=menurf2r classe=fui-TreeItem r15xhw3a ___t5gbjj0 f10bgyvd febqm8h fn9nna4 f37esnc valor='Equipes e\xa0canais Não lido Tem um menu de contexto'
-    Group 'Equipes e\xa0canais Não lido Tem um menu de contexto' id=1b5ba8a2-315d-45ce-959a-42b748c01de7~a2811b2e-8575-4cc3-9633-de74293a32f8~TeamsAndChannels classe=fui-TreeItemLayout ryb8khq ___6x51no0 fk6fouc fkhj508 figsok6 f1i3iumi fo100m9 f126qiur f1ysfysz fxldao9 ft85np5 f1a3p1vp f11d4kpn f1bcydk9 fasdc45 f146ro5n f1r3emre f1jp5ecu f9mwxct f1hgzvnp fkam630 f1g7wu07 f1ymv0y2 fxenbkn f1jzjp62 valor='Equipes e\xa0canais Não lido Tem um menu de contexto'
-    TreeItem 'Comunidades' id=menurf30 classe=fui-TreeItem r15xhw3a ___19592ah f10bgyvd febqm8h fn9nna4 valor='Comunidades'
-    Group '' id= classe=fui-Tree rnv2ez3 ___1crwbvl f1ywm7hm f1tqdzup f1c88k3p valor=''
-    TreeItem 'Comunidade CdP de Interiores 12/07' id=menurf35 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade CdP de Interiores 12/07'
-    Text '' id= classe= valor=''
-    TreeItem 'Comunidade Interior, Noise & Vibration 12/07' id=menurf3b classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade Interior, Noise & Vibration 12/07'
-    Text '' id= classe= valor=''
-    TreeItem 'Comunidade One Team 12/04' id=menurf3h classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade One Team 12/04'
-    Text '' id= classe= valor=''
-    TreeItem 'Comunidade Security4Us 12/03' id=menurf3n classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade Security4Us 12/03'
-    Text '' id= classe= valor=''
-    TreeItem 'Comunidade AI at Embraer 12/02' id=menurf3t classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade AI at Embraer 12/02'
-    Text '' id= classe= valor=''
-    TreeItem 'Comunidade Tecnologia de Projeto de Produto 12/02' id=menurf43 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade Tecnologia de Projeto de Produto 12/02'
-    Text '' id= classe= valor=''
-    TreeItem 'Comunidade COBE 11/27' id=menurf49 classe=fui-TreeItem r15xhw3a ___1jke2kk f1h0rod3 fy0dxe2 fltz6oj valor='Comunidade COBE 11/27'
-    Text '' id= classe= valor=''
-    TreeItem 'Ver todas as suas comunidades' id= classe=fui-TreeItem r15xhw3a ___1p1uzld f1h0rod3 fy0dxe2 fxldao9 f1ysfysz valor='Ver todas as suas comunidades'
-    StatusBar '' id=DndLiveRegion-30 classe= valor=''
-    ToolBar 'Ir para' id= classe=fui-Toolbar fui-RailJumperToolbar ___1ignpky f13qh94s f122n59 fk8j09s ffczdla f1nbblvp f1yqiaad fg43m5f fl27ibc f1a3p1vp f1aqabr7 f1mtc5sm f1c2z91y valor='Ir para'
-    Separator '' id= classe=fui-RailJumperToolbar__divider ___1gs99i9 fm1owph f147r4k8 f14t3ns0 f1vqeze9 frevy5r f1orqat1 ffbvwxd f1sg8ttx fj4wkfc valor=''
-    Button 'Equipes e\xa0canais Não lido Tem um menu de contexto' id= classe=fui-Button r1f29ykk fui-RailJumperToolbarPrimaryButton ___3myf8f0 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu f19n0e5 fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan fk6fouc fkhj508 flh3ekv f1i3iumi fo7qwa0 f1daddc4 f1daok31 fbhxue7 fbhnoac f10xftxj fqnrpmb f1liudxp f1dgenwb ftqa4ok f2hkw1w fckj29m f1sz3cwz fu5nqqq f13prjl2 f1czftr5 f1nl83rv valor='Equipes e\xa0canais Não lido Tem um menu de contexto'
-    Slider 'Redimensionar esquerda painel' id= classe=___1wp8swp f1l02sjl valor='Redimensionar esquerda painel'
-    Group '' id=chat-header-19:538eff837639453c94803c5bd58d654f@thread.v2 classe= valor=''
-    Button 'Alterar a imagem de perfil do grupo' id= classe=fui-Button r1f29ykk ___1rouuml f1c21dwh fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1gl81tg f10pi13n f1mk8lai f1s184ao fyxfkj9 f1nxs5xn f17bzqcb fwbmr0d fa6x9kn f44lkw9 f19qollc f1wd43v9 f2yyprc fnjan4t valor='Alterar a imagem de perfil do grupo'
-    Text 'SHARKÃO TUTORIAIS' id= classe=fui-StyledText ___13hhnp5 f122n59 fxbgha9 f89nj2a f1vn7cxg f1s184ao fz5stix f1a3p1vp f1cmbuwj f19n0e5 valor='SHARKÃO TUTORIAIS'
-    Button 'Nomear chat em grupo' id= classe=fui-Button r1f29ykk ___kxxtxr0 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f1mk8lai fq2vo04 f44c6la f19au66r fjv2561 fjf1xye valor='Nomear chat em grupo'
-    Tab '' id= classe=fui-TabList ___1vid6b2 f22iagw f1063pyq fi64zpg flvyvdh f1wwj2d7 f1q9h2pe f1hzsgrp valor=''
-    TabItem 'Chat' id=com.microsoft.chattabs.chat classe=fui-Tab ___1x954q3 f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1gl81tg f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx f1cadz5z fwhdxxj fintccb ffplhdr fjo17wb f148789c fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f1ksivud f3b9emi f13zj6fq f1mdlcz9 f1476jrx f18q216b f1wf6u82 f1xwit7m f1ksfgwi fo72kxq f1vx7lu8 f1lvlocs fb2fd0s f3zykoq fz5stix f5p0z4x fhwpy7i f6zz20j f1ai4sc1 f1rnm8gg f1x3cmqg fug4aj8 f1q7ujh valor='Chat'
-    TabItem 'Compartilhado' id=com.microsoft.chattabs.files classe=fui-Tab ___1qplj3x f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1a3p1vp f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx fmmjozx fqhzt5g f7l5cgy fpkze5g f1iywnoi f9n45c4 fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f3zykoq fz5stix f5p0z4x f1lvlocs fb2fd0s valor='Compartilhado'
-    TabItem 'Notas' id=com.microsoft.chattabs.chatnotes classe=fui-Tab ___1qplj3x f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1a3p1vp f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx fmmjozx fqhzt5g f7l5cgy fpkze5g f1iywnoi f9n45c4 fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f3zykoq fz5stix f5p0z4x f1lvlocs fb2fd0s valor='Notas'
-    TabItem 'Recapitular' id=com.microsoft.chattabs.recap classe=fui-Tab ___1qplj3x f122n59 f3bhgqh ft85np5 f1k6fduh f13qh94s fi64zpg f1u07yai frn2hmy f1olsevy fk6fouc f1i3iumi f1s6fcnf f10pi13n f1a3p1vp f1cxpek8 f4d9j23 f1rjii52 f1j2csgj f8hki3x f1d2448m f1bjia2o ffh67wi f1p7hgxw f1way5bb f9znhxp fqa318h f1vjpng2 f1c21dwh f9rvdkv f1051ucx fmmjozx fqhzt5g f7l5cgy fpkze5g f1iywnoi f9n45c4 fhw179n fg9j5n4 f1kmhr4c fl1ydde f1y7maxz fceyvr4 f16cxu0 f1nwgacf fm6alxz fhx32z1 fchca7p f1s2r9ax fkvc240 fek6jos f3zykoq fz5stix f5p0z4x f1lvlocs fb2fd0s valor='Recapitular'
-    TabItem 'Adicionar uma guia' id=addTabButton classe=fui-Button r1f29ykk ___1owdflu f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la f1pit55b f1orqat1 f136mcbi ffbvwxd ftqa4ok f2hkw1w fqrak0z valor='Adicionar uma guia'
-    StatusBar '' id=DndLiveRegion-39 classe= valor=''
-    ToolBar 'Ações de\xa0chat' id= classe=fui-Toolbar ___1dh36qw f22iagw f122n59 fvz760z f127fray fi64zpg valor='Ações de\xa0chat'
-    Button 'Reunir agora' id= classe=fui-Button r1f29ykk ___1icx87x fhovq9v fkfq4zb f11oyicx f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 f1q1yqic fhvnf4x fb6swo4 f1klyf7k f232fm2 fwga7ee f1nhwcv0 f1gm6xmp f1xxsver f1v3eptx fivsta0 fd4bjan f3m6zum ff9s3yw f1rispym fifp7yv f1ml7wda f1txa70a f1h01sg5 f1p1ovsp fb40n2d fff0cuw f1onpts6 valor='Reunir agora'
-    Button 'Mais opções de chamada' id=menurjto classe=fui-Button r1f29ykk fui-MenuButton ___1rjogas f1c21dwh fkfq4zb f11oyicx f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq f1asdtw4 favt5ul fgy3rgt fod5ikn fl43uef faaz57k f1b6alqh fjy1crr f1txa70a f1p1ovsp fb40n2d fff0cuw f1nudllo valor='Mais opções de chamada'
-    Button 'Exibir e adicionar participantes, 3\xa0participantes' id= classe=fui-Button r1f29ykk ___1co3nww f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f7nlbp4 fy9rknc flh3ekv f1d2rq10 f107v6xj f2nt4zj fudbr5a valor='Exibir e adicionar participantes, 3\xa0participantes'
-    Separator '' id= classe=fui-Divider ___1vojs62 f22iagw f1lwjmbk f2xjimc f122n59 f1ewtqcl f1vx9l62 fqerorx f10pi13n fk6fouc fy9rknc figsok6 fwrc4pm f17mccla fyl8oag f16vkdww fhsnbul f1gw3sf2 f1ly5f7u f1s3tz6t f1wl9k8s f13zj6fq fkfq4zb f5g06un f13sxdku f1x6bl8t f1n015lb fvod1wy fwslg65 f103fvts flk0e17 f16gbxbe f1yq6w5o f9sc749 fhkwbjy flthirb f13hvwk3 f19onpk6 f1kyqvp9 fesgyo fzynn9s fekrn8e frvgh55 fjw5fx7 f7nlbp4 valor=''
-    Group 'Recursos do\xa0Painel Lateral' id= classe=fui-ToolbarGroup ___1wrlx8u f22iagw f122n59 valor='Recursos do\xa0Painel Lateral'
-    Button 'Abrir Copilot' id= classe=fui-Button r1f29ykk ___1iro9c5 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18p0k4z f1szoe96 f1d2rq10 f18ktai2 ff49k79 valor='Abrir Copilot'
-    Button 'Localizar no chat' id= classe=fui-Button r1f29ykk ___1iro9c5 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18p0k4z f1szoe96 f1d2rq10 f18ktai2 ff49k79 valor='Localizar no chat'
-    Button 'Abrir detalhes do chat' id= classe=fui-Button r1f29ykk ___1iro9c5 f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18p0k4z f1szoe96 f1d2rq10 f18ktai2 ff49k79 valor='Abrir detalhes do chat'
-    Button 'Mais opções de chat' id=menurjra classe=fui-Button r1f29ykk ___1cf351u f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la valor='Mais opções de chat'
-    Group '' id=message-pane-layout-a11y classe=fui-Flex vdi-occlusion ___auhvw30 f22iagw f1vx9l62 fly5x3f f1l02sjl fprs0cq f5zp4f f1ko8pzx fo9lwiw fi64zpg f1qkqd15 valor=''
-    Group 'Lista de Mensagens' id= classe=fui-Flex ___xuy9gc0 f22iagw f1vx9l62 fly5x3f f1l02sjl fqerorx f1p9o1ba f18a7y9a f10pi13n fprs0cq f5zp4f f1ko8pzx fo9lwiw valor='Lista de Mensagens'
-    Group '' id=menurf59 classe=fui-Flex ___1m624g9 f22iagw f1vx9l62 f1l02sjl f1a3p1vp f13htf1t valor=''
-    Group '' id= classe=fui-Primitive ___16uq649 f10pi13n f1l02sjl fly5x3f valor=''
-    Text 'DESCAPTURADO por VITOR ORLANDO REBOUCAS' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='DESCAPTURADO por VITOR ORLANDO REBOUCAS'
-    Text 'VITOR ORLANDO REBOUCAS' id= classe= valor='VITOR ORLANDO REBOUCAS'
-    Text 'segunda-feira, novembro 30, 2026 11:35 AM.' id=timestamp-1796049335420 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 11:35 AM.'
-    Text '11/30 11:35 AM' id= classe= valor='11/30 11:35 AM'
-    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'VITOR ORLANDO REBOUCAS DESCAPTURADO 1 Cerejas reação. segunda-feira, novembro 30, 2026 11:35 AM.' id=message-body-1796049335420 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='VITOR ORLANDO REBOUCAS DESCAPTURADO 1 Cerejas reação. segunda-feira, novembro 30, 2026 11:35 AM.'
-    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
-    Group 'DESCAPTURADO' id=content-1796049335420 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='DESCAPTURADO'
-    Text 'DESCAPTURADO' id= classe= valor='DESCAPTURADO'
-    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
-    Button '1 Cerejas reação.' id=menurk4k classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cerejas reação.'
-    Image '🍒' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='🍒'
-    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
-    Text 'SJ_Process-269038 por VITOR ORLANDO REBOUCAS' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269038 por VITOR ORLANDO REBOUCAS'
-    Text 'VITOR ORLANDO REBOUCAS' id= classe= valor='VITOR ORLANDO REBOUCAS'
-    Text 'segunda-feira, novembro 30, 2026 1:24 PM.' id=timestamp-1796055878849 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 1:24 PM.'
-    Text '11/30 1:24 PM' id= classe= valor='11/30 1:24 PM'
-    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'VITOR ORLANDO REBOUCAS SJ_Process-269038 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:24 PM.' id=message-body-1796055878849 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='VITOR ORLANDO REBOUCAS SJ_Process-269038 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:24 PM.'
-    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
-    Group 'SJ_Process-269038' id=content-1796055878849 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='SJ_Process-269038'
-    Text 'SJ_Process-269038' id= classe= valor='SJ_Process-269038'
-    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
-    Button '1 Cacto apaixonado reação.' id=menurk4s classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cacto apaixonado reação.'
-    Image '❤' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='❤'
-    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
-    Text 'SJ_Process-269053 por VITOR ORLANDO REBOUCAS' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269053 por VITOR ORLANDO REBOUCAS'
-    Text 'VITOR ORLANDO REBOUCAS' id= classe= valor='VITOR ORLANDO REBOUCAS'
-    Text 'segunda-feira, novembro 30, 2026 1:42 PM.' id=timestamp-1796056947405 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 1:42 PM.'
-    Text '11/30 1:42 PM' id= classe= valor='11/30 1:42 PM'
-    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'VITOR ORLANDO REBOUCAS SJ_Process-269053 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:42 PM.' id=message-body-1796056947405 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='VITOR ORLANDO REBOUCAS SJ_Process-269053 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:42 PM.'
-    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
-    Group 'SJ_Process-269053' id=content-1796056947405 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='SJ_Process-269053'
-    Text 'SJ_Process-269053' id= classe= valor='SJ_Process-269053'
-    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
-    Button '1 Cacto apaixonado reação.' id=menurk54 classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cacto apaixonado reação.'
-    Image '❤' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='❤'
-    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
-    Text 'SJ_Process-269042 por LEANDRO DE FARIA ABREU' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269042 por LEANDRO DE FARIA ABREU'
-    Text 'LEANDRO DE FARIA ABREU' id= classe= valor='LEANDRO DE FARIA ABREU'
-    Text 'segunda-feira, novembro 30, 2026 1:44 PM.' id=timestamp-1796057073478 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 1:44 PM.'
-    Text '11/30 1:44 PM' id= classe= valor='11/30 1:44 PM'
-    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'LEANDRO DE FARIA ABREU SJ_Process-269042 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:44 PM.' id=message-body-1796057073478 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='LEANDRO DE FARIA ABREU SJ_Process-269042 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 1:44 PM.'
-    Button 'Mais opções de mensagens' id= classe=fui-Primitive rrd10u0 valor='Mais opções de mensagens'
-    Group 'SJ_Process-269042' id=content-1796057073478 classe=fui-Primitive ___11tzqds f1oy3dpc f89hs3r fqtknz5 fyvcxda valor='SJ_Process-269042'
-    Text 'SJ_Process-269042' id= classe= valor='SJ_Process-269042'
-    ToolBar 'Resumo da reação' id= classe=fui-Toolbar ___qq6b6v0 f22iagw f122n59 f1mk8lai fni485r fsqakj0 f16mnhsx fxe27oy f1ltdqvm f1a3p1vp fj25m7a f1bitti valor='Resumo da reação'
-    Button '1 Cacto apaixonado reação.' id=menurk5c classe=fui-Button r1f29ykk fui-ToggleButton diverse-reaction-pill-checked ___15refya fmu5hsk f1cit44s f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf fxugw4r faj9fo0 fxoiby5 f15q0o9g f1ijtazh fv4d084 f128kf1x f1a38rnh f1wvuwkr f132k7zb fbu0tau fggfoek f1nz3ub2 fjq791v fkq2p2y f11odvng f1sehlss fqc85l4 f1h3a8gf fkiggi6 f8gmj8i f1ap8nzx f1igan7k fjag8bx f1v3eptx f1ysmecq faulsx f79t15f fbtzoaq f8qmx7k fd4bjan fdmpsdn fgjsukj f1ltdqvm f22iagw f122n59 f18mn8mw fx5x6rt fiuui6r f1ekbjz8 valor='1 Cacto apaixonado reação.'
-    Image '❤' id= classe=fui-Image ___1wy3chg fj3muxo f1akhkt f1aperda f1lxtadh f1fabniw f1ewtqcl f14t3ns0 f1c21dwh f106to9e f1uh8aex f10we492 f1n0nqpm f1cdqgvm valor='❤'
-    Button 'Mais reação' id= classe=fui-Button r1f29ykk add-reaction-picker-entry-point-button ___1dcdkrg fxugw4r f11d4kpn f1ijtazh f19tictx fua2s4u fcio16b f1gdtuz7 f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f17fgpbq fu97m5z f44lkw9 fy9rknc figsok6 fwrc4pm f1062rbf f1kxe85k f1ltdqvm f5mk7bh fb066o8 f1to34ca f1es1c4h f11756lu f15lhzom f11k7e0h f1pw7wla fw4sazm f1aj9uz3 fu21qfw f160c7xr valor='Mais reação'
-    Text 'SJ_Process-269160 por LEANDRO DE FARIA ABREU' id= classe=fui-Primitive ___unfo430 f1ekcaio f1mpe4l3 f1jlpb2r f1a3p1vp f1c5fvqg frkrog8 f1euv43f valor='SJ_Process-269160 por LEANDRO DE FARIA ABREU'
-    Text 'LEANDRO DE FARIA ABREU' id= classe= valor='LEANDRO DE FARIA ABREU'
-    Text 'segunda-feira, novembro 30, 2026 2:35 PM.' id=timestamp-1796060102794 classe=fui-ChatMessage__timestamp ___w6bamo0 fz5stix f11d4kpn fwrc4pm fy9rknc valor='segunda-feira, novembro 30, 2026 2:35 PM.'
-    Text '11/30 2:35 PM' id= classe= valor='11/30 2:35 PM'
-    Group '' id= classe=___up9b7u0 f14t3ns0 fez10in lpcCommonWeb-hoverTarget lpc-hover-target-container valor=''
-    Group 'LEANDRO DE FARIA ABREU SJ_Process-269160 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 2:35 PM.' id=message-body-1796060102794 classe=fui-ChatMessage__body r1asnfy4 ___k7ik180 f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f14diw67 fb2oc5p ficyp8d f1sq90wk f1o0qvyv f9ggezi f1xp5gbu f150uoa4 fd9xhir fxugw4r fo7qwa0 f177k0fs f17bqso3 f1j5o371 fivqahe f13jgbzd f17mw6uj fe2b124 f1b66018 f1bts66m f1hn4qjr f1d2f78s f173d95u fbjrqax fdqwk0p fy6m5p3 f1vrrx78 f1v6t083 f2u1mc8 f1gjr3dg f1kvxtlz f1u29wun f19rf2e8 fv47gsh fdgrck0 ft3ppct fu30ave f154olw5 f14kvx6u f1u14vn4 fhgpem f16panfu f1tw4n5 f1px5u26 fkmdl83 f3yhda0 fqo3auu f126zdd7 f169kzel fj0my40 f11ad0l7 fr1kj8n fhawty1 fiypm46 fnxf4x6 f17rr2io f3ig4e1 fk2wrha f1m9js1a f1h2wneh f1gubmt6 f1kgs8fa fv5zswm fmhrxnv fgrnktu f1hklkjn f1ph6szq febf4el f10l8nb2 f1vg27j9 f9lbf8a fuvyqc0 f12hejqu f17plyqr f9fvb40 f1l75seh f12ddx6f f1dmo3k1 f1ng9t6j f179h0yr f13o2m99 faezm8j f1uhvsfx fumbdvh fvcodx4 f1nhljyx fogqa44 f14fhkrx f1pxygy3 f1g52zlq f1nhe1e9 f55y0q2 f1kn1jwh fy8sf93 fxxi9y3 f97gllq filo29d fnfbi1b fp3itj6 fbbaoo fq57owd f1rpd1h4 f7b22yt f172kwkv f1dcu9bl fm0vs4o f3hblwd f1mfbrlb f1u5ur6o f8rgqsn fsdod74 f1jibe0u frqv1ao f1qkyq2a f12g7xth fqjwtds fjj3egm fekkzui fw8gcyi fcovd4x f1i130tl fc9ilmn flk4pvz f1yjgpb3 f19pdwnu fyf5pr f7nsxms f1imrukw fqh302p f1jtr2hf valor='LEANDRO DE FARIA ABREU SJ_Process-269160 1 Cacto apaixonado reação. segunda-feira, novembro 30, 2026 2:35 PM.'
-JANELA 'Program Manager' classe Progman
