@@ -1,197 +1,461 @@
-Rodando: -m ciclopn --raiz C:\CicloPN lote C:/Users/RENABREU/Desktop/lote_ciclopn.xlsx --real
-14:31:55 | INFO  | INICIO | comando: --raiz C:\CicloPN lote C:/Users/RENABREU/Desktop/lote_ciclopn.xlsx --real
-Lote: 2 montagem(ns) em C:\Users\RENABREU\Desktop\lote_ciclopn.xlsx (aba LOTE)
---- NIVEL 1 ---
-[1/2] nivel 1: H321113-512 -> H321159-515 | trocas: H321113-1 -> H321113-3, H321179-3-CFG1 -> H321179-5-CFG1 (linhas 2, 3)
-14:31:59 | INFO  | CICLO | inicio | reidentificacao H321113-512 -> H321159-515
-14:31:59 | INFO  | CICLO | 3D Liberado encontrado: H321113-512 rev NC (3D, Liberado, ID 410505384)
-14:31:59 | INFO  | CICLO | so o 3D: o desenho nao e tocado nesta execucao
-14:31:59 | INFO  | CICLO | AVISO: 2 montagem(ns) usam H321113-512 e NAO estao na CRF; nao serao alteradas (a CRF manda): H321202-109 rev NC, H323202-109 rev NC
-14:31:59 | INFO  | CICLO | componente H321113-1 sera trocado por H321113-3 rev NC (--trocar)
-14:31:59 | INFO  | CICLO | componente H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC (--trocar)
-14:31:59 | WARNING | CICLO | FALTA VOCE: no SmarTeam, abra H321113-512 rev NC como voce faz a mao: botao direito > File Operation > Open For > read-only. Eu espero ate 15 min e sigo sozinho quando ela estiver na frente no CATIA (nao mexa em nada dela)
-14:31:59 | INFO  | CICLO | espiao da abertura ligado: C:\CicloPN\espiao_abertura.txt
-14:32:43 | INFO  | CICLO | H321113-512 aberta pelo SmarTeam em 44 s: C:\Users\RENABREU\SmarTeam\Work\H321113-512.CATProduct, somente leitura; titulo no CATIA: H321113-512 SJ_CATPRD-000130748 NC HANDLE COVER ASSY (ReadOnly) 
-14:32:44 | INFO  | CICLO | sessao do CATIA: 5 documento(s) carregado(s) fora da arvore de H321113-512 (nenhum modificado)
-14:32:44 | INFO  | CICLO | fora da arvore de H321113-512: C:\Program Files\Dassault Systemes\B32\win_b64\startup\CATStructureDesignSample.CATPart; C:\Program Files\Dassault Systemes\B32\win_b64\resources\graphic\CATStructureDesignSample.CATfct; C:\Program Files\Dassault Systemes\B32\win_b64\startup\CATStrFunctionalDesignSample.CATfct; C:\Program Files\Dassault Systemes\B32\win_b64\resources\graphic\CATStrFunctionalDesignSample.CATfct; C:\Users\RENABREU\SmarTeam\Work\MS21318-13.CATPart
-14:32:44 | INFO  | CICLO | H321113-512: H321113-1 sera trocado por H321113-3 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-14:32:44 | INFO  | CICLO | H321113-512: H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-14:32:44 | INFO  | CICLO | H321113-512 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
-14:32:44 | INFO  | CICLO | Profile Card | Part Number: H321159-515
-14:32:44 | INFO  | CICLO | Profile Card | Description: HANDLE COVER ASSY
-14:32:44 | INFO  | CICLO | Profile Card | Nomenclature: HANDLE COVER ASSY
-14:32:44 | INFO  | CICLO | Profile Card | Drawing Code: SA
-14:32:44 | INFO  | CICLO | Profile Card | Project Code: H32
-14:32:44 | INFO  | CICLO | Profile Card | PAC: M1
-14:32:44 | INFO  | CICLO | Profile Card | ECCN: EAR99
-14:32:44 | INFO  | CICLO | Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
-14:32:44 | INFO  | CICLO | PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
-14:32:44 | INFO  | CICLO | SUCESSO - reidentificacao H321113-512 -> H321159-515 | AVISO: 2 montagem(ns) fora da CRF usam o PN antigo e nao foram alteradas
-    3D Liberado encontrado: H321113-512 rev NC (3D, Liberado, ID 410505384)
-    so o 3D: o desenho nao e tocado nesta execucao
-    AVISO: 2 montagem(ns) usam H321113-512 e NAO estao na CRF; nao serao alteradas (a CRF manda): H321202-109 rev NC, H323202-109 rev NC
-    componente H321113-1 sera trocado por H321113-3 rev NC (--trocar)
-    componente H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC (--trocar)
-    H321113-512 aberta pelo SmarTeam em 44 s: C:\Users\RENABREU\SmarTeam\Work\H321113-512.CATProduct, somente leitura; titulo no CATIA: H321113-512 SJ_CATPRD-000130748 NC HANDLE COVER ASSY (ReadOnly) 
-    sessao do CATIA: 5 documento(s) carregado(s) fora da arvore de H321113-512 (nenhum modificado)
-    H321113-512: H321113-1 sera trocado por H321113-3 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-    H321113-512: H321179-3-CFG1 sera trocado por H321179-5-CFG1 rev NC pelo robo, no documento novo, depois do Save As (Replace Component pelo SmarTeam)
-    H321113-512 aberto sem nenhuma alteracao: PN, ECCN e trocas so no documento novo, depois do Save As
-    Profile Card | Part Number: H321159-515
-    Profile Card | Description: HANDLE COVER ASSY
-    Profile Card | Nomenclature: HANDLE COVER ASSY
-    Profile Card | Drawing Code: SA
-    Profile Card | Project Code: H32
-    Profile Card | PAC: M1
-    Profile Card | ECCN: EAR99
-    Profile Card | Aprovacao (Prepared/Checked/Approved...): em branco
-    PRONTO: a montagem esta aberta no CATIA. Agora SmarTeam > Save As (antes de qualquer mudanca), depois as trocas, e o check-in
-14:32:44 | INFO  | ROBO | menu SmarTeam > Save As...
-  robo: menu SmarTeam > Save As...
-14:32:49 | INFO  | ROBO | aviso do CATIA no Save As: 6 controle(s)
-14:32:49 | INFO  | ROBO |     Button 'OK' id=1 classe=Button valor='OK' (-936, 708)-(-861, 731)
-14:32:49 | INFO  | ROBO |     Button 'Cancel' id=2 classe=Button valor='Cancel' (-852, 708)-(-777, 731)
-14:32:49 | INFO  | ROBO |     Image '' id=20 classe=Static valor='' (-1136, 468)-(-1104, 500)
-14:32:49 | INFO  | ROBO |     Text 'Some links or properties of the following read only document(s) are modified:\nH321113-1 SJ_CATPRT-000100262 A HANDLE COVER\nH321179-3-CFG1 SJ_CATPRT-000132623 NC HANDLE COVER BUMPER\nCDSP1501-3-CFG8 SJ_STDCATPART-000052459 C \nH321183-5 SJ_CATPRT-000126927 NC HINGE HALF, HANDLE COVER\nH321183-7 SJ_CATPRT-000126936 NC HINGE HALF\nMS21318-13 STDCATPART-000000580 NC \nH321185-5 SJ_CATPRT-000126938 NC PLATE, HINGE\nMS20426AD3-6A STDCATPART-000000502 NC \n\nthere will be no risk/impact of going on with the save operation,(but potential Check out on the fly later) .\nDo you want to continue?' id=65535 classe=Static valor='Some links or properties of the following read only document(s) are modified:\nH321113-1 SJ_CATPRT-000100262 A HANDLE COVER\nH321179-3-CFG1 SJ_CATPRT-000132623 NC HANDLE COVER BUMPER\nCDSP1501-3-CFG8 SJ_STDCATPART-000052459 C \nH321183-5 SJ_CATPRT-000126927 NC HINGE HALF, HANDLE COVER\nH321183-7 SJ_CATPRT-000126936 NC HINGE HALF\nMS21318-13 STDCATPART-000000580 NC \nH321185-5 SJ_CATPRT-000126938 NC PLATE, HINGE\nMS20426AD3-6A STDCATPART-000000502 NC \n\nthere will be no risk/impact of going on with the save operation,(but potential Check out on the fly later) .\nDo you want to continue?' (-1095, 468)-(-792, 678)
-14:32:49 | INFO  | ROBO |     TitleBar '' id= classe= valor='' (-1157, 417)-(-762, 445)
-14:32:49 | INFO  | ROBO |     Button 'Close' id= classe= valor='Close' (-795, 415)-(-761, 445)
-14:32:49 | INFO  | ROBO | aviso do CATIA no Save As (documento somente leitura modificado): OK, como voce faz; a arvore do liberado e conferida depois do Save As
-  robo: aviso do CATIA no Save As (documento somente leitura modificado): OK, como voce faz; a arvore do liberado e conferida depois do Save As
-14:32:52 | INFO  | ROBO | tempo: menu Save As 5.6 s; Configuration Manager visto 2.7 s depois do menu (procura rapida)
-14:32:54 | INFO  | ROBO | Configuration Manager antes do Save: 27 controle(s)
-14:32:54 | INFO  | ROBO |     Pane '' id=136360 classe=TMDIFormCaption valor='' (416, 228)-(1119, 252)
-14:32:54 | INFO  | ROBO |     Pane '' id=528322 classe=TAdvGlowButton valor='' (1097, 232)-(1113, 248)
-14:32:54 | INFO  | ROBO |     Edit '' id=1052536 classe=SMTEdit valor='HB_CONFIG-000431 195-E2' (506, 260)-(805, 281)
-14:32:54 | INFO  | ROBO |     Pane '' id=136366 classe=TTreeComboBox valor='' (506, 260)-(825, 281)
-14:32:54 | INFO  | ROBO |     Edit '' id=136374 classe=TTreeComboBoxEdit valor='Projects Tree' (506, 260)-(804, 281)
-14:32:54 | INFO  | ROBO |     Pane '' id=332842 classe=TTreeComboBoxButton valor='' (804, 260)-(825, 281)
-14:32:54 | INFO  | ROBO |     CheckBox 'Create/Update BOM' id=136372 classe=SMTCheckBox valor='Create/Update BOM' (817, 625)-(1065, 642)
-14:32:54 | INFO  | ROBO |     CheckBox 'Propagate Security' id=593518 classe=SMTCheckBox valor='Propagate Security' (668, 650)-(998, 667)
-14:32:54 | INFO  | ROBO |     CheckBox 'Secured By' id=267336 classe=SMTCheckBox valor='Secured By' (668, 625)-(809, 642)
-14:32:54 | INFO  | ROBO |     CheckBox 'Add to Desktop' id=136358 classe=SMTCheckBox valor='Add to Desktop' (422, 625)-(609, 642)
-14:32:54 | INFO  | ROBO |     Edit '' id=136356 classe=SMTEdit valor='H321159-515' (558, 548)-(1017, 569)
-14:32:54 | INFO  | ROBO |     CheckBox 'Link to Project' id=463536 classe=SMTCheckBox valor='Link to Project' (422, 650)-(609, 667)
-14:32:54 | INFO  | ROBO |     Pane 'Options...' id=528338 classe=TAdvGlowButton valor='Options...' (1025, 370)-(1110, 395)
-14:32:54 | INFO  | ROBO |     ComboBox '' id=201898 classe=SMTComboBox valor='CATIA Product' (558, 574)-(1017, 595)
-14:32:54 | INFO  | ROBO |     Text '' id= classe= valor='' (4, 4)-(549, 23)
-14:32:54 | INFO  | ROBO |     Button 'Open' id=DropDown classe= valor='Open' (1001, 575)-(1016, 594)
-14:32:54 | INFO  | ROBO |     Pane '' id=398384 classe=TTree valor='' (424, 290)-(1017, 540)
-14:32:54 | INFO  | ROBO |     Pane 'Help' id=593804 classe=TAdvGlowButton valor='Help' (1025, 401)-(1110, 426)
-14:32:54 | INFO  | ROBO |     Pane 'Cancel' id=593806 classe=TAdvGlowButton valor='Cancel' (1025, 339)-(1110, 364)
-14:32:54 | INFO  | ROBO |     Pane 'Save' id=528362 classe=TAdvGlowButton valor='Save' (1025, 308)-(1110, 333)
-14:32:54 | INFO  | ROBO |     Pane '' id=659432 classe=TAdvGlowButton valor='' (1084, 260)-(1107, 283)
-14:32:54 | INFO  | ROBO |     Pane 'Select Projects' id=856234 classe=TAdvGlowButton valor='Select Projects' (804, 260)-(837, 283)
-14:32:54 | INFO  | ROBO |     Pane '' id=921490 classe=TAdvGlowButton valor='' (931, 260)-(954, 282)
-14:32:54 | INFO  | ROBO |     Pane '' id=201884 classe=TAdvGlowButton valor='' (907, 260)-(930, 282)
-14:32:54 | INFO  | ROBO |     Pane 'Find Parent' id=201886 classe=TAdvGlowButton valor='Find Parent' (966, 260)-(1087, 283)
-14:32:54 | INFO  | ROBO |     Pane '' id=856224 classe=TAdvGlowButton valor='' (842, 260)-(865, 282)
-14:32:54 | INFO  | ROBO |     Pane 'shaderBottom' id=529038 classe=TShader valor='shaderBottom' (416, 674)-(1119, 684)
-14:32:54 | INFO  | ROBO | tempo: controles do Configuration Manager lidos para o log em 0.2 s
-14:32:54 | INFO  | ROBO | janela 'Configuration Manager': File Name = H321159-515, clicando Save
-  robo: janela 'Configuration Manager': File Name = H321159-515, clicando Save
-14:32:55 | INFO  | ROBO | tempo: Save As (menu ate clicar Save) 11.5 s
-14:32:58 | INFO  | ROBO | caixa 'Error' antes do Profile Card: This part number already exists: H321113-512 (normal, o PN afetado) | clicando OK
-  robo: caixa 'Error' antes do Profile Card: This part number already exists: H321113-512 (normal, o PN afetado) | clicando OK
-14:32:58 | INFO  | ROBO | clique pelo Windows: botao em (149, 754)-(209, 783) na tela
-14:33:04 | INFO  | ROBO | tempo: Profile Card visto 8.7 s depois do Save (2 volta(s); olhada mais lenta da janela de erro 3.8 s) (procura rapida)
-14:33:04 | INFO  | ROBO | tempo: Save ate o Profile Card 8.7 s
-14:33:04 | INFO  | ROBO | Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
-  robo: Profile Card: movida de (-1920, -1) para (-1920, 65), tamanho 1920x1165, area util (-1920, 65)-(0, 1097) (mais alta que a tela: o OK pode continuar fora, o clique pelo Windows cobre)
-14:33:06 | INFO  | ROBO | tempo: ficha lida 1.1 s e PN escrito 1.9 s depois de o robo ver a ficha
-14:33:07 | INFO  | ROBO | Project Code: H32 (vazio na ficha: primeiras letras do PN novo)
-  robo: Project Code: H32 (vazio na ficha: primeiras letras do PN novo)
-14:33:07 | INFO  | ROBO | Drawing Code: SA (planilha)
-  robo: Drawing Code: SA (planilha)
-14:33:10 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-14:33:10 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-  robo: lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-14:33:13 | INFO  | ROBO | lista: EAR99 escolhido por pelo_windows
-14:33:13 | INFO  | ROBO | lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-  robo: lista ECCN: como_o_usuario: a lista ficou 'EAR99AR99'
-14:33:13 | INFO  | ROBO | Profile Card conferido: drawing=SA, eccn1=EAR99, eccn2=EAR99, pn=H321159-515, projeto=H32; clicando OK
-  robo: Profile Card conferido: drawing=SA, eccn1=EAR99, eccn2=EAR99, pn=H321159-515, projeto=H32; clicando OK
-14:33:15 | INFO  | ROBO | clique pelo Windows: botao em (-361, 1174)-(-280, 1197) na tela
-14:33:19 | INFO  | ROBO | tempo: Profile Card (preencher e OK) 14.8 s
-14:34:29 | INFO  | ROBO | tempo: gravacao do Save As 70.3 s em 6 volta(s); janela SmarTeam Save NAO vista (titulo exato)
-14:34:29 | INFO  | ROBO | tempo: gravacao do Save As 70.3 s
-14:34:38 | INFO  | ROBO | tempo: espera de erro depois da gravacao 9.0 s
-14:34:41 | INFO  | ROBO | depois do Save As: arvore do liberado igual a de antes
-  robo: depois do Save As: arvore do liberado igual a de antes
-14:34:41 | INFO  | ROBO | tempo: vigia depois do Save As 2.6 s
-14:34:45 | INFO  | CATIA | parametros da raiz pelo conjunto Parameters (RootParameterSet)
-14:34:45 | INFO  | CICLO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H321159-515.CATProduct)
-14:34:45 | INFO  | CICLO | posicao de 8 peca(s) da montagem guardada (a do liberado)
-14:34:45 | INFO  | CICLO | Update do CATIA conferido logo depois do Save As: nenhuma peca saiu do lugar
-14:34:45 | INFO  | CICLO | Part Number no CATIA: H321159-515
-14:34:45 | INFO  | CICLO | parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99
-14:34:45 | INFO  | CICLO | parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99
-14:34:45 | INFO  | CICLO | parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-14:34:45 | INFO  | ROBO | documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H321159-515.CATProduct); posicao de 8 peca(s) da montagem guardada (a do liberado); Update do CATIA conferido logo depois do Save As: nenhuma peca saiu do lugar; Part Number no CATIA: H321159-515; parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99; parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99; parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-  robo: documento novo conferido no CATIA (C:\Users\RENABREU\SmarTeam\Work\H321159-515.CATProduct); posicao de 8 peca(s) da montagem guardada (a do liberado); Update do CATIA conferido logo depois do Save As: nenhuma peca saiu do lugar; Part Number no CATIA: H321159-515; parametro no CATIA: ECCN_Tech_Data (parametros): 9E991 -> EAR99; parametro no CATIA: ECCN_Prod_Matl (parametros): 9A991.d -> EAR99; parametro no CATIA: CAGE_CODE (parametros): 56135 -> CAGE CODE
-14:34:45 | INFO  | ROBO | tempo: PN e ECCN no CATIA 4.4 s
-14:34:45 | INFO  | ROBO | troca 1/2: H321113-1 -> H321113-3 pelo SmarTeam (Replace Component, como voce faz)
-  robo: troca 1/2: H321113-1 -> H321113-3 pelo SmarTeam (Replace Component, como voce faz)
-14:34:57 | INFO  | ROBO | janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
-  robo: janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
-14:35:07 | INFO  | ROBO | janela Browse: clicando SmarTeam (procurar no banco)
-  robo: janela Browse: clicando SmarTeam (procurar no banco)
-14:35:08 | INFO  | ROBO | clique pelo Windows: botao em (-1626, 430)-(-1588, 468) na tela
-14:35:18 | INFO  | ROBO | Replace a Component: Find Object
-  robo: Replace a Component: Find Object
-14:35:18 | INFO  | ROBO | clique pelo Windows: botao em (-847, 349)-(-823, 373) na tela
-14:35:25 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-14:35:30 | INFO  | ROBO | busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
-  robo: busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
-14:35:30 | INFO  | ROBO | Search Editor: 'All Documents' direto na linha 4 (lembrada)
-  robo: Search Editor: 'All Documents' direto na linha 4 (lembrada)
-14:35:31 | INFO  | ROBO | Search by Attribute: Part Number = H321113-3, clicando Run
-  robo: Search by Attribute: Part Number = H321113-3, clicando Run
-14:35:32 | INFO  | ROBO | clique pelo Windows: botao em (909, 1024)-(1003, 1053) na tela
-14:35:35 | INFO  | ROBO | nao escolho a linha sozinho: o Class name da janela nao e CATIA Part (listas lidas: 'CATIA Drawing')
-  robo: nao escolho a linha sozinho: o Class name da janela nao e CATIA Part (listas lidas: 'CATIA Drawing')
-14:35:35 | INFO  | ROBO | FALTA VOCE: na janela Replace a Component clique na linha CATIA Part H321113-3 e em Ok. Eu sigo sozinho (espero ate 300 s).
-  robo: FALTA VOCE: na janela Replace a Component clique na linha CATIA Part H321113-3 e em Ok. Eu sigo sozinho (espero ate 300 s).
-14:35:55 | INFO  | ROBO | Impacts On Replace: OK (todas as instancias, como voce faz)
-  robo: Impacts On Replace: OK (todas as instancias, como voce faz)
-14:35:55 | INFO  | ROBO | clique pelo Windows: botao em (-943, 550)-(-872, 574) na tela
-14:36:19 | INFO  | ROBO | troca conferida no CATIA: HANDLE COVER  [1.1] agora H321113-3, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
-  robo: troca conferida no CATIA: HANDLE COVER  [1.1] agora H321113-3, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
-14:36:19 | INFO  | ROBO | troca 2/2: H321179-3-CFG1 -> H321179-5-CFG1 pelo SmarTeam (Replace Component, como voce faz)
-  robo: troca 2/2: H321179-3-CFG1 -> H321179-5-CFG1 pelo SmarTeam (Replace Component, como voce faz)
-14:36:26 | INFO  | ROBO | janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
-  robo: janela File Selection (arquivo do disco): fechando, como voce faz, para usar o SmarTeam
-14:36:35 | INFO  | ROBO | janela Browse: clicando SmarTeam (procurar no banco)
-  robo: janela Browse: clicando SmarTeam (procurar no banco)
-14:36:35 | INFO  | ROBO | clique pelo Windows: botao em (-1626, 430)-(-1588, 468) na tela
-14:36:43 | INFO  | ROBO | Replace a Component: Find Object
-  robo: Replace a Component: Find Object
-14:36:44 | INFO  | ROBO | clique pelo Windows: botao em (-847, 349)-(-823, 373) na tela
-14:36:51 | INFO  | ROBO | clique pelo Windows: botao em (878, 393)-(998, 418) na tela
-14:36:52 | INFO  | ROBO | busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
-  robo: busca aberta: 'Search by Attribute - All Documents' (procuro 'All Documents')
-14:36:52 | INFO  | ROBO | Search Editor: 'All Documents' direto na linha 4 (lembrada)
-  robo: Search Editor: 'All Documents' direto na linha 4 (lembrada)
-14:36:53 | INFO  | ROBO | Search by Attribute: Part Number = H321179-5-CFG1, clicando Run
-  robo: Search by Attribute: Part Number = H321179-5-CFG1, clicando Run
-14:36:54 | INFO  | ROBO | clique pelo Windows: botao em (909, 1024)-(1003, 1053) na tela
-14:37:01 | INFO  | ROBO | Replace a Component: Class name CATIA Part, 1 documento CATIA Part H321179-5-CFG1 no banco, linha selecionada; clicando Ok
-  robo: Replace a Component: Class name CATIA Part, 1 documento CATIA Part H321179-5-CFG1 no banco, linha selecionada; clicando Ok
-14:37:01 | INFO  | ROBO | clique pelo Windows: botao em (-689, 745)-(-614, 770) na tela
-14:37:09 | INFO  | ROBO | Impacts On Replace: OK (todas as instancias, como voce faz)
-  robo: Impacts On Replace: OK (todas as instancias, como voce faz)
-14:37:09 | INFO  | ROBO | clique pelo Windows: botao em (-943, 550)-(-872, 574) na tela
-14:37:32 | INFO  | ROBO | troca conferida no CATIA: HANDLE COVER BUMPER  [1.1] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); HANDLE COVER BUMPER  [1.2] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
-  robo: troca conferida no CATIA: HANDLE COVER BUMPER  [1.1] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); HANDLE COVER BUMPER  [1.2] agora H321179-5-CFG1, posicao mantida (diferenca 0.000000); posicao conferida depois do Update do CATIA
-14:37:32 | INFO  | ROBO | tempo: troca(s) de componente 166.7 s
-14:37:33 | INFO  | CICLO | posicao antes do check-in: 8 peca(s) no lugar
-14:37:33 | INFO  | ROBO | posicao antes do check-in: 8 peca(s) no lugar
-  robo: posicao antes do check-in: 8 peca(s) no lugar
-14:37:33 | INFO  | ROBO | tempo: posicao das pecas antes do check-in 1.1 s
-14:37:36 | INFO  | ROBO | menu SmarTeam > Life Cycle > Check In
-  robo: menu SmarTeam > Life Cycle > Check In
-14:37:57 | INFO  | ROBO | o check-in comecou gravando no SmarTeam (janela SmarTeam Save); espero a gravacao terminar e a janela do Check In abrir
-  robo: o check-in comecou gravando no SmarTeam (janela SmarTeam Save); espero a gravacao terminar e a janela do Check In abrir
-14:38:02 | INFO  | ROBO | SmarTeam gravando (janela SmarTeam Save); esperando terminar
-  robo: SmarTeam gravando (janela SmarTeam Save); esperando terminar
-PARADO por voce. A montagem que estava rodando pode ter ficado pela metade: confira a tela do CATIA/SmarTeam. O que ja terminou esta gravado na planilha.
-
+Espiao da abertura (so SmarTeam e CATIA, so leitura) - 2026-12-11 21:34:14
+21:34:23.923 | JANELA NOVA: 'CATIA V5' (classe CATDlgDocument [ l_CATDlgMfcDocumentMDI ], 12 controle(s))
+          MenuBar 'System' id=MenuBar
+            MenuItem 'System'
+        MenuBar 'Application' id=MenuBar
+          MenuItem 'Start'
+          MenuItem 'SmarTeam'
+          MenuItem 'File'
+          MenuItem 'Edit'
+          MenuItem 'View'
+          MenuItem 'Insert'
+          MenuItem 'Tools'
+          MenuItem 'Window'
+          MenuItem 'Help'
+21:34:23.923 | JANELA NOVA: 'ENOVIA SmarTeam' (classe TSmarTeamMainForm, 400 controle(s))
+      Window 'ENOVIA SmarTeam' classe=TSmarTeamMainForm
+        Pane '' id=1576422 classe=TMDIFormCaption
+          Pane '' id=69632 classe=TAdvGlowButton
+          Pane '' id=69630 classe=TAdvGlowButton
+          Pane '' id=135164 classe=TAdvGlowButton
+        Pane '' id=920948 classe=TAdvDockPanel
+          Pane '' id=659306 classe=TAdvToolBar
+        Pane '' id=855952 classe=TAdvOfficeStatusBar
+        Pane '' id=1183052 classe=TPanel
+          Pane '' id=659362 classe=TAdvOfficeTabSet
+            Pane '' id=986706 classe=TAdvGlowButton
+            Pane '' id=724206 classe=TAdvGlowButton
+        Pane '' id=1249202 classe=TAdvToolBarPager
+          Pane '' id=658786 classe=TAdvPage
+            Pane '' id=921072 classe=TDock97
+              Pane 'Smart Flow' id=135328 classe=TToolbar97
+                Pane 'tbarbtnSmartBox_104' id=135330 classe=TAdvGlowButton
+              Pane 'Standard' id=135304 classe=TToolbar97
+                Pane 'tbarbtnSimpleSearch_102' id=135306 classe=TAdvGlowButton
+                Pane 'tbarbtnTreeFilter_101' id=135308 classe=TAdvGlowButton
+                Pane 'tbarbtnFindText_100' id=135310 classe=TAdvGlowButton
+                Pane 'tbarbtnQBE_99' id=135312 classe=TAdvGlowButton
+                Pane 'tbarbtnQBA_98' id=135314 classe=TAdvGlowButton
+                Pane 'tbarbtnFindObject_97' id=135316 classe=TAdvGlowButton
+                Pane 'tbarbtnPaste_95' id=135318 classe=TAdvGlowButton
+                Pane 'tbarbtnCopy_94' id=135320 classe=TAdvGlowButton
+                Pane 'tbarbtnCut_93' id=135322 classe=TAdvGlowButton
+                Pane 'tbarbtnPrintSetup_91' id=135324 classe=TAdvGlowButton
+                Pane 'tbarbtnPrint_90' id=135326 classe=TAdvGlowButton
+              Pane 'Help' id=135300 classe=TToolbar97
+                Pane 'tbarbtnHelpContents_88' id=135302 classe=TAdvGlowButton
+              Pane 'Window' id=200826 classe=TToolbar97
+                Pane 'tbarbtnCascade_86' id=135292 classe=TAdvGlowButton
+                Pane 'tbarbtnTileVertically_85' id=135294 classe=TAdvGlowButton
+                Pane 'tbarbtnTileHorizontally_84' id=135296 classe=TAdvGlowButton
+                Pane 'mniLookAndFeel_83' id=135298 classe=TAdvGlowButton
+              Pane 'PGM' id=135284 classe=TToolbar97
+                Pane 'Open in MS-Project' id=135286 classe=TAdvGlowButton
+                Pane 'tbarbtnMyTasksView_80' id=135288 classe=TAdvGlowButton
+              Pane 'Actions' id=331880 classe=TToolbar97
+                Pane 'tbarbtnAddAsCopy_78' id=200818 classe=TAdvGlowButton
+                Pane 'tbarbtnDeleteLink_77' id=200816 classe=TAdvGlowButton
+                Pane 'tbarbtndeleteObject_76' id=200814 classe=TAdvGlowButton
+                Pane 'tbarbtnUpdate_75' id=200812 classe=TAdvGlowButton
+                Pane 'tbarbtnAdd_74' id=200810 classe=TAdvGlowButton
+              Pane 'Browser' id=200780 classe=TToolbar97
+                Pane 'mniSubBrowser_24_66' id=135246 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_23_65' id=135248 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_22_64' id=135250 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_21_63' id=135252 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_18_62' id=135254 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_15_61' id=135256 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_13_60' id=135258 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_11_59' id=135260 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_8_58' id=135262 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_7_57' id=135264 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_6_56' id=135266 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_1_55' id=135268 classe=TAdvGlowButton
+                Pane 'mniSubBrowser_0_54' id=135270 classe=TAdvGlowButton
+        Pane 'Workspace' classe=MDIClient
+          Window 'Documents' id=65284 classe=THostMDIChild
+            Pane 'Documents' id=1249114 classe=TMDIChildForm
+              Pane '' id=1642070 classe=TPanel
+                Pane '' id=1445796 classe=TPanel
+                  Pane '' id=1380144 classe=TDock97
+                    Pane '' id=1249712 classe=TToolWindow97
+                      Pane '' id=2364840 classe=TPanel
+                        Pane '' id=1315494 classe=TAdvOfficeTabSet
+                          Pane '' id=1184822 classe=TAdvGlowButton
+                  Pane '' id=857578 classe=TDock97
+                  Pane '' id=1052074 classe=TDock97
+                  Pane '' id=1772836 classe=TPanel
+                    Pane '' id=986442 classe=TAdvOfficePager
+                  Pane '' id=2100758 classe=TPanel
+                    Pane '' id=987092 classe=TPanel
+                      Pane '' id=1511076 classe=SMTScrollBox
+                        Edit '' id=790298 classe=TNewMaskEdit valor='M1'
+                        Edit '' id=462238 classe=TNewMaskEdit valor=''
+                        ComboBox '' id=1641636 classe=SMTLookupCombo valor='9E991'
+                          Edit '' id=1001 classe=Edit valor='9E991'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=855780 classe=SMTLookupCombo valor='9A991.d'
+                          Edit '' id=1001 classe=Edit valor='9A991.d'
+                          Button 'Open' id=DropDown
+                        Edit '' id=1640150 classe=SMTMemo valor=''
+                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                            Button 'Line up' id=UpButton
+                            Button 'Line down' id=DownButton
+                        CheckBox 'Show in BOM' id=1052348 classe=SMTCheckBox valor='1'
+                        Edit '' id=1314230 classe=TNewMaskEdit valor='H081030-503'
+                        CheckBox 'Spareable' id=4000802 classe=SMTCheckBox valor='0'
+                        CheckBox 'Trim and Finish Configurable' id=1709304 classe=SMTCheckBox valor='1'
+                        CheckBox 'Zodiac Intellectual Property' id=1185396 classe=SMTCheckBox valor='0'
+                        CheckBox 'Not For New Design' id=1512838 classe=SMTCheckBox valor='0'
+                        Edit '' id=855708 classe=TNewMaskEdit valor=''
+                        Edit '' id=790228 classe=TNewMaskEdit valor='CATIAV5R27'
+                        Edit '' id=724706 classe=TNewMaskEdit valor='H08'
+                        Edit '' id=1511032 classe=TNewMaskEdit valor='SA'
+                        CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=724656 classe=SMTCheckBox valor='0'
+                        CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=1511358 classe=SMTCheckBox valor='0'
+                        Edit '' id=1183116 classe=TNewMaskEdit valor='H72-1-KF1'
+                        Edit '' id=724372 classe=TmultiComboBox valor=''
+                          Pane '' id=1314466 classe=TMultiComboBrowseObjectButton
+                        Edit '' id=921258 classe=TNewMaskEdit valor=''
+                        Edit '' id=7081632 classe=TNewMaskEdit valor='H081030-503'
+                        Edit '' id=986846 classe=TNewMaskEdit valor='PANEL ASSY, DOOR CEILING, L1, LH'
+                        Edit '' id=1709530 classe=SMTMemo valor='PANEL ASSY, DOOR CEILING, L1, LH'
+                        Edit '' id=1117594 classe=TNewMaskEdit valor='0.437423682'
+                        Edit '' id=1117530 classe=TNewMaskEdit valor=''
+                        Edit '' id=1905512 classe=TNewMaskEdit valor='made'
+                        ComboBox '' id=856532 classe=SMTLookupCombo valor='Production Release'
+                          Edit '' id=1001 classe=Edit valor='Production Release'
+                          Button 'Open' id=DropDown
+                        Edit '' id=921284 classe=TNewMaskEdit valor='NC'
+                        ComboBox '' id=855950 classe=SMTLookupCombo valor='Released'
+                          Edit '' id=1001 classe=Edit valor='Released'
+                          Button 'Open' id=DropDown
+                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                          Button 'Line up' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page down' id=DownPageButton
+                          Button 'Line down' id=DownButton
+                        ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                          Button 'Column left' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page right' id=DownPageButton
+                          Button 'Column right' id=DownButton
+                        Thumb 'Size box'
+                      Pane '' id=1379880 classe=TPanel
+                      Pane '' id=1380048 classe=TPanel
+                Pane '' id=1314458 classe=TPanel
+                  Pane '' id=1510690 classe=TAdvOfficeTabSet
+                  Pane '' id=1576628 classe=TTDMGrid
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+            Pane '' id=1445568 classe=TMDIFormCaption
+              Pane '' id=1183296 classe=TAdvGlowButton
+              Pane '' id=2037084 classe=TAdvGlowButton
+              Pane '' id=2690232 classe=TAdvGlowButton
+          Window 'Documents' id=65283 classe=THostMDIChild
+            Pane 'Documents' id=1578364 classe=TMDIChildForm
+              Pane '' id=398862 classe=TPanel
+                Pane '' id=333338 classe=TPanel
+                  Pane '' id=1838094 classe=TDock97
+                    Pane '' id=659210 classe=TToolWindow97
+                      Pane '' id=1054024 classe=TPanel
+                        Pane '' id=857500 classe=TAdvOfficeTabSet
+                          Pane '' id=922436 classe=TAdvGlowButton
+                  Pane '' id=726424 classe=TDock97
+                  Pane '' id=988002 classe=TDock97
+                  Pane '' id=462480 classe=TPanel
+                    Pane '' id=922542 classe=TAdvOfficePager
+                  Pane '' id=1447246 classe=TPanel
+                    Pane '' id=790234 classe=TPanel
+                      Pane '' id=1447232 classe=SMTScrollBox
+                        Edit '' id=2168118 classe=TNewMaskEdit valor='M1'
+                        Edit '' id=1185244 classe=TNewMaskEdit valor=''
+                        ComboBox '' id=1119676 classe=SMTLookupCombo valor='9E991'
+                          Edit '' id=1001 classe=Edit valor='9E991'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=1643906 classe=SMTLookupCombo valor='9A991.d'
+                          Edit '' id=1001 classe=Edit valor='9A991.d'
+                          Button 'Open' id=DropDown
+                        Edit '' id=1184646 classe=SMTMemo valor=''
+                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                            Button 'Line up' id=UpButton
+                            Button 'Line down' id=DownButton
+                        CheckBox 'Show in BOM' id=922062 classe=SMTCheckBox valor='1'
+                        Edit '' id=330800 classe=TNewMaskEdit valor='H081030-503'
+                        CheckBox 'Spareable' id=529940 classe=SMTCheckBox valor='0'
+                        CheckBox 'Trim and Finish Configurable' id=1249930 classe=SMTCheckBox valor='1'
+                        CheckBox 'Zodiac Intellectual Property' id=1185214 classe=SMTCheckBox valor='0'
+                        CheckBox 'Not For New Design' id=265334 classe=SMTCheckBox valor='0'
+                        Edit '' id=265294 classe=TNewMaskEdit valor=''
+                        Edit '' id=267834 classe=TNewMaskEdit valor='CATIAV5R27'
+                        Edit '' id=267836 classe=TNewMaskEdit valor='H08'
+                        Edit '' id=267794 classe=TNewMaskEdit valor='SA'
+                        CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=267792 classe=SMTCheckBox valor='0'
+                        CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=265336 classe=SMTCheckBox valor='0'
+                        Edit '' id=265292 classe=TNewMaskEdit valor='H72-1-KF1'
+                        Edit '' id=987962 classe=TmultiComboBox valor=''
+                          Pane '' id=857406 classe=TMultiComboBrowseObjectButton
+                        Edit '' id=267798 classe=TNewMaskEdit valor=''
+                        Edit '' id=267800 classe=TNewMaskEdit valor='H081030-503'
+                        Edit '' id=267840 classe=TNewMaskEdit valor='PANEL ASSY, DOOR CEILING, L1, LH'
+                        Edit '' id=265326 classe=SMTMemo valor='PANEL ASSY, DOOR CEILING, L1, LH'
+                        Edit '' id=1117642 classe=TNewMaskEdit valor='0.437423682'
+                        Edit '' id=791966 classe=TNewMaskEdit valor=''
+                        Edit '' id=1250654 classe=TNewMaskEdit valor='made'
+                        ComboBox '' id=923050 classe=SMTLookupCombo valor='Production Release'
+                          Edit '' id=1001 classe=Edit valor='Production Release'
+                          Button 'Open' id=DropDown
+                        Edit '' id=330798 classe=TNewMaskEdit valor='NC'
+                        ComboBox '' id=330836 classe=SMTLookupCombo valor='Released'
+                          Edit '' id=1001 classe=Edit valor='Released'
+                          Button 'Open' id=DropDown
+                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                          Button 'Line up' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page down' id=DownPageButton
+                          Button 'Line down' id=DownButton
+                        ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                          Button 'Column left' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page right' id=DownPageButton
+                          Button 'Column right' id=DownButton
+                        Thumb 'Size box'
+                      Pane '' id=1183084 classe=TPanel
+                      Pane '' id=1707516 classe=TPanel
+                Pane '' id=464386 classe=TPanel
+                  Pane '' id=333374 classe=TAdvOfficeTabSet
+                  Pane '' id=1119504 classe=TTDMGrid
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+            Pane '' id=790188 classe=TMDIFormCaption
+              Pane '' id=199776 classe=TAdvGlowButton
+              Pane '' id=988210 classe=TAdvGlowButton
+              Pane '' id=464384 classe=TAdvGlowButton
+          Window 'Documents' id=65282 classe=THostMDIChild
+            Pane 'Documents' id=1250636 classe=TMDIChildForm
+              Pane '' id=397738 classe=TPanel
+                Pane '' id=725276 classe=TPanel
+                  Pane '' id=1971178 classe=TDock97
+                    Pane '' id=1447350 classe=TToolWindow97
+                      Pane '' id=791876 classe=TPanel
+                        Pane '' id=1512752 classe=TAdvOfficeTabSet
+                          Pane '' id=660746 classe=TAdvGlowButton
+                  Pane '' id=726374 classe=TDock97
+                  Pane '' id=594872 classe=TDock97
+                  Pane '' id=856402 classe=TPanel
+                    Pane '' id=857568 classe=TAdvOfficePager
+                      Pane '' id=1119598 classe=TAdvGlowButton
+                      Pane '' id=1316104 classe=TAdvGlowButton
+                  Pane '' id=922984 classe=TPanel
+                    Pane '' id=725938 classe=TPanel
+                      Pane '' id=660438 classe=SMTScrollBox
+                        Edit '' id=333022 classe=TNewMaskEdit valor='M1'
+                        Edit '' id=332996 classe=TNewMaskEdit valor=''
+                        ComboBox '' id=987976 classe=SMTLookupCombo valor='9E991'
+                          Edit '' id=1001 classe=Edit valor='9E991'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=529564 classe=SMTLookupCombo valor='9A991.d'
+                          Edit '' id=1001 classe=Edit valor='9A991.d'
+                          Button 'Open' id=DropDown
+                        Edit '' id=332998 classe=SMTMemo valor=''
+                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                            Button 'Line up' id=UpButton
+                            Button 'Line down' id=DownButton
+                        CheckBox 'Show in BOM' id=726332 classe=SMTCheckBox valor='1'
+                        Edit '' id=529558 classe=TNewMaskEdit valor='H081030-603'
+                        CheckBox 'Spareable' id=920052 classe=SMTCheckBox valor='0'
+                        CheckBox 'Trim and Finish Configurable' id=529782 classe=SMTCheckBox valor='0'
+                        CheckBox 'Zodiac Intellectual Property' id=1838404 classe=SMTCheckBox valor='0'
+                        CheckBox 'Not For New Design' id=1512920 classe=SMTCheckBox valor='0'
+                        Edit '' id=529664 classe=TNewMaskEdit valor=''
+                        Edit '' id=1184674 classe=TNewMaskEdit valor='CATIAV5R27'
+                        Edit '' id=1643866 classe=TNewMaskEdit valor='H08'
+                        Edit '' id=2495318 classe=TNewMaskEdit valor='PL'
+                        CheckBox 'CN_GEO_FREEZE_PRE_RELEASE' id=660488 classe=SMTCheckBox valor='0'
+                        CheckBox 'CN_SURF_TOOL_PRE_RELEASE' id=790842 classe=SMTCheckBox valor='0'
+                        Edit '' id=1117254 classe=TNewMaskEdit valor='H72-1-KF1'
+                        Edit '' id=1838610 classe=TmultiComboBox valor=''
+                          Pane '' id=725334 classe=TMultiComboBrowseObjectButton
+                        Edit '' id=1117252 classe=TNewMaskEdit valor=''
+                        Edit '' id=791448 classe=TNewMaskEdit valor='H081030-603'
+                        Edit '' id=791408 classe=TNewMaskEdit valor='PANEL SUBASSY, DOOR CEILING, L1, LH'
+                        Edit '' id=1641374 classe=SMTMemo valor='PANEL SUBASSY, DOOR CEILING, L1, LH'
+                        Edit '' id=922874 classe=TNewMaskEdit valor='0.170268818'
+                        Edit '' id=1578368 classe=TNewMaskEdit valor=''
+                        Edit '' id=1578260 classe=TNewMaskEdit valor='made'
+                        ComboBox '' id=660666 classe=SMTLookupCombo valor='Production Release'
+                          Edit '' id=1001 classe=Edit valor='Production Release'
+                          Button 'Open' id=DropDown
+                        Edit '' id=923108 classe=TNewMaskEdit valor='NC'
+                        ComboBox '' id=988512 classe=SMTLookupCombo valor='Released'
+                          Edit '' id=1001 classe=Edit valor='Released'
+                          Button 'Open' id=DropDown
+                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                          Button 'Line up' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page down' id=DownPageButton
+                          Button 'Line down' id=DownButton
+                        ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                          Button 'Column left' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page right' id=DownPageButton
+                          Button 'Column right' id=DownButton
+                        Thumb 'Size box'
+                      Pane '' id=1052950 classe=TPanel
+                      Pane '' id=463192 classe=TPanel
+                Pane '' id=921906 classe=TPanel
+                  Pane '' id=1774956 classe=TAdvOfficeTabSet
+                  Pane '' id=791464 classe=TTDMGrid
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+            Pane '' id=987974 classe=TMDIFormCaption
+              Pane '' id=725778 classe=TAdvGlowButton
+              Pane '' id=725992 classe=TAdvGlowButton
+              Pane '' id=595132 classe=TAdvGlowButton
+          Window 'CATIA Part' id=65281 classe=THostMDIChild
+            Pane 'CATIA Part' id=1053370 classe=TMDIChildForm
+              Pane '' id=660216 classe=TPanel
+                Pane '' id=922498 classe=TPanel
+                  Pane '' id=330702 classe=TDock97
+                  Pane '' id=986362 classe=TDock97
+                  Pane '' id=394728 classe=TDock97
+                    Pane '' id=395048 classe=TToolWindow97
+                      Pane '' id=1839824 classe=TPanel
+                        Pane '' id=1053380 classe=TAdvOfficeTabSet
+                          Pane '' id=329282 classe=TAdvGlowButton
+                  Pane '' id=263696 classe=TPanel
+                    Pane '' id=263798 classe=TAdvOfficePager
+                  Pane '' id=725756 classe=TPanel
+                    Pane '' id=1118902 classe=TPanel
+                      Pane '' id=656758 classe=SMTScrollBox
+                        Edit '' id=266670 classe=TNewMaskEdit valor='M1'
+                        Edit '' id=332076 classe=TNewMaskEdit valor=''
+                        ComboBox '' id=394782 classe=SMTLookupCombo valor='9E991'
+                          Edit '' id=1001 classe=Edit valor='9E991'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=460348 classe=SMTLookupCombo valor='9A991.d'
+                          Edit '' id=1001 classe=Edit valor='9A991.d'
+                          Button 'Open' id=DropDown
+                        Edit '' id=1376414 classe=SMTMemo valor=''
+                          ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                            Button 'Line up' id=UpButton
+                            Button 'Line down' id=DownButton
+                        CheckBox 'Show in BOM' id=789428 classe=SMTCheckBox valor='1'
+                        Edit '' id=659694 classe=TNewMaskEdit valor='H081030-3'
+                        CheckBox 'Spareable' id=529194 classe=SMTCheckBox valor='0'
+                        CheckBox 'Trim and Finish Configurable' id=332592 classe=SMTCheckBox valor='0'
+                        CheckBox 'Zodiac Intellectual Property' id=332594 classe=SMTCheckBox valor='0'
+                        CheckBox 'Not For New Design' id=791252 classe=SMTCheckBox valor='0'
+                        Edit '' id=1183284 classe=TNewMaskEdit valor=''
+                        Edit '' id=528652 classe=TNewMaskEdit valor=''
+                        Edit '' id=788712 classe=TNewMaskEdit valor='CATIAV5R27'
+                        Edit '' id=789502 classe=TNewMaskEdit valor='H08'
+                        Edit '' id=1379256 classe=TNewMaskEdit valor='PL'
+                        Edit '' id=921840 classe=TNewMaskEdit valor='H72-1-KF1'
+                        Edit '' id=725834 classe=TmultiComboBox valor=''
+                          Pane '' id=394766 classe=TMultiComboBrowseObjectButton
+                        Edit '' id=198330 classe=TNewMaskEdit valor=''
+                        Edit '' id=198286 classe=TNewMaskEdit valor='H081030-3'
+                        Edit '' id=198284 classe=TNewMaskEdit valor='NC'
+                        Edit '' id=1051722 classe=TNewMaskEdit valor='0.144158042'
+                        Edit '' id=985422 classe=TNewMaskEdit valor='CDM050-60'
+                        Edit '' id=329292 classe=TNewMaskEdit valor='PANEL, DOOR CEILING, L1, LH'
+                        Edit '' id=263700 classe=TNewMaskEdit valor='made'
+                        ComboBox '' id=529252 classe=SMTLookupCombo valor='Production Release'
+                          Edit '' id=1001 classe=Edit valor='Production Release'
+                          Button 'Open' id=DropDown
+                        ComboBox '' id=460310 classe=SMTLookupCombo valor='Released'
+                          Edit '' id=1001 classe=Edit valor='Released'
+                          Button 'Open' id=DropDown
+                        Edit '' id=329336 classe=SMTMemo valor='PANEL, DOOR CEILING, L1, LH'
+                        ScrollBar 'Vertical' id=NonClientVerticalScrollBar
+                          Button 'Line up' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page down' id=DownPageButton
+                          Button 'Line down' id=DownButton
+                        ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                          Button 'Column left' id=UpButton
+                          Thumb 'Position' id=ScrollbarThumb
+                          Button 'Page right' id=DownPageButton
+                          Button 'Column right' id=DownButton
+                        Thumb ''
+                      Pane '' id=398056 classe=TPanel
+                      Pane '' id=529216 classe=TPanel
+                Pane '' id=660178 classe=TPanel
+                  Pane '' id=460092 classe=TAdvOfficeTabSet
+                  Pane '' id=460352 classe=TTDMGrid
+                    ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                      Button 'Column left' id=UpButton
+                      Thumb 'Position' id=ScrollbarThumb
+                      Button 'Page right' id=DownPageButton
+                      Button 'Column right' id=DownButton
+            Pane '' id=987874 classe=TMDIFormCaption
+              Pane '' id=330700 classe=TAdvGlowButton
+              Pane '' id=791294 classe=TAdvGlowButton
+              Pane '' id=856826 classe=TAdvGlowButton
+          Window 'Projects: ' id=65280 classe=THostMDIChild
+            Pane 'Projects: ' id=69806 classe=TMDIChildForm
+              Pane '' id=69808 classe=TPanel
+                Pane '' id=69814 classe=TPanel
+                  Pane '' id=135420 classe=TDock97
+                  Pane '' id=135426 classe=TDock97
+                  Pane '' id=69816 classe=TDock97
+                    Pane '' id=69818 classe=TToolWindow97
+                      Pane '' id=69820 classe=TPanel
+                        Pane '' id=69822 classe=TAdvOfficeTabSet
+                          Pane '' id=69864 classe=TAdvGlowButton
+21:34:41.964 | JANELA NA FRENTE (ja vista): 'ENOVIA SmarTeam'
+21:34:41.974 | FOCO: Pane '' id=1248842 (janela 'Copy File: CATIA Product')
+21:34:53.902 | JANELA NOVA: 'Copy File: CATIA Product' (classe TMDIChildForm, 27 controle(s))
+      Window 'Copy File: CATIA Product' classe=TMDIChildForm
+        Window '' id=FrmSplashMovie classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
+          Pane '' id=tableLayoutPanel classe=WindowsForms10.Window.8.app.0.5c39d4_r45_ad1
+            Text "Search Children for object 'CATPRT-000007932 A'" id=lblStatus classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
+            Text 'Copy File' id=lblHeader classe=WindowsForms10.STATIC.app.0.5c39d4_r45_ad1
+            Pane '' id=stAnimation classe=WindowsForms10.SysAnimate32.app.0.5c39d4_r45_ad1
+        Pane '' id=1642292 classe=TDock97
+          Pane 'Life cycle Tools' id=986764 classe=TToolbar97
+            Pane 'Set Default' id=1642094 classe=TMDITaskButtom
+            Pane 'Actions' id=1183192 classe=TMDITaskButtom
+            Pane 'Tree Views' id=922212 classe=TMDITaskButtom
+          Pane 'Actions ToolBar' id=1248770 classe=TToolbar97
+            Pane 'Help' id=921334 classe=TMDITaskButtom
+            Pane 'Cancel' id=1314718 classe=TMDITaskButtom
+            Pane 'OK' id=1248650 classe=TMDITaskButtom
+        Pane '' id=1052546 classe=TMDIFormCaption
+          Pane '' id=1117756 classe=TAdvGlowButton
+        Pane '' id=1840616 classe=TAdvOfficeStatusBar
+        Pane '' id=1248962 classe=TPanel
+          Pane '' id=1969694 classe=TPanel
+          Pane '' id=789896 classe=TPanel
+            Pane '' id=1248842 classe=TTree
+              ScrollBar 'Horizontal' id=NonClientHorizontalScrollBar
+                Button 'Column left' id=UpButton
+                Thumb 'Position' id=ScrollbarThumb
+                Button 'Page right' id=DownPageButton
+                Button 'Column right' id=DownButton
+21:34:54.156 | JANELA NA FRENTE (ja vista): 'CATIA V5'
+21:34:54.162 | FOCO: Pane 'Workspace' id=59648 (janela 'CATIA V5')
+21:35:00.435 | JANELA NA FRENTE: 'Loading in progress' (classe #32770, 12 controle(s))
+      Window 'Loading in progress' classe=#32770
+        Pane '_Frame' id=101 classe=CATDlgFrame [ l_CATDlgMfcFrame ]
+          Pane '_FrameLabel' id=131 classe=CATDlgFrame [ l_CATDlgMfcFrame ]
+            Image '   Loading visualization ...' id=98 classe=Static
+            Image 'Loading file : ' id=602 classe=Static
+            Image '47 / 47' id=601 classe=Static
+          Pane '_FrameProgressBar' id=129 classe=CATDlgFrame [ l_CATDlgMfcFrame ]
+            ProgressBar '' id=127 classe=msctls_progress32
+        TitleBar ''
+          Button 'Minimize'
+          Button 'Maximize'
+          Button 'Close'
+21:35:00.438 | FOCO: Window 'Loading in progress' id= (janela 'CATIA V5')
